@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>One Rose — محتوى ديسمبر</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* One Rose — December content plan. Generated from build.py; edit content there, not in content.html */
+@page{size:A4;margin:14mm 14mm 16mm}
+@page:first{margin:0}
+:root{--ink:#151515;--pink:#FC82A7;--pinkd:#E05A86;--blush:#FFF5F8;--line:#EEDDE3;--grey:#857a7e;--green:#3E9B6B;--red:#D64545}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 9pt/1.65 'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:#fff}
+a{color:var(--pinkd);text-decoration:none}
+.cover{width:210mm;height:297mm;background:var(--ink);color:#fff;position:relative;overflow:hidden;break-after:page;padding:28mm 22mm}
+.cover .logo{width:44mm}
+.cover .kicker{margin-top:34mm;font:600 9pt/1 'Montserrat';letter-spacing:.32em;color:var(--pink);direction:ltr;text-align:right}
+.cover h1{font:700 40pt/1.25 'IBM Plex Sans Arabic';margin-top:6mm}
+.cover h1 span{color:var(--pink)}
+.cover .lead{font:400 13pt/1.8 'IBM Plex Sans Arabic';color:#e9e3e5;margin-top:8mm;max-width:150mm}
+.cover .facts{position:absolute;left:22mm;right:22mm;bottom:26mm;display:grid;grid-template-columns:repeat(4,1fr);gap:5mm;border-top:.3mm solid #3a3436;padding-top:8mm}
+.cover .facts div{font:400 9pt/1.6 'IBM Plex Sans Arabic';color:#cfc6c9}
+.cover .facts b{display:block;font:700 22pt/1.2 'Montserrat';color:#fff;margin-bottom:1mm}
+.cover .petal{position:absolute;width:150mm;height:150mm;border-radius:50%;left:-60mm;top:40mm;background:radial-gradient(circle,rgba(252,130,167,.22),rgba(252,130,167,0) 70%)}
+h2{font:700 16pt/1.3 'IBM Plex Sans Arabic'}
+h3{font:700 10.5pt/1.4 'IBM Plex Sans Arabic';margin:4mm 0 2mm;display:flex;align-items:center;gap:2mm;break-after:avoid}
+h3::before{content:"";width:1.2mm;height:4mm;border-radius:1mm;background:var(--pink)}
+.pagehead{font:700 17pt/1.3 'IBM Plex Sans Arabic';margin-bottom:4mm}
+ul{padding-right:4.5mm}li{margin:.6mm 0}li::marker{color:var(--pinkd)}
+table{width:100%;border-collapse:collapse;margin:2mm 0;font-size:8.6pt}
+th{background:var(--ink);color:#fff;font:600 8.4pt/1.4 'IBM Plex Sans Arabic';padding:1.8mm 2.2mm;text-align:right}
+td{padding:1.8mm 2.2mm;border-bottom:.25mm solid var(--line);vertical-align:top}
+tr{break-inside:avoid}
+tr:nth-child(even) td{background:#fffafc}
+td.n{font:600 8.6pt 'Montserrat';white-space:nowrap;direction:ltr;text-align:right}
+.kw{display:inline-block;background:var(--pink);color:var(--ink);border-radius:4mm;padding:.2mm 2.6mm;font-weight:700}
+.note{background:var(--blush);border-right:1.2mm solid var(--pink);padding:3.4mm 4.4mm;border-radius:2mm;margin:4mm 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.card{border:.25mm solid var(--line);border-radius:2.4mm;padding:3.4mm 4mm;break-inside:avoid}
+.card .k{font:600 8pt/1 'IBM Plex Sans Arabic';color:var(--pinkd)}
+.card h4{font:700 10.5pt/1.4 'IBM Plex Sans Arabic';margin:1.4mm 0 1mm}
+.intro{break-after:page}
+/* reel page */
+.reel{break-before:page}
+.rh{display:flex;align-items:center;gap:4mm;margin-bottom:3mm}
+.rn{width:13mm;height:13mm;border-radius:50%;background:var(--ink);color:var(--pink);font:700 14pt/13mm 'Montserrat';text-align:center;flex:none}
+.kind{font:600 8.4pt/1 'IBM Plex Sans Arabic';color:var(--pinkd);margin-bottom:1mm}
+.meta{display:grid;grid-template-columns:1.8fr .7fr 1fr 1.2fr 1fr;gap:2mm;background:var(--blush);border-radius:2.4mm;padding:2.6mm 3.4mm;font-size:8.6pt}
+.meta span{display:block;color:var(--grey);font-size:7.6pt}
+.ref{border:.25mm solid var(--line);border-radius:2.4mm;padding:3mm;margin-top:3mm;break-inside:avoid}
+.refs{display:grid;gap:3mm}.refs.n2{grid-template-columns:1fr 1fr}
+.refimg img{width:100%;display:block;border-radius:1.4mm}
+.refname{font-size:8pt;color:var(--grey);margin:1.2mm 0 2.4mm}
+.ts{display:grid;grid-template-columns:1fr 1fr;gap:4mm;font-size:8.6pt}
+.ok{color:var(--green)}.no{color:var(--red)}
+.sh td:nth-child(4){color:var(--pinkd);font-weight:600}
+.dlg{background:#fffafc;border:.25mm solid var(--line);border-radius:2.4mm;padding:3mm 4mm;margin-top:2mm;columns:2;column-gap:6mm}
+.dlg p{margin:.8mm 0;break-inside:avoid}.dlg .end{column-span:all;margin-top:2mm;color:var(--pinkd)}
+.cap{margin-top:3mm;background:var(--ink);color:#fff;border-radius:2.4mm;padding:3mm 4mm}
+.cap b{color:var(--pink)}
+.nt{margin-top:2mm;font-size:8.6pt;color:#4d4447}
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="petal"></div>
+  <img class="logo" src="assets/logo-white.png" alt="One Rose">
+  <div class="kicker">ONE ROSE · CONTENT PLAN · DECEMBER</div>
+  <h1>محتوى<br><span>ديسمبر</span></h1>
+  <p class="lead">10 ريلز بالاسكريبتات والتقطيع، ولكل ريل فيديو ريفرنس من الفولدر، وإيه اللي ناخده منه وإيه اللي نسيبه.</p>
+  <div class="facts">
+    <div><b>10</b>ريلز</div>
+    <div><b>5</b>حالات موديل</div>
+    <div><b>3</b>دكاترة</div>
+    <div><b>2</b>تصوير</div>
+  </div>
+</div>
+
+<div class="intro">
+  <div class="pagehead">الشهر في صفحة</div>
+  <table>
+    <tr><th style="width:9mm">#</th><th>الريل</th><th>النوع</th><th>النشر</th><th>كلمة الواتساب</th><th>الريفرنس</th></tr>
+    {{OVERVIEW}}
+  </table>
+  <p class="note">كل ريل ليه <b>كلمة واتساب</b> مختلفة. أي حد يبعت الكلمة يتسجل في الشيت بمصدره، وكده نعرف أنهي ريل جاب حجوزات. ولازم كل كلمة يبقى ليها <b>رد جاهز</b> على الواتساب بيزنس قبل ما الريل ينزل.</p>
+
+  <h3>أيام التصوير</h3>
+  <div class="grid2">
+    <div class="card"><div class="k">يوم التصوير 1 · الخميس 3 ديسمبر</div><h4>4 ريلز</h4><ul>{{DAY1}}</ul></div>
+    <div class="card"><div class="k">يوم التصوير 2 · الخميس 10 ديسمبر</div><h4>6 ريلز</h4><ul>{{DAY2}}</ul></div>
+  </div>
+
+  <h3>قواعد ثابتة لكل الريلز</h3>
+  <ul>
+    <li><b>أول ثانيتين:</b> نص كبير على الشاشة أو أقوى لقطة في الفيديو. مفيش لوجو ولا مقدمة.</li>
+    <li><b>مفيش كارت لوجو في الآخر.</b> كل الريفرنسات بتعمله وبيقلل المشاهدة للآخر. الآخر يبقى CTA على آخر لقطة.</li>
+    <li><b>ترجمة على الشاشة</b> في أي ريل فيه كلام، لأن ناس كتير بتتفرج من غير صوت.</li>
+    <li><b>التصوير:</b> موبايل، 4K، رأسي 9:16، مايك صغير في الهدوم للكلام، وإضاءة دافية في ريلز الـASMR.</li>
+    <li><b>الدكاترة والموظفين:</b> بالطو واحد بلوجو One Rose، ونفس الألوان في كل الريلز.</li>
+    <li><b>من غير وعود طبية:</b> ممنوع «نتيجة مضمونة» أو «للأبد». وأي قبل/بعد لازم موافقة مكتوبة من الموديل.</li>
+    <li><b>البيانات اللي بين أقواس [ ]</b> (أسماء الدكاترة، الأسعار، تاريخ الافتتاح) لسه مستنيينها من العيادة.</li>
+  </ul>
+</div>
+
+{{REELS}}
+
+</body>
+</html>
