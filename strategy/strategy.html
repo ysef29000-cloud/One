@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>One Rose — استراتيجية الـ90 يوم</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* One Rose — 90-day strategy (Dec–Feb). A4 print, rendered by export.js */
+@page{size:A4;margin:16mm 15mm 18mm}
+@page:first{margin:0}
+:root{--ink:#151515;--pink:#FC82A7;--pinkd:#E05A86;--blush:#FFF5F8;--line:#EEDDE3;--grey:#857a7e;--red:#D64545;--amber:#E39B2D;--green:#3E9B6B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font:400 9.6pt/1.75 'IBM Plex Sans Arabic',sans-serif;color:var(--ink);background:#fff}
+.en,.num{font-family:'Montserrat',sans-serif;direction:ltr;unicode-bidi:isolate}
+b,strong{font-weight:700}
+
+/* COVER */
+.cover{width:210mm;height:297mm;background:var(--ink);color:#fff;position:relative;overflow:hidden;break-after:page;padding:28mm 22mm}
+.cover .logo{width:44mm}
+.cover .kicker{margin-top:30mm;font:600 9pt/1 'Montserrat';letter-spacing:.32em;color:var(--pink);direction:ltr;text-align:right}
+.cover h1{font:700 40pt/1.25 'IBM Plex Sans Arabic';margin-top:6mm}
+.cover h1 span{color:var(--pink)}
+.cover .lead{font:400 13pt/1.8 'IBM Plex Sans Arabic';color:#e9e3e5;margin-top:8mm;max-width:150mm}
+.cover .facts{position:absolute;left:22mm;right:22mm;bottom:26mm;display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;border-top:.3mm solid #3a3436;padding-top:8mm}
+.cover .facts div{font:400 9pt/1.6 'IBM Plex Sans Arabic';color:#cfc6c9}
+.cover .facts b{display:block;font:700 20pt/1.2 'Montserrat';color:#fff;margin-bottom:1mm}
+.cover .facts b small{font:600 10pt 'IBM Plex Sans Arabic';color:var(--pink)}
+.cover .petal{position:absolute;width:150mm;height:150mm;border-radius:50%;left:-60mm;top:40mm;background:radial-gradient(circle,rgba(252,130,167,.22),rgba(252,130,167,0) 70%)}
+
+/* TOC */
+.toc{break-after:page}
+.toc h2{margin-top:0}
+.toc ol{list-style:none;columns:2;column-gap:10mm;margin-top:4mm}
+.toc li{display:flex;gap:4mm;align-items:baseline;padding:3.2mm 0;border-bottom:.25mm solid var(--line);break-inside:avoid;font:500 11pt/1.4 'IBM Plex Sans Arabic'}
+.toc li i{font:600 10pt 'Montserrat';color:var(--pink);font-style:normal;width:7mm}
+.note{background:var(--blush);border-right:1.2mm solid var(--pink);padding:4mm 5mm;border-radius:2mm;margin:5mm 0}
+.note.dark{background:var(--ink);color:#fff;border-color:var(--pink)}
+
+/* SECTIONS */
+section{margin-bottom:6mm}
+section.pb{break-before:page}
+.sec-no{display:inline-flex;align-items:center;justify-content:center;width:9mm;height:9mm;border-radius:50%;background:var(--pink);color:var(--ink);font:700 11pt 'Montserrat';margin-left:3mm;vertical-align:middle}
+h2{font:700 17pt/1.3 'IBM Plex Sans Arabic';margin:2mm 0 4mm;display:flex;align-items:center;break-after:avoid}
+h3{font:700 11pt/1.4 'IBM Plex Sans Arabic';margin:5mm 0 2mm;break-after:avoid;display:flex;align-items:center;gap:2mm}
+h3::before{content:"";width:1.2mm;height:4.2mm;border-radius:1mm;background:var(--pink)}
+p{margin:1.6mm 0}
+ul,ol.list{padding-right:5mm;margin:1.6mm 0}
+li{margin:1mm 0}
+li::marker{color:var(--pinkd)}
+
+/* tables */
+table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:9pt;break-inside:avoid}
+th{background:var(--ink);color:#fff;font:600 8.8pt/1.4 'IBM Plex Sans Arabic';padding:2.2mm 2.6mm;text-align:right}
+th:first-child{border-radius:0 1.5mm 0 0}th:last-child{border-radius:1.5mm 0 0 0}
+td{padding:2.2mm 2.6mm;border-bottom:.25mm solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#fffafc}
+tr.total td{background:var(--blush);font-weight:700;border-bottom:none}
+td.n{font-family:'Montserrat';font-weight:600;white-space:nowrap}
+.ph{color:var(--pinkd);font-weight:600;white-space:nowrap}
+
+/* diagnosis cards */
+.diag{display:grid;gap:2.4mm;margin-top:3mm}
+.dg{display:grid;grid-template-columns:18mm 1fr;gap:3mm;border:.25mm solid var(--line);border-radius:2mm;padding:3mm 3.4mm;break-inside:avoid}
+.tag{font:700 8pt/1 'IBM Plex Sans Arabic';color:#fff;border-radius:5mm;padding:1.6mm 0;text-align:center;height:max-content}
+.tag.r{background:var(--red)}.tag.a{background:var(--amber)}.tag.g{background:var(--green)}
+.dg div>b:first-child{display:block;font-size:10pt;margin-bottom:.6mm}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:4mm 0}
+.stat{background:var(--blush);border-radius:2.4mm;padding:4mm;text-align:center}
+.stat b{display:block;font:700 24pt/1.1 'Montserrat';color:var(--pinkd)}
+.stat span{font-size:9pt;color:#5d5457}
+.funnel{display:flex;align-items:center;gap:2mm;margin:3mm 0}
+.funnel div{flex:1;background:var(--ink);color:#fff;border-radius:2mm;padding:3mm;text-align:center;font-size:9pt}
+.funnel div b{display:block;font:700 15pt/1.2 'Montserrat';color:var(--pink)}
+.funnel i{font-style:normal;color:var(--pink);font-size:14pt}
+
+/* cards grid */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin:3mm 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin:3mm 0}
+.card{border:.25mm solid var(--line);border-radius:2.4mm;padding:3.4mm 4mm;break-inside:avoid}
+.card .k{font:600 8pt/1 'IBM Plex Sans Arabic';color:var(--pinkd);letter-spacing:.02em}
+.card h4{font:700 11pt/1.4 'IBM Plex Sans Arabic';margin:1.6mm 0 1mm}
+.card ul{padding-right:4mm}
+
+/* script */
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:7mm 1fr;gap:2.4mm;margin:2mm 0;break-inside:avoid}
+.steps li::before{content:counter(s);width:6mm;height:6mm;border-radius:50%;background:var(--pink);font:700 9pt/6mm 'Montserrat';text-align:center}
+
+/* roadmap */
+.phase{display:grid;grid-template-columns:34mm 1fr;gap:4mm;border-right:1mm solid var(--pink);padding:3mm 4mm;margin:3mm 0;background:#fffafc;border-radius:2mm 0 0 2mm;break-inside:avoid}
+.phase .when b{display:block;font:700 11pt/1.4 'IBM Plex Sans Arabic'}
+.phase .when span{font-size:8.6pt;color:var(--grey)}
+.phase .when em{display:inline-block;margin-top:2mm;font-style:normal;font:600 8pt/1 'IBM Plex Sans Arabic';background:var(--ink);color:#fff;border-radius:4mm;padding:1.4mm 2.6mm}
+.need{counter-reset:n;list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2.4mm 6mm}
+.need li{counter-increment:n;display:flex;gap:3mm;align-items:baseline;border-bottom:.25mm solid var(--line);padding:2mm 0;margin:0}
+.need li::before{content:counter(n);font:700 10pt 'Montserrat';color:var(--pinkd);width:5mm}
+.muted{color:var(--grey);font-size:8.8pt}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="petal"></div>
+  <img class="logo" src="assets/logo-white.png" alt="One Rose">
+  <div class="kicker">ONE ROSE BEAUTY CLINIC · DEC – FEB</div>
+  <h1>استراتيجية<br>الـ<span>90</span> يوم</h1>
+  <p class="lead">من عيادة بتصرف 12 ألف وتجيب 5 حجوزات، لعيادة بتستقبل 300 عميلة جديدة في الشهر. الخطة مبنية على بحث السوق والمنافسين، وعلى مراجعة الإعلان اللي اشتغل قبل كده.</p>
+  <div class="facts">
+    <div><b>10,000 <small>ج</small></b>ميزانية إعلانات على 3 شهور</div>
+    <div><b dir="ltr" style="display:block;text-align:right">10 + 3–5</b>ريلز و UGC كل شهر، + تصميمات</div>
+    <div><b>[سعر]</b>لسه مستنيين الأسعار من العيادة</div>
+  </div>
+</div>
+
+<!-- TOC -->
+<div class="toc">
+  <h2>المحتويات</h2>
+  <ol>
+    <li><i>01</i>تشخيص الإعلانات اللي فاتت</li>
+    <li><i>02</i>الهدف والحسبة</li>
+    <li><i>03</i>الهوية والرسالة</li>
+    <li><i>04</i>الجمهور</li>
+    <li><i>05</i>العروض</li>
+    <li><i>06</i>الإعلانات والميزانية</li>
+    <li><i>07</i>المحتوى</li>
+    <li><i>08</i>الواتساب والبيع</li>
+    <li><i>09</i>مصادر العملاء غير الإعلانات</li>
+    <li><i>10</i>خطة الـ90 يوم</li>
+    <li><i>11</i>الأرقام اللي هنتابعها</li>
+    <li><i>12</i>المطلوب من العيادة</li>
+  </ol>
+  <div class="note dark" style="margin-top:12mm">
+    <b style="color:var(--pink)">الفكرة في سطر:</b> الإعلانات لوحدها مش هتجيب 300 عميلة في الشهر بالميزانية دي. هي بتجيب حوالي الربع، والباقي بييجي من المحتوى والترشيحات والشراكات وجوجل، ومن واتساب بيقفل البيع صح.
+  </div>
+</div>
+
+<!-- 1 -->
+<section>
+  <h2><span class="sec-no">1</span>ليه 12 ألف جابوا 5 حجوزات بس</h2>
+  <p>تكلفة الحجز كانت حوالي <b>2,400 ج</b>، وده أغلى من سعر الخدمة نفسها (عرض الكافيار بـ499). من الفيديو، دي الأسباب:</p>
+  <div class="diag">
+    <div class="dg"><span class="tag r">خطير</span><div><b>هدف الحملة "تفاعل"</b>فيسبوك بيدور على ناس بتعمل لايك وكومنت، مش ناس عايزة تحجز. الصح: هدف <b>"رسائل"</b> أو "Leads" وتحسين على المحادثات.</div></div>
+    <div class="dg"><span class="tag r">خطير</span><div><b>مناطق كتير وبعضها مش مناسب</b>الاستهداف كان فيه عين شمس والسلام وألف مسكن والحرفيين والشروق ومدينتي، كل واحدة بنطاق 6 كم، فالجمهور وصل لملايين. ده بيصرف الفلوس على ناس صعب توصل أو مش هتدفع. الصح: مناطق محددة بنطاق 2–4 كم.</div></div>
+    <div class="dg"><span class="tag r">خطير</span><div><b>العمر من 18 والجنس مفتوح</b>الصح: ستات من 23 لـ50 (ونبدأ نختبر الرجالة في الشهر التالت بس).</div></div>
+    <div class="dg"><span class="tag a">مهم</span><div><b>التصميم مزحوم</b>بوستر دهبي فيه كلام كتير وصورة موديل من النت. ده شكل عيادات الخصم ومش بيثبت جودة. الصح: فيديو حقيقي من جوه العيادة، وعرض واحد واضح في أول 3 ثواني.</div></div>
+    <div class="dg"><span class="tag a">مهم</span><div><b>عرض واحد بس على خدمة شعر</b>مفيش اختبار لأكتر من عرض أو أكتر من تصميم. الصح: 3–4 عروض و2–3 تصميمات لكل عرض، والفلوس تروح للي يكسب.</div></div>
+    <div class="dg"><span class="tag a">مهم</span><div><b>مفيش متابعة بعد الرسالة</b>الرسالة الترحيبية كويسة، بس مفيش سكريبت بيع ولا متابعة للي سأل وماحجزش. غالبًا رسايل كتير ضاعت.</div></div>
+    <div class="dg"><span class="tag g">كويس</span><div><b>الإعلان بيفتح واتساب، وفيه ردود جاهزة</b>ده صح ونكمل عليه. العنوان كمان واضح (جنب مترو النزهة قدام ستالين).</div></div>
+  </div>
+  <div class="note">العيادة في الدور الرابع ومفيش واجهة على الشارع. لازم يبقى فيه محتوى "إزاي توصلي" وجوجل مابس مظبوط، عشان العميلة متتوهش وتلغي.</div>
+</section>
+
+<!-- 2 -->
+<section class="pb">
+  <h2><span class="sec-no">2</span>الهدف والحسبة</h2>
+  <div class="stats">
+    <div class="stat"><b>300</b><span>عميلة جديدة في ديسمبر</span></div>
+    <div class="stat"><b>300</b><span>في يناير (شهر الافتتاح)</span></div>
+    <div class="stat"><b>300</b><span>في فبراير</span></div>
+  </div>
+  <p>الهدف ثابت من أول شهر. ده معناه إن ديسمبر هو أصعب شهر، لأننا هنبدأ من غير محتوى قوي ولا ريفيوهات ولا ترشيحات. عشان كده الخطة بتبدأ الإعلانات من الأسبوع الأول، وبتحط أكبر ميزانية في ديسمبر، وفيها "مسرّعات" للشهر الأول.</p>
+  <p>عشان 300 عميلة <b>جديدة</b> تحضر فعلًا في الشهر:</p>
+  <div class="funnel">
+    <div><b>1,200</b>محادثة</div><i>←</i>
+    <div><b>360</b>حجز (نقفل 30%)</div><i>←</i>
+    <div><b>300</b>عميلة حضرت (لو اتلغى أقل من 17%)</div>
+  </div>
+  <p>يعني حوالي <b>40 محادثة جديدة كل يوم</b> و<b>12 حجز</b>. الإعلانات بالميزانية دي هتجيب حوالي ربع ده بس، والباقي لازم ييجي من المحتوى والترشيحات والشراكات وجوجل.</p>
+  <table>
+    <tr><th>المصدر</th><th>ديسمبر</th><th>يناير</th><th>فبراير</th><th>ملاحظات</th></tr>
+    <tr><td>إعلانات رسايل</td><td class="n">400</td><td class="n">350</td><td class="n">250</td><td>بتكلفة حوالي 10 ج للمحادثة</td></tr>
+    <tr><td>منصات العروض (وفرها وفيزيتا)</td><td class="n">250</td><td class="n">150</td><td class="n">100</td><td>عرض الدخول بس. بتجيب أعداد بسرعة في الشهر الأول</td></tr>
+    <tr><td>ريلز وUGC غير مدفوع</td><td class="n">150</td><td class="n">250</td><td class="n">350</td><td>بيكبر كل شهر مع المحتوى</td></tr>
+    <tr><td>شراكات وإنفلونسرز وجروبات</td><td class="n">300</td><td class="n">250</td><td class="n">200</td><td>أقوى مصدر في ديسمبر</td></tr>
+    <tr><td>ترشيحات العميلات</td><td class="n">50</td><td class="n">150</td><td class="n">200</td><td>بيكبر مع عدد العميلات</td></tr>
+    <tr><td>جوجل مابس والداتا القديمة</td><td class="n">50</td><td class="n">100</td><td class="n">150</td><td>بيكبر مع الريفيوهات</td></tr>
+    <tr class="total"><td>الإجمالي</td><td class="n">1,200</td><td class="n">1,250</td><td class="n">1,250</td><td></td></tr>
+  </table>
+  <p>في ديسمبر الاعتماد على المصادر السريعة: الإعلانات، ومنصات العروض، والشراكات. ومع كل شهر الاعتماد بينتقل للمحتوى والترشيحات وجوجل، ودول أرخص وبيدوموا أكتر.</p>
+  <h3>مسرّعات الشهر الأول</h3>
+  <ul>
+    <li><b>الإعلانات من الأسبوع الأول:</b> التجهيز يتضغط في 5 أيام، ونطلع بأول حملة رسائل بأقوى عرضين على طول.</li>
+    <li><b>عرض دخول قوي ومحدود:</b> "أول 300 عميلة" بسعر افتتاح على الهيدرافيشيال أو التنظيف العميق. ده اللي هيجيب الأعداد، والمكسب من الباكدجات بعدين.</li>
+    <li><b>وفرها وفيزيتا:</b> عرض الدخول بس عليهم لمدة شهر. بيجيبوا عميلات بتدور على عرض، ودورنا نحولهم لباكدجات جوه العيادة.</li>
+    <li><b>10 إنفلونسرز صغيرين في ديسمبر</b> بدل 5، كلهم من مصر الجديدة ومدينة نصر والرحاب، مقابل جلسة.</li>
+    <li><b>15 شراكة في أول أسبوعين:</b> جيمات وصالونات وميكب أرتستس ومحلات عرايس، وكل شراكة بكود خصم خاص.</li>
+    <li><b>الداتا القديمة:</b> رسالة لكل العميلات القدام في أول أسبوع.</li>
+    <li><b>سعة العيادة:</b> 300 عميلة جديدة + اللي بيرجعوا = حوالي 15 جلسة في اليوم. لازم نتأكد إن العيادة تستحمل قبل ما نزود الصرف.</li>
+  </ul>
+</section>
+
+<!-- 3 -->
+<section class="pb">
+  <h2><span class="sec-no">3</span>الهوية والرسالة</h2>
+  <p><b>الموقع في السوق:</b> بين السلاسل الغالية (Be Happy، Hollywood) وعيادات الخصم على فيزيتا. One Rose = <b>جودة عيادات الكبار بسعر معقول وبوضوح.</b></p>
+  <div class="note"><b>جملة الهوية المقترحة:</b> "One Rose… جودة تستاهليها، وسعر تقدري عليه."<br><span class="muted">بدائل: "خامات أصلية. دكاترة متخصصين. سعر واضح." · "جمالك بإيد أمينة."</span></div>
+  <h3>إزاي نثبت الجودة (مش بس نقولها)</h3>
+  <div class="grid2">
+    <div class="card"><div class="k">الخامات</div><p>نفتح علبة البوتوكس والفيلر قدام الكاميرا، ونوري السيريال نمبر واسم الماركة.</p></div>
+    <div class="card"><div class="k">الدكاترة</div><p>الدكتورة في الواجهة: بتشرح وبتجاوب أسئلة. ده بيكسب الثقة اللي العيادات المعتمدة على اسم دكتور بتاخدها.</p></div>
+    <div class="card"><div class="k">السعر</div><p>"يبدأ من" مكتوب على كل خدمة. الشفافية دي مش موجودة عند أغلب المنافسين.</p></div>
+    <div class="card"><div class="k">التجربة</div><p>رد في 5 دقايق، استشارة قبل أي حقن، ومتابعة بعد الجلسة. حاجات صغيرة بتفرق.</p></div>
+  </div>
+  <h3>قواعد التصميم الجديدة</h3>
+  <ul>
+    <li>نبطل البوسترات الدهبي المزحومة. نستخدم ألوان البراند (النبيتي والروز) ومساحات فاضية وصور حقيقية من العيادة.</li>
+    <li>عرض واحد في التصميم. السعر كبير وواضح، وتحته جملة واحدة.</li>
+    <li>الفيديو أولًا. التصميمات للعروض والستوري والهايلايتس.</li>
+  </ul>
+</section>
+
+<!-- 4 -->
+<section>
+  <h2><span class="sec-no">4</span>الجمهور</h2>
+  <div class="grid2">
+    <div class="card"><div class="k">أ · الأولوية الأولى</div><h4>مصر الجديدة والنزهة وشيراتون</h4><p>ستات 28–50، دخل متوسط لعالي، قريبين من العيادة. بيدوروا على بوتوكس وفيلر وسكين بوستر. بتهمهم الثقة والراحة.</p></div>
+    <div class="card"><div class="k">ب · الأولوية التانية</div><h4>مدينة نصر</h4><p>ستات 23–40، بيقارنوا الأسعار. مدخلهم الهيدرافيشيال والتنظيف وعلاج الحبوب والتصبغات.</p></div>
+    <div class="card"><div class="k">ج · فرصة</div><h4>الرحاب والتجمع</h4><p>ستات 25–45، دخل أعلى، والرحاب مفيهاش منافس قوي. مدخلهم النضارة والـGlass Skin والباكدجات. بنوصلهم بالإعلانات وجروبات الكمبوندات.</p></div>
+    <div class="card"><div class="k">د · الشهر التالت</div><h4>الرجالة</h4><p>اختبار صغير على علاجات الشعر (PRP، إكسوسومز، علاج الصلع)، بإعلانات وتصميمات منفصلة.</p></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="pb">
+  <h2><span class="sec-no">5</span>العروض</h2>
+  <p>العيادة عندها عروض قوية، فلازم نرتبها صح عشان تجيب أعداد ومتخسرش. الأرقام هتتحط لما الأسعار توصل.</p>
+  <table>
+    <tr><th>النوع</th><th>الهدف منه</th><th>اقتراح</th><th>فين يتعرض</th></tr>
+    <tr><td><b>عرض الدخول</b></td><td>نجيب العميلة لحد العيادة</td><td>هيدرافيشيال أو تنظيف عميق بسعر افتتاح <span class="ph">[سعر]</span>، أول 150 حجز بس</td><td>الإعلانات والريلز</td></tr>
+    <tr><td><b>العرض البطل</b></td><td>المكسب الأساسي</td><td>بوتوكس 3 مناطق بسعر ثابت <span class="ph">[سعر]</span> + استشارة ببلاش</td><td>الإعلانات + الواتساب</td></tr>
+    <tr><td><b>باكدج إشراقة</b></td><td>قيمة أعلى للعميلة</td><td>هيدرافيشيال + سكين بوستر + ميزو <span class="ph">[سعر]</span></td><td>جوه العيادة والواتساب</td></tr>
+    <tr><td><b>باكدج شباب</b></td><td>قيمة أعلى</td><td>بوتوكس + فيلر تحت العين <span class="ph">[سعر]</span></td><td>جوه العيادة والواتساب</td></tr>
+    <tr><td><b>باكدج شعر</b></td><td>عميلة بترجع 3 مرات</td><td>3 جلسات PRP + ميزو شعر + ديتوكس فروة <span class="ph">[سعر]</span></td><td>الإعلانات + الواتساب</td></tr>
+    <tr><td><b>هاتي صاحبتك</b></td><td>عملاء جداد ببلاش تقريبًا</td><td>الاتنين ياخدوا خصم <span class="ph">[%]</span> أو جلسة تنظيف هدية</td><td>بعد كل جلسة + الستوري</td></tr>
+    <tr><td><b>One Rose Card</b></td><td>رجوع وترشيحات</td><td>لأول 200 عميلة: خصم ثابت <span class="ph">[%]</span> لمدة 6 شهور</td><td>أسبوع الافتتاح</td></tr>
+  </table>
+  <ul>
+    <li>كل عرض ليه مدة أو عدد محدود.</li>
+    <li>الخصم مش على كل حاجة. العرض في الإعلان، والباكدج بيتباع في الواتساب وجوه العيادة.</li>
+    <li>عرض الكافيار بـ499 يتوقف لحد ما نشوف نتايج العروض الجديدة.</li>
+  </ul>
+  <h3>العروض حسب الموسم</h3>
+  <table>
+    <tr><th style="width:34mm">الفترة</th><th>الفكرة</th></tr>
+    <tr><td>دلوقتي – 20 ديسمبر</td><td>ويتليست الافتتاح: "سجلي دلوقتي واحجزي عرض الافتتاح قبل أي حد"</td></tr>
+    <tr><td>آخر ديسمبر</td><td>أسبوع الافتتاح + تجهيز سهرة راس السنة</td></tr>
+    <tr><td>يناير</td><td>"New Year, New Skin": باكدجات بداية السنة</td></tr>
+    <tr><td>1–7 فبراير</td><td>"قبل رمضان": آخر فرصة للحقن قبل الصيام</td></tr>
+    <tr><td>رمضان (~8 فبراير)</td><td>مواعيد بعد الفطار، وتجهيز العيد من الأسبوع التالت. عيد الحب جوه رمضان، فنعمله بشكل هادي: "هدية لنفسك أو لحد بتحبيه"</td></tr>
+  </table>
+</section>
+
+<!-- 6 -->
+<section class="pb">
+  <h2><span class="sec-no">6</span>الإعلانات والميزانية</h2>
+  <table>
+    <tr><th>الشهر</th><th>الميزانية</th><th>في اليوم تقريبًا</th><th>التركيز</th></tr>
+    <tr><td>ديسمبر</td><td class="n">4,000 ج</td><td class="n">~130 ج</td><td>أول أسبوع اختبار 4 عروض، وبعده الفلوس للي كسب + الافتتاح</td></tr>
+    <tr><td>يناير</td><td class="n">3,500 ج</td><td class="n">~115 ج</td><td>العروض اللي كسبت + إعادة استهداف</td></tr>
+    <tr><td>فبراير</td><td class="n">2,500 ج</td><td class="n">~85 ج</td><td>قبل رمضان + إعادة استهداف + اختبار الرجالة. المحتوى والترشيحات بيشيلوا أكتر</td></tr>
+    <tr class="total"><td>الإجمالي</td><td class="n">10,000 ج</td><td></td><td></td></tr>
+  </table>
+  <h3>إعدادات الحملة</h3>
+  <ul>
+    <li><b>الهدف:</b> رسائل (Click-to-WhatsApp)، والتحسين على المحادثات. مش تفاعل.</li>
+    <li><b>المناطق:</b> مصر الجديدة والنزهة وشيراتون (4 كم حوالين العيادة)، مدينة نصر، الرحاب، التجمع الخامس. كل منطقة في Ad Set لوحدها عشان نعرف أنهي أحسن.</li>
+    <li><b>الجمهور:</b> ستات 23–50، من غير اهتمامات كتير، ونسيب الإعلان يتعلم.</li>
+    <li><b>التصميمات:</b> 2–3 لكل عرض. فيديو ريل حقيقي + UGC + تصميم واحد.</li>
+    <li><b>التقسيم:</b> 60% عروض الدخول والعرض البطل، 20% إعادة استهداف للي اتفاعلوا أو بعتوا ماحجزوش، 20% تمويل أحسن ريل نزل.</li>
+  </ul>
+  <h3>قواعد الصرف</h3>
+  <table>
+    <tr><th>المؤشر</th><th>الهدف</th><th>القرار</th></tr>
+    <tr><td>تكلفة المحادثة</td><td>أقل من 15 ج</td><td>لو أكتر من 25 ج بعد 3 أيام: نغير التصميم</td></tr>
+    <tr><td>تكلفة الحجز</td><td>أقل من 100 ج</td><td>لو أكتر من 200 ج: نراجع العرض والرد على الواتساب</td></tr>
+    <tr><td>نسبة الحجز من المحادثات</td><td>30% فأكتر</td><td>لو أقل من 15%: المشكلة في البيع مش في الإعلان</td></tr>
+  </table>
+  <p class="muted">الأرقام دي أهداف نبدأ بيها، وهتتظبط بعد أول أسبوعين من الداتا الحقيقية. للمقارنة: الحملة اللي فاتت كانت 2,400 ج للحجز.</p>
+</section>
+
+<!-- 7 -->
+<section class="pb">
+  <h2><span class="sec-no">7</span>المحتوى</h2>
+  <p>كل شهر: 10 ريلز + 3–5 UGC + تصميمات بلا حدود. الموديلز هنستخدمهم في الريلز والـUGC. المحتوى هو اللي هيشيل الجزء الأكبر من الهدف.</p>
+  <table>
+    <tr><th>المحور</th><th style="width:22mm">ريلز/شهر</th><th>الهدف منه</th></tr>
+    <tr><td>جوه الجلسة (هيدرافيشيال بالـASMR، تجهيز البوتوكس، فتح الخامات)</td><td class="n">3</td><td>مشاهدات كتير وإثبات الجودة</td></tr>
+    <tr><td>الدكتورة بتجاوب</td><td class="n">3</td><td>الثقة، والرد على المخاوف</td></tr>
+    <tr><td>رحلة عميلة وقبل/بعد (بموافقة مكتوبة)</td><td class="n">2</td><td>إقناع</td></tr>
+    <tr><td>عروض وافتتاح</td><td class="n">2</td><td>حجوزات مباشرة</td></tr>
+  </table>
+  <h3>أول 10 ريلز (ديسمبر)</h3>
+  <table>
+    <tr><th style="width:8mm">#</th><th>الهوك (أول 2 ثانية)</th><th>الفكرة</th></tr>
+    <tr><td class="n">1</td><td>"دي اللي بتطلع من وشك في جلسة هيدرافيشيال واحدة"</td><td>لقطة علبة الشفط بعد الجلسة + النتيجة</td></tr>
+    <tr><td class="n">2</td><td>"البوتوكس هيخلي وشي جامد؟"</td><td>الدكتورة بترد في 20 ثانية</td></tr>
+    <tr><td class="n">3</td><td>"إزاي تعرفي إن البوتوكس أصلي؟"</td><td>فتح العلبة قدام الكاميرا والسيريال</td></tr>
+    <tr><td class="n">4</td><td>"قعدت سنين أداري الحبوب…"</td><td>UGC: موديل بتحكي رحلتها مع علاج الحبوب</td></tr>
+    <tr><td class="n">5</td><td>"إزاي توصلي One Rose في دقيقة"</td><td>من مترو النزهة للدور الرابع، وجولة في العيادة</td></tr>
+    <tr><td class="n">6</td><td>"فيلر ولا سكين بوستر؟"</td><td>الدكتورة بتشرح الفرق ببساطة</td></tr>
+    <tr><td class="n">7</td><td>"شعري كان بيقع بالكوم"</td><td>رحلة PRP شعر، الجلسة الأولى</td></tr>
+    <tr><td class="n">8</td><td>"افتتاح One Rose… والويتليست فتحت"</td><td>عد تنازلي للافتتاح + الحجز المبكر</td></tr>
+    <tr><td class="n">9</td><td>"جلسة تنظيف عميق بالخطوات"</td><td>ASMR من غير كلام، بموسيقى هادية</td></tr>
+    <tr><td class="n">10</td><td>"3 حاجات بتبوظ بشرتك في الشتا"</td><td>نصايح من الدكتورة، وفي الآخر العرض</td></tr>
+  </table>
+  <h3>قواعد المحتوى</h3>
+  <ul>
+    <li>الكلام بالمصري، والتصوير بالموبايل عادي. الحقيقي بيكسب اللامع.</li>
+    <li>كل ريل ينتهي بـCTA واحد: "ابعتي كلمة <b>نضارة</b> على الواتساب". كل ريل بكلمة مختلفة عشان نعرف الحجز جه منين.</li>
+    <li>3 ستوري في اليوم على الأقل: كواليس، استطلاعات، ريفيوهات.</li>
+    <li>من غير وعود طبية مبالغ فيها ("نتيجة مضمونة 100%"، "هيشيل التجاعيد للأبد"). ده بقى عليه رقابة.</li>
+  </ul>
+</section>
+
+<!-- 8 -->
+<section class="pb">
+  <h2><span class="sec-no">8</span>الواتساب والبيع</h2>
+  <div class="note dark">لو الرسايل بتضيع، أي فلوس على الإعلانات هتضيع معاها. ده أهم جزء في الخطة.</div>
+  <div class="grid3">
+    <div class="card"><div class="k">الإعداد</div><ul>
+      <li>رقم واتساب بيزنس واحد لكل حاجة</li>
+      <li>الماسنجر والإنستجرام بيحولوا للواتساب</li>
+      <li>Labels: جديد، اتحجز، حضر، ماجاش، متابعة</li>
+      <li>كتالوج بالخدمات و"يبدأ من"</li></ul></div>
+    <div class="card"><div class="k">سرعة الرد</div><ul>
+      <li>رد في أقل من 5 دقايق في مواعيد الشغل</li>
+      <li>رد أوتوماتيك برة المواعيد، والمتابعة أول حاجة الصبح</li>
+      <li>شخص واحد مسؤول + بديل</li></ul></div>
+    <div class="card"><div class="k">تقليل الغياب</div><ul>
+      <li>تأكيد قبل الميعاد بيوم وقبله بساعتين</li>
+      <li>لوكيشن + فيديو "إزاي توصلي"</li>
+      <li>عربون صغير على العروض المحدودة <span class="ph">[حسب العيادة]</span></li></ul></div>
+  </div>
+  <h3>سكريبت الرد</h3>
+  <ol class="steps">
+    <li><div><b>الترحيب + سؤال:</b> "أهلًا بيكي في One Rose 🌹 تحبي نساعدك في إيه؟ بشرة، شعر، ولا حقن؟"</div></li>
+    <li><div><b>نفهم المشكلة:</b> "إيه أكتر حاجة مضايقاكي؟ من إمتى؟"</div></li>
+    <li><div><b>نرشح خدمة واحدة:</b> "الأنسب ليكي <span class="ph">[الخدمة]</span>. بتعمل <span class="ph">[النتيجة]</span> في <span class="ph">[مدة]</span>."</div></li>
+    <li><div><b>العرض والسعر بوضوح:</b> "سعرها <span class="ph">[سعر]</span>، ومعاها استشارة ببلاش مع الدكتورة."</div></li>
+    <li><div><b>نقفل بميعاد:</b> "عندنا بكرة الساعة 4 أو الخميس الساعة 7. أنهي أنسب ليكي؟"</div></li>
+  </ol>
+  <h3>المتابعة للي ماحجزش</h3>
+  <ul>
+    <li><b>بعد يوم:</b> "لسه العرض متاح، تحبي أحجزلك؟"</li>
+    <li><b>بعد 3 أيام:</b> ريل أو صورة قبل وبعد للخدمة اللي سألت عنها.</li>
+    <li><b>بعد أسبوع:</b> "فاضل <span class="ph">[عدد]</span> أماكن في العرض."</li>
+  </ul>
+  <h3>التقرير اليومي (شيت بسيط)</h3>
+  <p>كل محادثة يتسجل فيها: الاسم، الرقم، المنطقة، المصدر (إعلان، ريل، ترشيح، جوجل، شراكة)، الخدمة، اتحجز ولا لأ، حضر ولا لأ، دفع كام. من غير الشيت ده مش هنعرف إيه اللي شغال.</p>
+</section>
+
+<!-- 9 -->
+<section class="pb">
+  <h2><span class="sec-no">9</span>مصادر العملاء غير الإعلانات</h2>
+  <div class="grid2">
+    <div class="card"><div class="k">جوجل مابس</div><h4>هدف: 100 ريفيو في 90 يوم</h4><p>نظبط البروفايل (صور، خدمات، مواعيد، الدور الرابع). كود QR في الريسيبشن، ورسالة بعد كل جلسة فيها لينك الريفيو.</p></div>
+    <div class="card"><div class="k">الترشيحات</div><h4>هاتي صاحبتك</h4><p>كارت بعد كل جلسة ورسالة واتساب. العميلة الراضية هي أرخص طريقة نجيب بيها عميلة جديدة.</p></div>
+    <div class="card"><div class="k">الشراكات</div><h4>10 شراكات في أول شهر</h4><p>جيمات ستات، صالونات وميكب أرتستس، محلات فساتين وعرايس، صيدليات في مصر الجديدة ومدينة نصر والرحاب. خصم لعملائهم وعمولة أو تبادل.</p></div>
+    <div class="card"><div class="k">جروبات المناطق</div><h4>الرحاب ومدينة نصر ومصر الجديدة</h4><p>جروبات فيسبوك الكبيرة للأمهات والسكان. بوستات قيمة من الدكتورة، ومش إعلانات مباشرة.</p></div>
+    <div class="card"><div class="k">إنفلونسرز صغيرين</div><h4>5–10 في الشهر</h4><p>صناع محتوى من المنطقة (5–50 ألف متابع)، مقابل جلسة. أرخص وأصدق من الكبار.</p></div>
+    <div class="card"><div class="k">العميلات القدام</div><h4>رسالة رجوع</h4><p>أي داتا موجودة: رسالة "وحشتينا" + عرض الافتتاح.</p></div>
+  </div>
+  <div class="note"><b>الويب سايت:</b> في يناير، صفحة هبوط واحدة (الخدمات، الدكاترة، الموقع، زرار واتساب). الموقع الكامل بعد الـ90 يوم.</div>
+</section>
+
+<!-- 10 -->
+<section class="pb">
+  <h2><span class="sec-no">10</span>خطة الـ90 يوم</h2>
+  <div class="phase"><div class="when"><b>المرحلة 1 · تجهيز سريع وانطلاق</b><span>أول 5 أيام في ديسمبر</span></div><ul>
+    <li>وقف الحملة القديمة، والهوية الجديدة على كل الأكونتات.</li>
+    <li>نظام الواتساب: الإعداد، السكريبت، الشيت، وتدريب الشخص المسؤول. ده لازم يخلص قبل أول إعلان.</li>
+    <li>تصوير أول 4 ريلز + 2 UGC في يوم واحد، وإعلانات الرسائل تبدأ بيهم.</li>
+    <li>رسالة للداتا القديمة، وعرض الدخول على وفرها وفيزيتا، وجوجل مابس.</li></ul></div>
+  <div class="phase"><div class="when"><b>المرحلة 2 · ضغط وويتليست</b><span>باقي ديسمبر</span><br><em>هدف ديسمبر: 300 عميلة</em></div><ul>
+    <li>إعلانات رسائل على 4 عروض، وبعد 5–7 أيام نوقف أضعف عرضين.</li>
+    <li>15 شراكة و10 إنفلونسرز صغيرين.</li>
+    <li>باقي الريلز والـUGC، وويتليست الافتتاح وعد تنازلي.</li>
+    <li>متابعة يومية: لو أقل من 10 حجوزات في اليوم، نزود العرض أو الصرف على طول.</li></ul></div>
+  <div class="phase"><div class="when"><b>المرحلة 3 · الافتتاح</b><span>آخر ديسمبر – يناير</span><br><em>هدف يناير: 300 عميلة</em></div><ul>
+    <li><b>One Rose Day:</b> تحليل بشرة ببلاش، الموديلز بيعملوا جلسات قدام الناس، 5–10 إنفلونسرز من المنطقة، وسحب على باكدج.</li>
+    <li>أسبوع الافتتاح: أقوى عروض + One Rose Card لأول 200.</li>
+    <li>عملاء ديسمبر يرجعوا بالباكدجات ويجيبوا صحابهم.</li>
+    <li>نشغل "هاتي صاحبتك" ونجمع الريفيوهات.</li>
+    <li>صفحة الهبوط.</li></ul></div>
+  <div class="phase"><div class="when"><b>المرحلة 4 · تكبير وموسم رمضان</b><span>فبراير</span><br><em>هدف فبراير: 300 عميلة</em></div><ul>
+    <li>"قبل رمضان" في أول أسبوع، وتجهيز العيد من الأسبوع التالت في رمضان.</li>
+    <li>إعادة استهداف كل اللي سألوا وماحجزوش.</li>
+    <li>اختبار صغير للرجالة على علاجات الشعر.</li>
+    <li>نكبر الشراكات اللي جابت نتيجة.</li></ul></div>
+</section>
+
+<!-- 11 -->
+<section class="pb">
+  <h2><span class="sec-no">11</span>الأرقام اللي هنتابعها</h2>
+  <table>
+    <tr><th>المؤشر</th><th>كل قد إيه</th><th>ديسمبر</th><th>يناير</th><th>فبراير</th></tr>
+    <tr><td>محادثات جديدة (~40 في اليوم)</td><td>يومي</td><td class="n">1,200</td><td class="n">1,250</td><td class="n">1,250</td></tr>
+    <tr><td>حجوزات (~12 في اليوم)</td><td>يومي</td><td class="n">360</td><td class="n">360</td><td class="n">360</td></tr>
+    <tr><td>عميلات جداد حضروا (~75 في الأسبوع)</td><td>أسبوعي</td><td class="n">300</td><td class="n">300</td><td class="n">300</td></tr>
+    <tr><td>نسبة الغياب</td><td>أسبوعي</td><td class="n">&lt; 20%</td><td class="n">&lt; 17%</td><td class="n">&lt; 15%</td></tr>
+    <tr><td>تكلفة الحجز من الإعلانات</td><td>أسبوعي</td><td class="n">&lt; 120 ج</td><td class="n">&lt; 100 ج</td><td class="n">&lt; 100 ج</td></tr>
+    <tr><td>ريفيوهات جوجل (تراكمي)</td><td>أسبوعي</td><td class="n">25</td><td class="n">60</td><td class="n">100</td></tr>
+    <tr><td>متوسط فاتورة العميلة</td><td>شهري</td><td colspan="3"><span class="ph">[بعد الأسعار]</span></td></tr>
+  </table>
+  <div class="note">اجتماع أسبوعي مع العيادة (نص ساعة): الأرقام، إيه اللي اشتغل، وإيه اللي هيتغير الأسبوع الجاي.</div>
+</section>
+
+<!-- 12 -->
+<section>
+  <h2><span class="sec-no">12</span>المطلوب من العيادة عشان نبدأ</h2>
+  <ol class="need">
+    <li>الأسعار وتكلفة الخامات التقريبية.</li>
+    <li>العروض اللي في دماغهم، وأقل سعر ينفع ننزله.</li>
+    <li>ميعاد الافتتاح بالظبط، وأقصى عدد عميلات في اليوم.</li>
+    <li>أسماء الدكاترة ومواعيد تصوير ثابتة كل أسبوع.</li>
+    <li>أسماء ماركات الخامات (للمحتوى وللقانون).</li>
+    <li>شخص مسؤول عن الواتساب يلتزم بالسكريبت والشيت.</li>
+    <li>الهوية الجديدة (اللوجو والألوان).</li>
+    <li>داتا العميلات القدام لو موجودة.</li>
+  </ol>
+</section>
+
+</body>
+</html>
