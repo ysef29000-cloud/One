@@ -9,11 +9,11 @@ def pin(q):
 
 # (category, format, headline, text or slides, cta, caption, visual, (pinterest query, instagram handle, what to take))
 D = [
- ("Teaser", POST, "حاجة حلوة بتتفتح في النزهة", "One Rose · 15.12",
-  "ابعتي «Opening» وتوصلك الأخبار الأول",
-  "عيادة جلدية وليزر وتجميل في مصر الجديدة، جنب مترو النزهة. الباب بيتفتح يوم 15/12.",
-  "وردة حمرا لسه مقفولة (برعم) ماكرو على خلفية سودا، ونقطة مية عليها. التاريخ 15.12 كبير ورفيع تحت، واللوجو صغير في الركن.",
-  ("luxury beauty brand coming soon teaser minimal dark", "rhode", "الغموض: صورة واحدة قوية وكلام قليل جدًا ومساحة فاضية كبيرة")),
+ ("One Rose", POST, "وردة واحدة… تكفي", "جلدية وليزر وتجميل في النزهة. كل الخدمات شغالة، واحجزي من دلوقتي.",
+  "ابعتي «حجز»",
+  "One Rose في مصر الجديدة، جنب مترو النزهة. كل الخدمات شغالة، والـ Christmas Offer بدأ. ابعتيلنا واحجزي.",
+  "وردة حمرا واحدة مفتوحة ماكرو على خلفية سودا، ونقطة مية عليها. الجملة صغيرة تحت، واللوجو في الركن.",
+  ("luxury beauty brand single red rose dark minimal post", "rhode", "صورة واحدة قوية وكلام قليل جدًا ومساحة فاضية كبيرة")),
 
  ("Christmas Offer", POST, "Buy One, Get One", "ليزر لأي منطقة في الجسم… الجلسة التانية علينا.",
   "ابعتي «Christmas»",
@@ -65,7 +65,7 @@ D = [
 
  ("One Rose × Richie", POST, "One Rose × Richie", "3 سنين في مصر، وتركيبات متجهزة مع خبراء جلدية في لندن. ومنتجاتها كلها موجودة عندنا.",
   "ابعتي «Richie»",
-  "اخترنا Richie علشان تركيباتها وتركيزاتها. منتجاتها موجودة عندنا في One Rose، واستنونا في الـ Opening يوم 15/12.",
+  "اخترنا Richie علشان تركيباتها وتركيزاتها. منتجاتها موجودة عندنا في One Rose، واستنونا في الـ Opening [التاريخ].",
   "الكريمات التلاتة على رخامة بيضا، ومتصورين من فوق بظلال ناعمة. One Rose × Richie بخط رفيع في النص.",
   ("brand collaboration announcement post skincare flat lay", "summerfridays", "إعلان الكولاب بصورة منتجات نضيفة وعلامة × بين الاسمين")),
 
@@ -75,29 +75,29 @@ D = [
   "كل سلايد: الجملة الغلط مشطوب عليها بخط روز، وتحتها الصح. من غير إيموجي.",
   ("myth vs fact carousel instagram strikethrough typography", "theordinary", "الشطب على الجملة الغلط فكرة بصرية بتشرح نفسها")),
 
- ("Opening", STORY, "فاضل يومين", "ستيكر عد تنازلي للـ Opening.",
-  "ستيكر Remind me",
+ ("Christmas Offer", STORY, "الـ Christmas Offer فاضله [عدد] أيام", "ستيكر عد تنازلي لآخر يوم في العرض.",
+  "ستيكر Remind me + لينك الواتساب",
   "—",
-  "رقم 2 ضخم بالروز على أسود، ووردة بتتفتح. العداد تحت.",
+  "الرقم ضخم بالروز على أسود، وشريطة حمرا رفيعة. العداد تحت.",
   ("countdown instagram story luxury minimal", "byredo", "رقم واحد ضخم على خلفية غامقة")),
 
- ("Opening", POST, "بكرة", "الباب بيتفتح يوم 15/12. في هدايا وOffer كتير مستنياكي.",
-  "ابعتي «Opening»",
-  "بكرة الـ Opening في One Rose، جنب مترو النزهة. تعالي، في هدايا وOffer كتير.",
-  "باب العيادة نصه مفتوح، والنور الدافي طالع من جوه. كلمة «بكرة» كبيرة على الباب.",
-  ("door ajar warm light luxury opening teaser", "aesop", "صورة المكان نفسه بتعمل الفضول")),
+ ("Christmas Offer", CAR, "Christmas Wishlist", ["الغلاف: «Christmas Wishlist» بخط إيد على ورقة", "ليزر أي منطقة: Buy One, Get One (علامة صح)", "جسم كامل بـ1800 + ديرما بن هدية (علامة صح)", "جلسة من اختيارك بـ399 (علامة صح)", "آخر سلايد: «ابعتي الليستة لـ…» وابعتي «Christmas»"],
+  "ابعتي «Christmas»",
+  "عملنالك الـ Wishlist بتاعة الكريسماس. منشني اللي لازم تشوفها، أو ابعتيها لحد يجيبهالك هدية.",
+  "ورقة Wishlist مكتوبة بخط إيد على رخامة، وجنبها وردة وشريطة حمرا. كل عرض بعلامة صح بالروز.",
+  ("christmas wishlist flat lay handwritten paper aesthetic", "glossier", "الليستة المكتوبة بخط إيد بتخلي العرض شخصي ومش إعلان")),
 
- ("Opening", POST, "النهارده", "One Rose بقت مفتوحة. هدايا وOffer كتير طول اليوم.",
-  "ابعتي «Opening» أو تعالي على طول",
-  "النهارده الـ Opening! مستنيينكم في One Rose، جنب مترو النزهة. [المواعيد].",
-  "الريسيبشن بالورد الأحمر، والتاريخ 15.12 كبير. لوكيشن بسيط تحت (جنب مترو النزهة).",
-  ("grand opening post luxury clinic flowers", "chanel.beauty", "صورة المكان في أحلى حالاته بدل الجرافيك")),
+ ("توعية", CAR, "قبل جلسة الليزر: 4 حاجات", ["الغلاف: العنوان", "احلقي المنطقة بالموس قبلها بيوم", "مفيش شمع ولا ملقاط قبلها بـ4 أسابيع", "مفيش شمس ولا تان قبلها بأسبوعين", "تعالي من غير كريمات ولا بارفان على المنطقة"],
+  "احفظي البوست وابعتي «ليزر»",
+  "علشان تاخدي أحسن نتيجة من جلستك. احفظيه وابعتيه لصاحبتك اللي حاجزة.",
+  "علامة صح كبيرة بالروز جنب كل نقطة، وصورة ماكرو صغيرة (موس، شمس، كريم).",
+  ("before laser checklist carousel aesthetic clinic", "drunkelephant", "أيقونة واحدة كبيرة لكل نقطة")),
 
- ("Opening", CAR, "شكرًا إنكم كنتوا معانا", ["الغلاف: صورة جماعية من يوم الافتتاح", "4 صور من اليوم: الناس والورد والجلسات", "آخر سلايد: الـ Offer لسه شغال · ابعتي «Opening»"],
-  "ابعتي «Opening»",
-  "شكرًا لكل اللي جه وشاركنا اليوم. ولسه الـ Offer شغال للي ملحقتش.",
-  "صور حقيقية من اليوم بلون دافي واحد (نفس الفلتر في كل الصور)، ومن غير كلام كتير.",
-  ("event recap carousel instagram warm film photos", "glossier", "صور حقيقية بإحساس فيلم، ومش متظبطة زيادة")),
+ ("آراء", POST, "قالوا عننا", "ريفيو حقيقي من عميلة (بموافقتها، ومن غير اسمها كامل).",
+  "ابعتي «حجز»",
+  "شكرًا على كلامك الحلو.",
+  "الريفيو مكتوب بخط كبير كأنه اقتباس في مجلة، وتحته الحرف الأول من اسمها. من غير سكرين شوت.",
+  ("customer review quote post editorial typography", "aesop", "الريفيو كاقتباس مجلة بدل سكرين شوت")),
 
  ("الخدمات", POST, "ليزر إزالة الشعر", "جلسات بأحدث جهاز. والـ Christmas Offer لسه شغال: Buy One, Get One.",
   "ابعتي «ليزر»",
@@ -165,11 +165,11 @@ D = [
   "جدول مقارنة بلونين: الفيلر بالأسود والسكين بوستر بالروز.",
   ("comparison carousel instagram two columns minimal beauty", "theordinary", "مقارنة بعمودين ولونين بس")),
 
- ("آراء", POST, "قالوا عننا", "ريفيو حقيقي من عميلات أسبوع الافتتاح (بموافقة العميلة، ومن غير اسمها كامل).",
-  "ابعتي «حجز»",
-  "شكرًا على كلامك الحلو. وده من أول أسبوع.",
-  "الريفيو مكتوب بخط كبير كأنه اقتباس في مجلة، وتحته الحرف الأول من اسمها. من غير سكرين شوت.",
-  ("customer review quote post editorial typography", "aesop", "الريفيو كاقتباس مجلة بدل سكرين شوت")),
+ ("نتيجة", POST, "قبل وبعد: ديرما بن", "صورة قبل وبعد من جلسات موديل 2 (بموافقة مكتوبة).",
+  "ابعتي «ديرما»",
+  "ملمس البشرة قبل وبعد جلسات الديرما بن. نفس الإضاءة ونفس الزاوية.",
+  "لقطة ماكرو لملمس الخد قبل وبعد، فوق وتحت، وخط روز رفيع بينهم.",
+  ("before after texture macro skin clinic post", "skinceuticals", "مقارنة الملمس بالماكرو بنفس الإضاءة")),
 
  ("الخدمات", POST, "شعرك بيقع؟", "باكدج الشعر: 3 جلسات PRP + ميزو شعر + ديتوكس فروة بـ[سعر].",
   "ابعتي «شعر»",
@@ -190,21 +190,39 @@ D = [
   ("new year 2027 minimal typography post creative", "jacquemus", "رقم السنة نفسه بيتحول لعنصر من البراند")),
 ]
 
+OPEN = [
+ ("Opening", POST, "بكرة", "الـ Opening الكبير بكرة. في هدايا وOffer كتير مستنياكي.",
+  "ابعتي «Opening»",
+  "بكرة الـ Opening في One Rose، جنب مترو النزهة. تعالي، في هدايا وOffer كتير.",
+  "باب العيادة نصه مفتوح، والنور الدافي طالع من جوه. كلمة «بكرة» كبيرة على الباب.",
+  ("door ajar warm light luxury opening teaser", "aesop", "صورة المكان نفسه بتعمل الفضول")),
+ ("Opening", POST, "النهارده", "الـ Opening النهارده. هدايا وOffer كتير طول اليوم.",
+  "ابعتي «Opening» أو تعالي على طول",
+  "النهارده الـ Opening! مستنيينكم في One Rose، جنب مترو النزهة. [المواعيد].",
+  "الريسيبشن بالورد الأحمر، والتاريخ كبير. لوكيشن بسيط تحت (جنب مترو النزهة).",
+  ("grand opening post luxury clinic flowers", "chanel.beauty", "صورة المكان في أحلى حالاته بدل الجرافيك")),
+ ("Opening", CAR, "شكرًا إنكم كنتوا معانا", ["الغلاف: صورة جماعية من يوم الـ Opening", "4 صور من اليوم: الناس والورد والجلسات", "آخر سلايد: الـ Offer لسه شغال · ابعتي «Opening»"],
+  "ابعتي «Opening»",
+  "شكرًا لكل اللي جه وشاركنا اليوم. ولسه الـ Offer شغال للي ملحقتش.",
+  "صور حقيقية من اليوم بلون دافي واحد (نفس الفلتر في كل الصور)، ومن غير كلام كتير.",
+  ("event recap carousel instagram warm film photos", "glossier", "صور حقيقية بإحساس فيلم، ومش متظبطة زيادة")),
+]
 assert len(D) == 30, len(D)
 e = html.escape
 start = datetime.date(2026, 12, 2)
 DAYS = ["الإثنين", "التلات", "الأربع", "الخميس", "الجمعة", "السبت", "الحد"]
 
-def card(i, d):
+def card(i, d, dt=None):
     cat, fmt, head, body, cta, cap, vis, (q, ig, take) = d
     day = start + datetime.timedelta(days=i)
+    dt = dt or f"{DAYS[day.weekday()]} {day.day} ديسمبر"
     if isinstance(body, list):
         b = "<ol class='sl'>" + "".join(f"<li>{e(x)}</li>" for x in body) + "</ol>"
     else:
         b = f"<p>{e(body)}</p>"
     capr = "" if cap == "—" else f'<div class="row"><span>الكابشن</span><div>{e(cap)}</div></div>'
     return f'''<div class="d">
- <div class="top"><span class="no">{i+1:02d}</span><span class="cat">{e(cat)}</span><span class="fmt">{e(fmt)}</span><span class="dt">{DAYS[day.weekday()]} {day.day} ديسمبر</span></div>
+ <div class="top"><span class="no">{(i+1 if i<30 else "O"+str(i-29)):02}</span><span class="cat">{e(cat)}</span><span class="fmt">{e(fmt)}</span><span class="dt">{e(dt)}</span></div>
  <div class="hd">{e(head)}</div>
  <div class="row"><span>النص</span><div>{b}</div></div>
  <div class="row"><span>CTA</span><div><b class="cta">{e(cta)}</b></div></div>
@@ -217,9 +235,10 @@ def card(i, d):
 </div>'''
 
 cards = "\n".join(card(i, d) for i, d in enumerate(D))
+open_cards = "\n".join(card(30+i, d, dt) for i, (d, dt) in enumerate(zip(OPEN, ["قبل الـ Opening بيوم", "يوم الـ Opening", "بعد الـ Opening بيوم"])))
 fmts = [d[1] for d in D]
 tpl = pathlib.Path(__file__).with_name("content.tpl.html").read_text(encoding="utf-8")
-out = (tpl.replace("{{CARDS}}", cards).replace("{{N_POST}}", str(fmts.count(POST)))
+out = (tpl.replace("{{CARDS}}", cards).replace("{{OPEN}}", open_cards).replace("{{N_POST}}", str(fmts.count(POST)))
           .replace("{{N_CAR}}", str(fmts.count(CAR))).replace("{{N_STORY}}", str(fmts.count(STORY))))
 pathlib.Path(__file__).with_name("content.html").write_text(out, encoding="utf-8")
 print("ok", len(D), fmts.count(POST), fmts.count(CAR), fmts.count(STORY))
