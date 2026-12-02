@@ -13,7 +13,7 @@ D = [
   "احجزي من دلوقتي: ابعتي «حجز»",
   "One Rose في مصر الجديدة، جنب مترو النزهة. كل الخدمات شغالة، والـ Christmas Offer بدأ. ابعتيلنا واحجزي.",
   "موديل حقيقية مقصوصة من غير إطار وبتندمج مع الخلفية، وشها هادي وماسكة وردة حمرا طبيعية جنب خدها. خلفية كريم بملمس بلاستيك، وOne Rose كبيرة تحت الصورة، والجملة تحتها، وزرار روز «احجزي من دلوقتي».",
-  ("luxury beauty brand single red rose dark minimal post", "rhode", "صورة واحدة قوية وكلام قليل جدًا ومساحة فاضية كبيرة")),
+  ("glowing skin model holding pink rose beauty brand post", "rhode", "موديل بشرتها لامعة وكلام قليل جدًا ومساحة فاضية كبيرة")),
 
  ("Christmas Offer", POST, "Buy One, Get One", "ليزر لأي منطقة في الجسم… الجلسة التانية علينا.",
   "ابعتي «Christmas»",
@@ -144,8 +144,8 @@ D = [
  ("Christmas", POST, "Merry Christmas", "من One Rose ليكي. والـ Christmas Offer فاضله أيام.",
   "ابعتي «Christmas»",
   "Merry Christmas من One Rose. لسه تلحقي الـ Christmas Offer قبل ما يخلص.",
-  "وردة حمرا واحدة ملفوفة بشريطة دهبي رفيعة على أسود. من غير شجرة ولا بابا نويل.",
-  ("minimal christmas post luxury brand red rose", "diptyqueparis", "كريسماس هادي وفخم بتفصيلة واحدة")),
+  "وردة بينك واحدة ملفوفة بشريطة دهبي رفيعة على أسود. من غير شجرة ولا بابا نويل.",
+  ("minimal christmas post luxury brand pink rose", "diptyqueparis", "كريسماس هادي وفخم بتفصيلة واحدة")),
 
  ("عرض", POST, "هاتي صاحبتك", "إنتي وصاحبتك تاخدوا خصم [%] على أول جلسة.",
   "ابعتي «صاحبتي»",
