@@ -1,3 +1,4 @@
+import os
 import sys
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -6,7 +7,7 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.filterPen import FilterPen
 class TailPen(FilterPen):
     # shortens the R's curled foot: points low on the glyph and right of the bowl are pulled in
-    X0=540; F=0.62; Y=150
+    X0=540; F=float(os.environ.get("TAILF","0.62")); Y=150
     def _t(self,pts): return [((self.X0+(x-self.X0)*self.F) if (x>self.X0 and y<self.Y) else x, y) for x,y in pts]
     def moveTo(self,p): self._outPen.moveTo(self._t([p])[0])
     def lineTo(self,p): self._outPen.lineTo(self._t([p])[0])
