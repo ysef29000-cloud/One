@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Playfair+Display:ital,wght@1,600&family=Cairo:wght@700;800&display=block" rel="stylesheet">
+<style>
+html,body{margin:0}
+#c{position:relative;width:4320px;height:1350px;overflow:hidden;background:#E05A86}
+#c>*{position:absolute}
+.bg{left:0;top:0}
+.logo{width:150px}
+svg text{font-family:Montserrat;font-weight:900}
+.head{left:3320px;top:455px;color:#fff;line-height:.9}
+.head .x{font-family:'Playfair Display';font-style:italic;font-weight:600;font-size:118px;letter-spacing:1px}
+.head .o{font-family:Montserrat;font-weight:900;font-size:168px;letter-spacing:10px;margin-top:6px}
+.menu{left:3320px;top:770px;width:920px;color:#fff;font-family:Montserrat}
+.row{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0 20px;border-bottom:2px solid rgba(255,255,255,.45)}
+.row:first-child{border-top:2px solid rgba(255,255,255,.45)}
+.l{font-weight:600;font-size:34px;letter-spacing:.5px}
+.v{font-weight:800;font-size:42px}
+.v small{font-weight:600;font-size:30px}
+.cta{left:3320px;top:1215px;background:#fff;color:#151515;font-family:Cairo;font-weight:800;font-size:30px;padding:6px 36px 10px;border-radius:40px;direction:rtl}
+.loc{right:80px;top:1225px;color:#fff;font-family:Cairo;font-weight:700;font-size:28px;direction:rtl;display:flex;gap:10px;align-items:center}
+.str{width:3px;background:linear-gradient(#e8c66a,#b8892e)}
+</style></head><body><div id="c">
+<img class="bg" src="assets/bg-A-rose-wide.png" width="4320" height="1350">
+<!-- slide 1 -->
+<img class="logo" src="assets/logo-white.png" style="left:465px;top:48px">
+<img src="assets/hand-c.png" style="left:0;top:215px;width:880px;filter:drop-shadow(0 18px 28px rgba(80,0,30,.28))">
+<!-- hanging ball slide 2 -->
+<div id="str" class="str"></div>
+<img id="ball" src="assets/ball.png" style="width:170px;filter:drop-shadow(0 14px 20px rgba(80,0,30,.3))">
+<!-- text path -->
+<svg id="tp" style="left:0;top:0" width="4320" height="1350" viewBox="0 0 4320 1350">
+<path id="p" fill="none" d="M110 905 C 460 905, 800 830, 1080 770 S 1700 545, 2050 625 S 2450 1065, 2800 1065 C 3040 1065, 3160 740, 3215 575"/>
+<text font-size="152" fill="#fff" letter-spacing="-3" style="filter:drop-shadow(0 6px 10px rgba(90,0,35,.22))"><textPath id="t" href="#p">It’s time</textPath></text>
+</svg>
+<!-- slide 4 -->
+<img src="assets/ornament-c.png" style="left:3930px;top:110px;width:380px;filter:drop-shadow(0 18px 26px rgba(80,0,30,.3))">
+<img class="logo" src="assets/logo-white.png" style="left:4083px;top:356px;width:150px;opacity:.92">
+<div class="head"><div class="x">Christmas</div><div class="o">OFFER</div></div>
+<div class="menu">
+ <div class="row"><span class="l">Laser · Any Area</span><span class="v" id="b1">Buy 1 Get 1</span></div>
+ <div class="row"><span class="l">Full Body Laser</span><span class="v">1800 <small>+ Free Dermapen</small></span></div>
+ <div class="row"><span class="l">Hydrafacial · Back · KP</span><span class="v">399</span></div>
+</div>
+<svg style="left:0;top:0;pointer-events:none" width="4320" height="1350"><ellipse id="circ" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>
+<div class="cta">ابعتي Christmas واحجزي</div>
+<div class="loc"><svg width="22" height="22" viewBox="0 0 24 24"><path fill="#fff" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>مصر الجديدة · مترو النزهة</div>
+</div>
+<script>
+async function go(){await document.fonts.ready;
+const p=document.getElementById('p'),t=document.getElementById('t'),L=p.getTotalLength();
+let s='It’s time';t.textContent=s;while(t.getComputedTextLength()<L-20){s+='e';t.textContent=s;} s=s.slice(0,-1);t.textContent=s;
+// hanging ball at x~1700
+let best=0,bd=1e9;for(let l=0;l<L;l+=2){const q=p.getPointAtLength(l);const d=Math.abs(q.x-1760);if(d<bd){bd=d;best=l}}
+const q=p.getPointAtLength(best);const str=document.getElementById('str'),ball=document.getElementById('ball');
+str.style.left=(q.x-1)+'px';str.style.top=(q.y-6)+'px';str.style.height='150px';
+const bw=170,bh=bw*594/514;ball.style.left=(q.x-bw*0.5)+'px';ball.style.top=(q.y+140)+'px';
+// circle around Buy 1 Get 1
+const r=document.getElementById('b1').getBoundingClientRect(),c=document.getElementById('circ');
+c.setAttribute('cx',r.left+r.width/2);c.setAttribute('cy',r.top+r.height/2+2);c.setAttribute('rx',r.width/2+30);c.setAttribute('ry',r.height/2+16);
+c.setAttribute('transform',`rotate(-5 ${r.left+r.width/2} ${r.top+r.height/2})`);
+document.body.dataset.ready=1;}
+go();
+</script></body></html>
