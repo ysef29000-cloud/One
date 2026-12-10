@@ -1,0 +1,142 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* One Rose — laser instructions & consent. Black & white print, 2 x A4. */
+:root{--ink:#111;--mid:#555;--soft:#8a8a8a;--line:#cfcfcf;--tint:#f3f3f3}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans Arabic';color:var(--ink);background:#fff}
+.page{width:210mm;height:297mm;padding:13mm 17mm 0;position:relative;overflow:hidden;page-break-after:always}
+.page:last-child{page-break-after:auto}
+
+header{display:flex;align-items:center;justify-content:space-between;padding-bottom:5mm;border-bottom:.5mm solid var(--ink)}
+header .logo{width:27mm;filter:grayscale(1) contrast(1.15)}
+header h1{font:700 15.5pt/1.35 'IBM Plex Sans Arabic'}
+header .sub{font:500 8.4pt/1 'IBM Plex Sans Arabic';color:var(--mid);margin-top:1.8mm;letter-spacing:.02em}
+header .sub b{font-family:'Montserrat';font-weight:600;letter-spacing:.12em;font-size:7.4pt}
+
+h2{display:flex;align-items:center;gap:3mm;font:700 10.6pt/1 'IBM Plex Sans Arabic';margin:6.4mm 0 3.2mm}
+h2 .n{font:600 8pt/1 'Montserrat';color:#fff;background:var(--ink);width:6mm;height:6mm;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+h2::after{content:"";flex:1;height:.25mm;background:var(--line)}
+
+ul.list{list-style:none}
+ul.list li{position:relative;padding-right:5.4mm;font:400 9.8pt/1.85 'IBM Plex Sans Arabic';margin-bottom:1.6mm;text-align:justify}
+ul.list li::before{content:"";position:absolute;right:0;top:2.6mm;width:1.6mm;height:1.6mm;background:var(--ink);transform:rotate(45deg)}
+ul.list li b{font-weight:600}
+ol.list{list-style:none;counter-reset:c}
+ol.list li{counter-increment:c;position:relative;padding-right:7mm;font:400 9.8pt/1.85 'IBM Plex Sans Arabic';margin-bottom:2mm;text-align:justify}
+ol.list li::before{content:counter(c);position:absolute;right:0;top:.4mm;font:600 8pt/1 'Montserrat';border:.3mm solid var(--ink);width:4.6mm;height:4.6mm;border-radius:50%;display:flex;align-items:center;justify-content:center}
+
+.box{border:.3mm solid var(--ink);border-radius:2.4mm;padding:4mm 5mm}
+.warn{background:var(--tint);border:none;border-right:1.2mm solid var(--ink);border-radius:0 2mm 2mm 0;padding:3.4mm 5mm;font:500 8.8pt/1.7 'IBM Plex Sans Arabic';margin-top:3mm}
+
+.consent{font:400 9.8pt/2.05 'IBM Plex Sans Arabic';text-align:justify}
+.consent .blank{display:inline-block;width:62mm;border-bottom:.3mm solid var(--ink);height:4.5mm;vertical-align:-1mm;margin:0 1.5mm}
+
+.qs{border:.3mm solid var(--ink);border-radius:2.4mm;overflow:hidden}
+.q{display:grid;grid-template-columns:7mm 1fr auto;align-items:center;gap:3mm;padding:3.2mm 4.5mm;font:500 9.2pt/1.4 'IBM Plex Sans Arabic'}
+.q+.q{border-top:.25mm solid var(--line)}
+.q:nth-child(even){background:var(--tint)}
+.q b{font:600 8.4pt/1 'Montserrat'}
+.yn{display:flex;gap:5mm}
+.yn span{display:inline-flex;align-items:center;gap:1.6mm;font-size:8.8pt}
+.yn span::before{content:"";width:3.2mm;height:3.2mm;border:.3mm solid var(--ink);border-radius:.6mm;background:#fff}
+.q .det{grid-column:2/-1;display:flex;align-items:flex-end;gap:2mm;color:var(--mid);font-size:8.2pt;margin-top:1mm}
+.q .det i{flex:1;border-bottom:.25mm solid var(--soft);height:4.4mm}
+
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:7mm 12mm;margin-top:3mm}
+.f{display:flex;align-items:flex-end;gap:2.4mm;font:600 9pt/1 'IBM Plex Sans Arabic';white-space:nowrap}
+.f i{flex:1;border-bottom:.3mm solid var(--ink);height:5.4mm}
+.stamp{grid-column:1/-1;display:grid;grid-template-columns:1fr 40mm;gap:12mm;align-items:end}
+.stamp .seal{height:24mm;border:.3mm dashed var(--soft);border-radius:2mm;display:flex;align-items:flex-end;justify-content:center;padding-bottom:2.4mm;font:500 7.6pt/1 'IBM Plex Sans Arabic';color:var(--soft)}
+
+footer{position:absolute;right:17mm;left:17mm;bottom:9mm;border-top:.25mm solid var(--line);padding-top:3mm;display:flex;justify-content:space-between;align-items:center;font:500 7.2pt/1 'IBM Plex Sans Arabic';color:var(--mid)}
+footer .en{font-family:'Montserrat';letter-spacing:.14em;direction:ltr}
+.code{display:flex;justify-content:space-between;gap:10mm;margin-top:4.4mm}
+.code .f{font-weight:500;color:var(--mid);width:62mm}
+</style></head><body>
+
+<!-- PAGE 1 — instructions -->
+<div class="page">
+  <header>
+    <div>
+      <h1>التعليمات الطبية لجلسات الليزر</h1>
+      <div class="sub">إزالة الشعر بالليزر · الفراكشنال ليزر · التقشير</div>
+    </div>
+    <img class="logo" src="assets/logo.png" alt="One Rose Beauty Clinic">
+  </header>
+
+  <h2><span class="n">1</span>قبل جلسة إزالة الشعر</h2>
+  <ul class="list">
+    <li>ممنوع تقشير المنطقة التي سيتم عمل الليزر بها قبل الجلسة <b>بشهر</b>، أو وضع كريمات تقشير أو تفتيح قبلها <b>بأسبوع</b>.</li>
+    <li>ممنوع عمل تان أو تسمير للجلد قبل الجلسة <b>بشهرين</b>، وممنوع التعرض للشمس لفترات طويلة.</li>
+    <li>ممنوع استخدام أي علاجات، خصوصًا النت اللوك أو الأيزوتريتينوين (Roaccutane) وفيتامين (د)، بدون إبلاغ الطبيبة قبل الجلسة.</li>
+    <li>يجب عمل <b>Shaving</b> قبل الجلسة، لأن وجود شعر بدون شيفينج قد يؤدي إلى حدوث التهابات بعد الجلسة.</li>
+    <li>يجب غسل الكريم المخدر أو الإسبراي بالماء قبل الدخول للجلسة.</li>
+  </ul>
+
+  <h2><span class="n">2</span>بعد جلسة إزالة الشعر</h2>
+  <ol class="list">
+    <li>هناك احتمال حدوث احمرار أو تورم أو تقشير أو ندبات أو تصبغات مؤقتة أو بعض الحروق السطحية بالجلد خلال فترة الشفاء، وقد تمتد لأسابيع، ويجب خلالها الالتزام بالكريمات، وعدم إزالة القشرة أو حك الجلد.</li>
+    <li>يجب الالتزام بالكريمات بعد كل جلسة حتى في حالة عدم وجود احمرار، ووضع واقي شمس لمدة أسبوع للمناطق المعرضة للشمس. وممنوع بعد الجلسة التعرض للشمس أو الماء الساخن أو البخار، أو استخدام كريمات أخرى أو عمل Scrub.</li>
+  </ol>
+
+  <h2><span class="n">3</span>تعليمات هامة</h2>
+  <ol class="list">
+    <li>عدد النبضات يختلف حسب حجم الجسم وكثافة الشعر وعدد الجلسات والتزام العميلة بمواعيدها، ووجود شعر بدون شيفينج يؤدي إلى زيادة عدد النبضات وحدوث التهابات، لذلك أي استفسار عن عدد النبضات يكون مع الطبيبة أثناء الجلسة.</li>
+    <li>المركز غير مسؤول عن أي مضاعفات نتيجة عدم الالتزام بالتعليمات أو بالكريمات، لأن الليزر مثل أي إجراء طبي يحتاج إلى وقت للعلاج وتعافي الجلد.</li>
+  </ol>
+
+  <h2><span class="n">4</span>التعليمات الإدارية الخاصة بالباكدجات</h2>
+  <ul class="list">
+    <li>تلتزم العميلة بدفع قيمة الباكدج كاملة قبل بدء الجلسات.</li>
+    <li>لا يجوز استرداد قيمة الباكدج، ويمكن للعميلة تحويلها لشخص آخر.</li>
+    <li>الباكدج أو الجلسة صالحة للاستخدام خلال <b>3 شهور</b> من تاريخ الحجز.</li>
+  </ul>
+
+  <footer><span>صفحة 1 من 2</span><span class="en">ONE ROSE · BEAUTY CLINIC</span></footer>
+</div>
+
+<!-- PAGE 2 — consent -->
+<div class="page">
+  <header>
+    <div>
+      <h1>إقرار وموافقة</h1>
+      <div class="sub">جلسات الليزر · <b>CONSENT FORM</b></div>
+    </div>
+    <img class="logo" src="assets/logo.png" alt="One Rose Beauty Clinic">
+  </header>
+
+  <div class="code">
+    <div class="f">كود العميل <i></i></div>
+    <div class="f">رقم الملف <i></i></div>
+  </div>
+
+  <h2><span class="n">1</span>الإقرار</h2>
+  <div class="box consent">
+    أوافق أنا /<span class="blank"></span>على قيامي بإزالة الشعر بالليزر، وأقر بقراءة وتفهم جميع ما سبق واستلامي ورقة التعليمات، وأني سألتزم بالتعليمات (الكريمات وخلافه). وأدرك أن جميع المبالغ المدفوعة مقابل الإجراء الطبي أعلاه غير قابلة للاسترداد، وأقر بتنازلي عن المسؤولية الجنائية والمدنية في مواجهة المركز لصحة وسلامة الإجراء الطبي، وأن المركز غير مسؤول حال خروجي منه بحالة جيدة وسليمة.
+  </div>
+
+  <h2><span class="n">2</span>أسئلة قبل الجلسة</h2>
+  <div class="qs">
+    <div class="q"><b>1</b><span>هل قمتِ بعمل ليزر إزالة شعر من قبل؟</span><div class="yn"><span>نعم</span><span>لا</span></div></div>
+    <div class="q"><b>2</b><span>في حالة نعم، هل حدث احمرار أو تصبغات في جلسات سابقة؟</span><div class="yn"><span>نعم</span><span>لا</span></div></div>
+    <div class="q"><b>3</b><span>هل تتناولين أي أدوية، أو استخدمتِ كريمات سابقًا؟</span><div class="yn"><span>نعم</span><span>لا</span></div><div class="det">ما هي؟ <i></i></div></div>
+    <div class="q"><b>4</b><span>هل قمتِ بعمل تان أو تسمير للجلد في الشهور السابقة؟</span><div class="yn"><span>نعم</span><span>لا</span></div></div>
+  </div>
+
+  <h2><span class="n">3</span>التوقيع</h2>
+  <div class="sign">
+    <div class="f">الاسم <i></i></div>
+    <div class="f">التاريخ <i></i></div>
+    <div class="stamp">
+      <div class="f">توقيع العميلة <i></i></div>
+      <div class="seal">ختم المركز</div>
+    </div>
+  </div>
+
+  <div class="warn">برجاء قراءة التعليمات جيدًا قبل التوقيع. توقيعك على هذا الإقرار يعني موافقتك على كل ما ورد في صفحة التعليمات.</div>
+
+  <footer><span>صفحة 2 من 2</span><span class="en">ONE ROSE · BEAUTY CLINIC</span></footer>
+</div>
+</body></html>
