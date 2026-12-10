@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,800;1,700&display=swap" rel="stylesheet">
+<style>
+/* One Rose — prescription, A5 + 3mm bleed (154 x 216 mm). Trim box inset 3mm. */
+:root{--red:#C92041;--pink:#F689A9;--ink:#151515;--grey:#8a7f83;--rule:#d9cdd1}
+@page{size:154mm 216mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;font-family:'Montserrat';color:var(--ink)}
+.sheet{width:154mm;height:216mm;position:relative;overflow:hidden;background:#fff}
+.rose{position:absolute;width:128mm;right:-34mm;bottom:12mm;opacity:.13}
+.rose2{position:absolute;width:44mm;left:-14mm;top:56mm;opacity:.07;transform:rotate(-30deg)}
+.edge{position:absolute;left:0;top:0;bottom:0;width:7mm;background:var(--pink)}
+.in{position:absolute;left:16mm;right:13mm;top:13mm;bottom:3mm}
+
+header{display:flex;justify-content:space-between;align-items:flex-start}
+.doc .dr{display:flex;align-items:flex-end;gap:2mm;font:italic 700 15pt/1 'Playfair Display'}
+.doc .dr i{display:block;width:56mm;border-bottom:.3mm solid var(--ink);height:5mm}
+.doc .sp{display:flex;align-items:flex-end;gap:2mm;margin-top:3.4mm;font:600 6.4pt/1 'Montserrat';letter-spacing:.16em;color:var(--grey)}
+.doc .sp i{display:block;width:46mm;border-bottom:.25mm solid var(--rule);height:3.4mm}
+.logo{width:27mm}
+
+.pt{margin-top:7mm;display:grid;grid-template-columns:2.2fr 1fr;gap:4.2mm 6mm;padding:4mm 0;border-top:.3mm solid var(--ink);border-bottom:.25mm solid var(--rule)}
+.f{display:flex;align-items:flex-end;gap:2mm;white-space:nowrap}
+.f span{font:600 6pt/1 'Montserrat';letter-spacing:.14em;color:var(--grey)}
+.f span b{display:block;font:500 6.4pt/1 'IBM Plex Sans Arabic';letter-spacing:0;margin-top:1mm;color:var(--ink);opacity:.55}
+.f i{flex:1;border-bottom:.25mm solid var(--rule);height:4mm}
+
+.rx{margin-top:6mm;font:italic 700 34pt/1 'Playfair Display';color:var(--red);display:flex;align-items:baseline;gap:3mm}
+.rx small{font:600 6.2pt/1 'Montserrat';font-style:normal;letter-spacing:.3em;color:var(--grey)}
+
+.bottom{position:absolute;left:0;right:0;bottom:21mm;display:flex;justify-content:space-between;align-items:flex-end}
+.bottom .f{width:52mm}
+.sig{width:46mm;text-align:center}
+.sig i{display:block;border-bottom:.3mm solid var(--ink);height:10mm}
+.sig span{display:block;margin-top:1.6mm;font:600 6pt/1 'Montserrat';letter-spacing:.16em;color:var(--grey)}
+
+footer{position:absolute;left:0;right:0;bottom:8mm;display:flex;justify-content:space-between;align-items:center;padding-top:3.4mm;border-top:.25mm solid var(--rule);font:500 6.6pt/1 'Montserrat';color:#555}
+footer .tel{font:700 8.6pt/1 'Montserrat';letter-spacing:.06em;color:var(--ink)}
+footer .tel em{font-style:normal;color:var(--red);margin-right:1.4mm}
+footer .ig{letter-spacing:.14em;color:var(--red);font-weight:700}
+footer .ad{font:500 6.8pt/1 'IBM Plex Sans Arabic';direction:rtl}
+</style></head><body>
+<div class="sheet">
+  <img class="rose" src="assets/rose-mark.png" alt="">
+  <div class="edge"></div>
+  <div class="in">
+    <header>
+      <div class="doc">
+        <div class="dr">Dr. <i></i></div>
+        <div class="sp">SPECIALTY <i></i></div>
+      </div>
+      <img class="logo" src="assets/logo.png" alt="One Rose Beauty Clinic">
+    </header>
+
+    <div class="pt">
+      <div class="f"><span>NAME<b>الاسم</b></span><i></i></div>
+      <div class="f"><span>AGE<b>السن</b></span><i></i></div>
+      <div class="f"><span>CLIENT CODE<b>كود العميل</b></span><i></i></div>
+      <div class="f"><span>DATE<b>التاريخ</b></span><i></i></div>
+    </div>
+
+    <div class="rx">Rx <small>PRESCRIPTION</small></div>
+
+    <div class="bottom">
+      <div class="f"><span>NEXT VISIT<b>الزيارة القادمة</b></span><i></i></div>
+      <div class="sig"><i></i><span>SIGNATURE</span></div>
+    </div>
+
+    <footer>
+      <span class="tel"><em>T</em>01009904449</span>
+      <span class="ig">@ONEROSE.CLINIC</span>
+      <span class="ad">مصر الجديدة · مترو النزهة</span>
+    </footer>
+  </div>
+</div>
+</body></html>
