@@ -1,56 +1,61 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,800;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Montserrat:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,800;1,500;1,700&display=swap" rel="stylesheet">
 <style>
-/* One Rose — prescription, A5 + 3mm bleed (154 x 216 mm). Trim box inset 3mm. */
-:root{--red:#C92041;--pink:#F689A9;--ink:#151515;--grey:#8a7f83;--rule:#d9cdd1}
+/* One Rose — prescription, A5 + 3mm bleed (154 x 216 mm). Premium stationery layout. */
+:root{--red:#C92041;--ink:#1a1a1a;--grey:#8c8286;--hair:#d8cccf;--paper:#FDFBF9}
 @page{size:154mm 216mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;font-family:'Montserrat';color:var(--ink)}
-.sheet{width:154mm;height:216mm;position:relative;overflow:hidden;background:#fff}
-.rose{position:absolute;width:118mm;right:-30mm;bottom:24mm;opacity:.16}
-.rose2{position:absolute;width:44mm;left:-14mm;top:56mm;opacity:.07;transform:rotate(-30deg)}
-.edge{position:absolute;left:0;top:0;bottom:0;width:7mm;background:var(--pink)}
-.in{position:absolute;left:16mm;right:13mm;top:13mm;bottom:3mm}
+body{background:var(--paper);font-family:'Montserrat';color:var(--ink)}
+.sheet{width:154mm;height:216mm;position:relative;overflow:hidden;background:var(--paper)}
+.frame{position:absolute;inset:9mm;border:.25mm solid var(--hair)}
+.rose{position:absolute;width:112mm;right:-26mm;bottom:20mm;opacity:.12}
+.base{position:absolute;left:0;right:0;bottom:0;height:3.6mm;background:var(--red)}
+.in{position:absolute;left:17mm;right:17mm;top:15mm;bottom:12mm}
 
-header{display:flex;justify-content:space-between;align-items:flex-start}
-.doc .dr{display:flex;align-items:flex-end;gap:2mm;font:italic 700 15pt/1 'Playfair Display'}
-.doc .dr i{display:block;width:56mm;border-bottom:.3mm solid var(--ink);height:5mm}
-.doc .sp{display:flex;align-items:flex-end;gap:2mm;margin-top:3.4mm;font:600 6.4pt/1 'Montserrat';letter-spacing:.16em;color:var(--grey)}
-.doc .sp i{display:block;width:46mm;border-bottom:.25mm solid var(--rule);height:3.4mm}
-.logo{width:27mm}
+.top{text-align:center}
+.top .logo{width:30mm;mix-blend-mode:multiply}
+.dr{margin-top:6mm;display:flex;justify-content:center;align-items:flex-end;gap:2.4mm;font:italic 500 13pt/1 'Playfair Display'}
+.dr i{display:block;width:62mm;border-bottom:.25mm solid var(--ink);height:4.6mm}
+.sp{margin-top:2.6mm;display:flex;justify-content:center;align-items:flex-end;gap:2mm;font:600 5.6pt/1 'Montserrat';letter-spacing:.3em;color:var(--grey)}
+.sp i{display:block;width:44mm;border-bottom:.2mm solid var(--hair);height:3mm}
 
-.pt{margin-top:7mm;display:grid;grid-template-columns:2.2fr 1fr;gap:4.2mm 6mm;padding:4mm 0;border-top:.3mm solid var(--ink);border-bottom:.25mm solid var(--rule)}
+.orn{display:flex;align-items:center;gap:3mm;margin:6mm 0 4.6mm}
+.orn::before,.orn::after{content:"";flex:1;height:.2mm;background:var(--hair)}
+.orn span{width:1.4mm;height:1.4mm;background:var(--red);transform:rotate(45deg)}
+
+.pt{display:grid;grid-template-columns:1.9fr 1fr;gap:4mm 7mm}
 .f{display:flex;align-items:flex-end;gap:2mm;white-space:nowrap}
-.f span{font:600 6pt/1 'Montserrat';letter-spacing:.14em;color:var(--grey)}
-.f span b{display:block;font:500 6.4pt/1 'IBM Plex Sans Arabic';letter-spacing:0;margin-top:1mm;color:var(--ink);opacity:.55}
-.f i{flex:1;border-bottom:.25mm solid var(--rule);height:4mm}
+.f span{font:600 5.4pt/1 'Montserrat';letter-spacing:.24em;color:var(--grey)}
+.f span b{display:block;margin-top:1mm;font:500 6pt/1 'IBM Plex Sans Arabic';letter-spacing:0;color:#a69ca0}
+.f i{flex:1;border-bottom:.2mm solid var(--hair);height:3.8mm}
 
-.rx{margin-top:6mm;font:italic 700 34pt/1 'Playfair Display';color:var(--red);display:flex;align-items:baseline;gap:3mm}
-.rx small{font:600 6.2pt/1 'Montserrat';font-style:normal;letter-spacing:.3em;color:var(--grey)}
+.rx{margin-top:9mm;display:flex;align-items:flex-end;gap:3mm}
+.rx b{font:italic 700 26pt/.8 'Playfair Display';color:var(--red)}
+.rx::after{content:"";flex:1;height:.2mm;background:var(--hair);margin-bottom:1.2mm}
 
-.bottom{position:absolute;left:0;right:0;bottom:21mm;display:flex;justify-content:space-between;align-items:flex-end}
-.bottom .f{width:52mm}
-.sig{width:46mm;text-align:center}
-.sig i{display:block;border-bottom:.3mm solid var(--ink);height:10mm}
-.sig span{display:block;margin-top:1.6mm;font:600 6pt/1 'Montserrat';letter-spacing:.16em;color:var(--grey)}
+.bottom{position:absolute;left:0;right:0;bottom:19mm;display:flex;justify-content:space-between;align-items:flex-end}
+.bottom .f{width:48mm}
+.sig{width:44mm;text-align:center}
+.sig i{display:block;border-bottom:.25mm solid var(--ink);height:9mm}
+.sig span{display:block;margin-top:1.8mm;font:600 5.4pt/1 'Montserrat';letter-spacing:.24em;color:var(--grey)}
 
-footer{position:absolute;left:0;right:0;bottom:8mm;display:flex;justify-content:space-between;align-items:center;padding-top:3.4mm;border-top:.25mm solid var(--rule);font:500 6.6pt/1 'Montserrat';color:#555}
-footer .tel{font:700 8.6pt/1 'Montserrat';letter-spacing:.06em;color:var(--ink)}
-footer .tel em{font-style:normal;color:var(--red);margin-right:1.4mm}
-footer .ig{letter-spacing:.14em;color:var(--red);font-weight:700}
-footer .ad{font:500 6.8pt/1 'IBM Plex Sans Arabic';direction:rtl}
+footer{position:absolute;left:0;right:0;bottom:3mm;text-align:center}
+footer .l1{font:600 6.4pt/1 'Montserrat';letter-spacing:.22em;color:var(--ink)}
+footer .l1 em{font-style:normal;color:var(--red);margin:0 2.2mm}
+footer .l2{margin-top:2.2mm;font:500 6.4pt/1 'IBM Plex Sans Arabic';color:var(--grey);direction:rtl}
 </style></head><body>
 <div class="sheet">
   <img class="rose" src="assets/rose-mark.png" alt="">
-  <div class="edge"></div>
+  <div class="frame"></div>
+  <div class="base"></div>
   <div class="in">
-    <header>
-      <div class="doc">
-        <div class="dr">Dr. <i></i></div>
-        <div class="sp">SPECIALTY <i></i></div>
-      </div>
+    <div class="top">
       <img class="logo" src="assets/logo.png" alt="One Rose Beauty Clinic">
-    </header>
+      <div class="dr">Dr. <i></i></div>
+      <div class="sp">SPECIALTY <i></i></div>
+    </div>
+
+    <div class="orn"><span></span></div>
 
     <div class="pt">
       <div class="f"><span>NAME<b>الاسم</b></span><i></i></div>
@@ -59,7 +64,7 @@ footer .ad{font:500 6.8pt/1 'IBM Plex Sans Arabic';direction:rtl}
       <div class="f"><span>DATE<b>التاريخ</b></span><i></i></div>
     </div>
 
-    <div class="rx">Rx <small>PRESCRIPTION</small></div>
+    <div class="rx"><b>Rx</b></div>
 
     <div class="bottom">
       <div class="f"><span>NEXT VISIT<b>الزيارة القادمة</b></span><i></i></div>
@@ -67,9 +72,8 @@ footer .ad{font:500 6.8pt/1 'IBM Plex Sans Arabic';direction:rtl}
     </div>
 
     <footer>
-      <span class="tel"><em>T</em>01009904449</span>
-      <span class="ig">@ONEROSE.CLINIC</span>
-      <span class="ad">مصر الجديدة · مترو النزهة</span>
+      <div class="l1">01009904449<em>·</em>@ONEROSE.CLINIC</div>
+      <div class="l2">مصر الجديدة · مترو النزهة</div>
     </footer>
   </div>
 </div>
