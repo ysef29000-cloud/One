@@ -1,0 +1,127 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+<style>
+/* One Rose — client follow-up form. Same fields as the clinic's original + doctor name & client code. A4. */
+:root{--pink:#F689A9;--red:#C92041;--blush:#FFF6F8;--line:#EEDDE3;--ink:#151515;--grey:#857a7e;--rule:#cbbfc3}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans Arabic';color:var(--ink);background:#fff}
+.page{width:210mm;height:297mm;padding:10mm 14mm 0;position:relative;overflow:hidden}
+.page::before{content:"";position:absolute;top:0;right:0;left:0;height:2mm;background:var(--pink)}
+
+header{display:flex;align-items:center;justify-content:space-between}
+header h1{font:700 17pt/1.2 'IBM Plex Sans Arabic'}
+header .sub{font:500 8.4pt/1 'IBM Plex Sans Arabic';color:var(--grey);margin-top:2mm}
+header .logo{width:29mm;mix-blend-mode:multiply}
+
+.meta{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:4mm;margin-top:5mm;background:var(--blush);border:.25mm solid var(--line);border-radius:2.6mm;padding:3.4mm 4.5mm}
+.meta .f{color:var(--ink);font-weight:600}
+
+h2{font:700 10pt/1 'IBM Plex Sans Arabic';margin:4.8mm 0 3mm;display:flex;align-items:center;gap:2.2mm}
+h2::before{content:"";width:1.2mm;height:4.2mm;border-radius:1mm;background:var(--pink)}
+
+.fields{display:grid;grid-template-columns:1.6fr 1fr;gap:4mm 9mm}
+.f{display:flex;align-items:flex-end;gap:2.4mm;font:500 8.6pt/1 'IBM Plex Sans Arabic';color:var(--grey);white-space:nowrap}
+.f i{flex:1;border-bottom:.25mm solid var(--rule);height:4.6mm}
+.full{grid-column:1/-1}
+
+.chips{display:flex;flex-wrap:wrap;gap:2.2mm 2.4mm;align-items:center}
+.chips .lbl{font:600 8.6pt/1 'IBM Plex Sans Arabic';margin-left:1.5mm;min-width:17mm}
+.chip{display:inline-flex;align-items:center;gap:1.6mm;border:.25mm solid var(--line);border-radius:5mm;padding:1.5mm 2.8mm 1.5mm 3mm;font:500 8.2pt/1 'IBM Plex Sans Arabic'}
+.chip::before{content:"";width:2.8mm;height:2.8mm;border:.3mm solid #b9abb0;border-radius:.6mm;background:#fff}
+.row2{margin-top:3mm}
+
+.qs{border:.25mm solid var(--line);border-radius:2.6mm;overflow:hidden}
+.q{display:grid;grid-template-columns:6mm 1fr auto 46mm;align-items:center;gap:3mm;padding:2.5mm 4mm;font:500 8.6pt/1.3 'IBM Plex Sans Arabic'}
+.q+.q{border-top:.25mm solid var(--line)}
+.q:nth-child(even){background:var(--blush)}
+.q b{font:600 8pt/1 'Montserrat';color:var(--red)}
+.yn{display:flex;gap:4mm}
+.yn span{display:inline-flex;align-items:center;gap:1.4mm;font-size:8.2pt}
+.yn span::before{content:"";width:2.8mm;height:2.8mm;border:.3mm solid #b9abb0;border-radius:50%}
+.q i{border-bottom:.25mm solid var(--rule);height:4mm;display:block}
+.q .det{display:flex;align-items:flex-end;gap:1.6mm;color:var(--grey);font-size:7.6pt;white-space:nowrap}
+.q .det i{flex:1}
+
+table{width:100%;border-collapse:separate;border-spacing:0;border:.25mm solid var(--line);border-radius:2.6mm;overflow:hidden}
+th{background:var(--ink);color:#fff;font:600 8pt/1.3 'IBM Plex Sans Arabic';padding:2.3mm 1mm;text-align:center}
+td{height:7.6mm;border-top:.25mm solid var(--line);border-left:.25mm solid var(--line)}
+td:last-child{border-left:none}
+tr:nth-child(even) td{background:var(--blush)}
+td.no{width:10mm;text-align:center;font:600 8.2pt/1 'Montserrat';color:var(--red)}
+
+.sign{display:grid;grid-template-columns:1.4fr 1fr;gap:9mm;margin-top:4.6mm}
+.note{margin-top:2.6mm;font:500 7.6pt/1.4 'IBM Plex Sans Arabic';color:var(--grey)}
+.note b{color:var(--red);font-weight:600}
+
+footer{position:absolute;right:0;left:0;bottom:0;background:var(--ink);color:#fff;padding:4mm 14mm 4.4mm;display:grid;grid-template-columns:1.5fr 1fr auto;gap:6mm;align-items:center}
+footer .addr{font:500 7.4pt/1.55 'IBM Plex Sans Arabic';color:#e9e2e4}
+footer .addr b{color:var(--pink);font-weight:600}
+footer .soc{font:500 7.6pt/1.8 'Montserrat';direction:ltr;text-align:left;color:#e9e2e4}
+footer .soc span{color:var(--pink);font-weight:700;display:inline-block;width:4mm}
+footer .tel{font:700 9pt/1.6 'Montserrat';direction:ltr;text-align:left;letter-spacing:.03em}
+</style></head><body>
+<div class="page">
+  <header>
+    <div>
+      <h1>استمارة متابعة العميل</h1>
+      <div class="sub">بيانات العميل وحالة البشرة وسجل الجلسات</div>
+    </div>
+    <img class="logo" src="assets/logo.png" alt="One Rose Beauty Clinic">
+  </header>
+
+  <div class="meta">
+    <div class="f">كود العميل <i></i></div>
+    <div class="f">اسم الدكتور <i></i></div>
+    <div class="f">تاريخ أول زيارة <i></i></div>
+  </div>
+
+  <h2>بيانات العميل</h2>
+  <div class="fields">
+    <div class="f">الاسم <i></i></div><div class="f">السن <i></i></div>
+    <div class="f">التليفون <i></i></div><div class="f">الوظيفة <i></i></div>
+    <div class="f full">العنوان <i></i></div>
+  </div>
+
+  <h2>حالة البشرة</h2>
+  <div class="chips">
+    <span class="lbl">نوع البشرة</span>
+    <span class="chip">دهنية</span><span class="chip">جافة</span><span class="chip">مختلطة</span><span class="chip">عادية</span><span class="chip">حساسة</span>
+  </div>
+  <div class="chips row2">
+    <span class="lbl">المشكلة</span>
+    <span class="chip">حبوب</span><span class="chip">تصبغات</span><span class="chip">مسام واسعة</span><span class="chip">ترهل البشرة</span><span class="chip">هالات</span><span class="chip">تفتيح</span><span class="chip">ندبات وحفر</span>
+  </div>
+  <div class="fields row2" style="grid-template-columns:1fr"><div class="f">وصف البشرة <i></i></div></div>
+
+  <h2>التاريخ الطبي</h2>
+  <div class="qs">
+    <div class="q"><b>1</b><span>هل سبق لك عمل جلسات بشرة أو ديرمابن من قبل؟</span><div class="yn"><span>نعم</span><span>لا</span></div><div class="det">التفاصيل <i></i></div></div>
+    <div class="q"><b>2</b><span>هل يوجد حساسية من أي مستحضرات أو أدوية حالية؟</span><div class="yn"><span>نعم</span><span>لا</span></div><div class="det">التفاصيل <i></i></div></div>
+    <div class="q"><b>3</b><span>هل بتستخدم روكتان أو كريمات ريتينول حاليًا؟</span><div class="yn"><span>نعم</span><span>لا</span></div><div class="det">التفاصيل <i></i></div></div>
+    <div class="q"><b>4</b><span>هل يوجد حمل أو رضاعة في الوقت الحالي؟</span><div class="yn"><span>نعم</span><span>لا</span></div><div class="det">التفاصيل <i></i></div></div>
+  </div>
+
+  <h2>متابعة الجلسات</h2>
+  <table>
+    <thead><tr><th>م</th><th style="width:22mm">التاريخ</th><th style="width:36mm">الخدمة</th><th style="width:30mm">الدكتور</th><th>الملاحظات / تفاصيل الجلسة</th><th style="width:22mm">سعر الجلسة</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <div class="sign">
+    <div class="f">توقيع العميل <i></i></div>
+    <div class="f">التاريخ <i></i></div>
+  </div>
+  <div class="note"><b>ملحوظة:</b> المركز غير مسؤول عن أي جلسة تتم في مكان آخر.</div>
+
+  <footer>
+    <div class="addr"><b>القاهرة · جسر السويس</b><br>محطة مترو النزهة · شارع عزيز المصري<br>أمام كافيتريا روتانا · فوق محلات هابي باك · الدور الرابع</div>
+    <div class="soc"><span>f</span>One Rose Clinic<br><span>@</span>onerose.clinic<br><span>#</span>OneRoseClinic</div>
+    <div class="tel">01009904449<br>01114905985</div>
+  </footer>
+</div>
+<script>
+const r=document.getElementById('rows');
+for(let i=1;i<=9;i++)r.insertAdjacentHTML('beforeend',`<tr><td class="no">${i}</td>${'<td></td>'.repeat(5)}</tr>`);
+</script>
+</body></html>
