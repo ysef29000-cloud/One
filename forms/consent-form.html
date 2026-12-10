@@ -28,7 +28,7 @@ ol.list li{counter-increment:c;position:relative;padding-right:7mm;font:400 9.8p
 ol.list li::before{content:counter(c);position:absolute;right:0;top:.4mm;font:600 8pt/1 'Montserrat';border:.3mm solid var(--ink);width:4.6mm;height:4.6mm;border-radius:50%;display:flex;align-items:center;justify-content:center}
 
 .box{border:.3mm solid var(--ink);border-radius:2.4mm;padding:4mm 5mm}
-.warn{background:var(--tint);border:none;border-right:1.2mm solid var(--ink);border-radius:0 2mm 2mm 0;padding:3.4mm 5mm;font:500 8.8pt/1.7 'IBM Plex Sans Arabic';margin-top:3mm}
+.warn{background:var(--tint);border:none;border-right:1.2mm solid var(--ink);border-radius:0 2mm 2mm 0;padding:3.4mm 5mm;font:500 8.8pt/1.7 "IBM Plex Sans Arabic";margin-top:8mm}
 
 .consent{font:400 9.8pt/2.05 'IBM Plex Sans Arabic';text-align:justify}
 .consent .blank{display:inline-block;width:62mm;border-bottom:.3mm solid var(--ink);height:4.5mm;vertical-align:-1mm;margin:0 1.5mm}
@@ -129,10 +129,7 @@ footer .en{font-family:'Montserrat';letter-spacing:.14em;direction:ltr}
   <div class="sign">
     <div class="f">الاسم <i></i></div>
     <div class="f">التاريخ <i></i></div>
-    <div class="stamp">
-      <div class="f">توقيع العميلة <i></i></div>
-      <div class="seal">ختم المركز</div>
-    </div>
+    <div class="f" style="grid-column:1/-1;margin-top:3mm">توقيع العميلة <i></i></div>
   </div>
 
   <div class="warn">برجاء قراءة التعليمات جيدًا قبل التوقيع. توقيعك على هذا الإقرار يعني موافقتك على كل ما ورد في صفحة التعليمات.</div>
