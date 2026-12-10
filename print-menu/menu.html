@@ -1,56 +1,58 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Playfair+Display:wght@500;700;900&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Playfair+Display:ital,wght@1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 @page{size:216mm 303mm;margin:0}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-.pg{width:216mm;height:303mm;position:relative;overflow:hidden;font-family:Cairo;color:#111;
- background:radial-gradient(ellipse at 30% 15%,#F4F0EB,#E6DED6 75%)}
-.safe{position:absolute;inset:12mm 18mm 0 18mm}
-.logo{display:block;margin:0 auto;width:36mm}
-.title{direction:ltr;text-align:center;font-family:'Playfair Display';font-weight:900;font-size:16mm;line-height:.95;margin-top:4mm;letter-spacing:-.3mm}
-.sub{text-align:center;font-weight:700;font-size:4.2mm;margin-top:2.5mm;color:#333}
-.sub b{color:#C92041;font-weight:800}
-.sec{margin-top:6mm}
-.sh{display:flex;align-items:center;gap:3mm;margin-bottom:1mm}
-.sh .ar{font-weight:900;font-size:6mm}
-.sh .en{font-family:Montserrat;font-weight:600;font-size:2.8mm;letter-spacing:.6mm;color:#C92041;direction:ltr;text-transform:uppercase}
-.sh .ln{flex:1;height:.35mm;background:#111;opacity:.8}
-.row{display:flex;align-items:flex-end;gap:2.5mm;padding:1.3mm 0}
-.nm{font-weight:800;font-size:4.2mm;line-height:1.15;white-space:nowrap}
-.nm small{display:block;font-family:Montserrat;font-weight:500;font-size:2.4mm;color:#666;direction:ltr;text-align:right;margin-top:.2mm}
-.dots{flex:1;border-bottom:.45mm dotted #999;margin-bottom:2.4mm}
-.pr{direction:ltr;font-family:'Playfair Display';font-weight:700;font-size:6mm;color:#C92041;white-space:nowrap;line-height:1}
-.pr span{font-family:Cairo;font-weight:700;font-size:3.2mm;color:#111;margin-left:1mm}
-.foot{position:absolute;left:0;right:0;bottom:0;height:20mm;background:#F689A9;display:flex;align-items:center;justify-content:space-between;padding:0 19mm 3mm;font-weight:800;font-size:4mm}
-.foot .ig{direction:ltr;font-family:Montserrat;font-weight:600;font-size:3.6mm}
-.note{position:absolute;left:16mm;right:16mm;bottom:23mm;text-align:center;font-weight:600;font-size:3.1mm;color:#555}
-</style></head><body><div class="pg"><div class="safe">
+*{box-sizing:border-box}html,body{margin:0}
+.pg{width:216mm;height:303mm;position:relative;overflow:hidden;background:#EAE3DC;font-family:'IBM Plex Sans Arabic';color:#1a1a1a}
+.phw{position:absolute;left:0;top:0;width:216mm;height:178mm;overflow:hidden}
+.ph{position:absolute;left:0;top:-12mm;width:216mm}
+.fade{position:absolute;left:0;right:0;top:122mm;height:56mm;background:linear-gradient(to bottom,rgba(234,227,220,0),#EAE3DC 85%)}
+.logo{position:absolute;top:9mm;left:50%;transform:translateX(-50%);width:30mm}
+.ttl{position:absolute;right:13mm;top:70mm;text-align:right;direction:ltr}
+.ttl .a{font-family:'Cormorant Garamond';font-weight:600;font-size:10mm;letter-spacing:1mm;line-height:1;color:#111}
+.ttl .b{font-family:'Playfair Display';font-style:italic;font-weight:500;font-size:7mm;color:#C92041;margin-top:1.5mm}
+.ttl .c{direction:rtl;font-weight:500;font-size:3.4mm;color:#444;margin-top:3mm;line-height:1.6}
+.cols{position:absolute;top:172mm;left:16mm;right:16mm;display:flex;gap:12mm}
+.col{flex:1}
+.sh{display:inline-block;background:#F689A9;padding:.6mm 4mm .9mm;margin-bottom:2mm}
+.sh span{font-family:Montserrat;font-weight:600;font-size:2.9mm;letter-spacing:1mm;color:#111;direction:ltr;display:inline-block}
+.sh b{font-weight:700;font-size:3.6mm;margin-left:3mm}
+.row{display:flex;justify-content:space-between;align-items:flex-start;padding:2.6mm 0 2.4mm;border-bottom:.2mm solid rgba(0,0,0,.35)}
+.nm{font-weight:600;font-size:3.7mm;line-height:1.3}
+.nm small{display:block;font-family:'Playfair Display';font-style:italic;font-weight:500;font-size:2.6mm;color:#777;direction:ltr;text-align:right}
+.pr{direction:ltr;font-family:Montserrat;font-weight:600;font-size:3.9mm;color:#C92041;white-space:nowrap;padding-top:.4mm}
+.pr span{font-weight:500;font-size:2.4mm;color:#555;margin-left:.8mm}
+.gap{height:9mm}
+.foot{position:absolute;left:16mm;right:16mm;bottom:10mm;display:flex;justify-content:space-between;align-items:center;font-size:2.9mm;color:#555;border-top:.2mm solid rgba(0,0,0,.35);padding-top:2.5mm}
+.foot .ig{direction:ltr;font-family:Montserrat;font-weight:500;letter-spacing:.3mm}
+.bar{position:absolute;left:0;right:0;bottom:0;height:4.5mm;background:#F689A9}
+</style></head><body><div class="pg">
+<div class="phw"><img class="ph" src="model.jpg"><div class="fade"></div></div>
 <img class="logo" src="logo.png">
-<div class="title">OPENING<br>OFFERS</div>
-<div class="sub">أسعار خاصة بمناسبة الـ Opening… <b>لفترة محدودة</b></div>
-
-<div class="sec"><div class="sh"><span class="ar">الحقن</span><span class="en">Injectables</span><span class="ln"></span></div>
-<div class="row"><div class="nm">فيلر الشفايف<small>Lip Filler</small></div><div class="dots"></div><div class="pr">1,500<span>ج</span></div></div>
-<div class="row"><div class="nm">فيلر الدقن<small>Chin Filler</small></div><div class="dots"></div><div class="pr">1,500<span>ج</span></div></div>
-<div class="row"><div class="nm">بوتوكس منطقة واحدة<small>Botox · One Area</small></div><div class="dots"></div><div class="pr">1,500<span>ج</span></div></div>
-<div class="row"><div class="nm">بوتوكس الوش كامل<small>Full Face Botox</small></div><div class="dots"></div><div class="pr">4,000<span>ج</span></div></div>
+<div class="ttl"><div class="a">OPENING<br>OFFERS</div><div class="b">&amp; prices</div>
+<div class="c">أسعار خاصة بمناسبة الـ Opening<br>لفترة محدودة</div></div>
+<div class="cols">
+ <div class="col">
+  <div class="sh"><b>البشرة</b><span>SKIN CARE</span></div>
+  <div class="row"><div class="nm">هيدرافيشيال<small>HydraFacial</small></div><div class="pr">100<span>EGP</span></div></div>
+  <div class="row"><div class="nm">ديب هيدرافيشيال<small>Deep HydraFacial</small></div><div class="pr">399<span>EGP</span></div></div>
+  <div class="row"><div class="nm">تنضيف لأي منطقة في الجسم<small>Body Facial · Any Area</small></div><div class="pr">399<span>EGP</span></div></div>
+  <div class="row"><div class="nm">علاج المسام السودا في الجسم<small>Strawberry Skin</small></div><div class="pr">399<span>EGP</span></div></div>
+  <div class="row"><div class="nm">ديرما بن<small>Dermapen</small></div><div class="pr">399<span>EGP</span></div></div>
+  <div class="row"><div class="nm">أوكسيجينو<small>OxyGeneo</small></div><div class="pr">499<span>EGP</span></div></div>
+  <div class="row"><div class="nm">إزالة الزوائد الجلدية<small>Skin Tags Removal</small></div><div class="pr">199<span>EGP</span></div></div>
+ </div>
+ <div class="col">
+  <div class="sh"><b>الحقن</b><span>INJECTABLES</span></div>
+  <div class="row"><div class="nm">فيلر الشفايف<small>Lip Filler</small></div><div class="pr">1,500<span>EGP</span></div></div>
+  <div class="row"><div class="nm">فيلر الدقن<small>Chin Filler</small></div><div class="pr">1,500<span>EGP</span></div></div>
+  <div class="row"><div class="nm">بوتوكس منطقة واحدة<small>Botox · One Area</small></div><div class="pr">1,500<span>EGP</span></div></div>
+  <div class="row"><div class="nm">بوتوكس الوش كامل<small>Full Face Botox</small></div><div class="pr">4,000<span>EGP</span></div></div>
+  <div class="gap"></div>
+  <div class="sh"><b>البلازما</b><span>PRP</span></div>
+  <div class="row"><div class="nm">حقن بلازما للشعر أو البشرة<small>PRP · Hair or Skin</small></div><div class="pr">1,000<span>EGP</span></div></div>
+ </div>
 </div>
-
-<div class="sec"><div class="sh"><span class="ar">البشرة</span><span class="en">Skin Care</span><span class="ln"></span></div>
-<div class="row"><div class="nm">هيدرافيشيال<small>HydraFacial</small></div><div class="dots"></div><div class="pr">100<span>ج</span></div></div>
-<div class="row"><div class="nm">ديب هيدرافيشيال<small>Deep HydraFacial</small></div><div class="dots"></div><div class="pr">399<span>ج</span></div></div>
-<div class="row"><div class="nm">تنضيف لأي منطقة في الجسم<small>Body Facial · Any Area</small></div><div class="dots"></div><div class="pr">399<span>ج</span></div></div>
-<div class="row"><div class="nm">علاج المسام السودا في الجسم<small>Strawberry Skin</small></div><div class="dots"></div><div class="pr">399<span>ج</span></div></div>
-<div class="row"><div class="nm">ديرما بن<small>Dermapen</small></div><div class="dots"></div><div class="pr">399<span>ج</span></div></div>
-<div class="row"><div class="nm">أوكسيجينو<small>OxyGeneo</small></div><div class="dots"></div><div class="pr">499<span>ج</span></div></div>
-<div class="row"><div class="nm">إزالة الزوائد الجلدية<small>Skin Tags Removal</small></div><div class="dots"></div><div class="pr">199<span>ج</span></div></div>
-</div>
-
-<div class="sec"><div class="sh"><span class="ar">البلازما</span><span class="en">PRP</span><span class="ln"></span></div>
-<div class="row"><div class="nm">حقن بلازما للشعر أو البشرة<small>PRP · Hair or Skin</small></div><div class="dots"></div><div class="pr">1,000<span>ج</span></div></div>
-</div>
-</div>
-<div class="note">الأسعار بالجنيه المصري للجلسة الواحدة · اسألي الريسيبشن عن الاستشارة</div>
-<div class="foot"><span>مصر الجديدة · جنب مترو النزهة</span><span class="ig">@onerose.clinic</span></div>
+<div class="foot"><span>الأسعار للجلسة الواحدة · اسألي الريسيبشن عن الاستشارة</span><span class="ig">@onerose.clinic</span></div>
+<div class="bar"></div>
 </div></body></html>
