@@ -3,32 +3,30 @@
 <style>
 @page{size:216mm 303mm;margin:0}
 *{box-sizing:border-box}html,body{margin:0}
-.pg{width:216mm;height:303mm;position:relative;overflow:hidden;background:#3a2226;color:#fff;font-family:Montserrat}
-.ph{position:absolute;top:0;left:-6mm;height:303mm}
-.dark{position:absolute;inset:0;background:rgba(45,18,24,.42)}
-.panel{position:absolute;left:18mm;right:18mm;top:50mm;bottom:20mm;background:rgba(30,10,15,.32);filter:blur(9mm)}
-.col{position:absolute;left:32mm;right:32mm;top:13mm}
-.logo{display:block;width:26mm;margin:0 auto}
-.ttl{text-align:center;margin-top:5mm;font-family:'Playfair Display';font-weight:800;font-size:11.5mm;letter-spacing:.2mm;white-space:nowrap;line-height:1}
-.rule{height:.35mm;background:#fff;margin:3.5mm 0 0}
-.intro{text-align:center;font-size:2.7mm;line-height:1.6;letter-spacing:.3mm;margin-top:2.5mm;opacity:.95}
-.intro i{display:block;font-style:normal;font-family:'IBM Plex Sans Arabic';font-size:2.6mm;opacity:.9}
-.sh{text-align:center;margin:5.5mm 0 .3mm;font-weight:700;font-size:3.8mm;letter-spacing:1.4mm}
-.sh i{font-style:normal;font-family:'IBM Plex Sans Arabic';font-weight:500;font-size:3.3mm;letter-spacing:0;opacity:.85;margin-left:2mm}
-.row{padding:2mm 3mm 1.8mm;border-bottom:.3mm solid rgba(255,255,255,.85)}
+.pg{width:216mm;height:303mm;position:relative;overflow:hidden;background:#eee;color:#1a1a1a;font-family:Montserrat}
+.ph{position:absolute;inset:0;width:216mm;height:303mm;object-fit:cover}
+.glass{position:absolute;left:20mm;right:20mm;top:30mm;bottom:22mm;overflow:hidden;box-shadow:0 2mm 10mm rgba(0,0,0,.08)}
+.glass img{position:absolute;left:-20mm;top:-30mm;width:216mm;height:303mm}
+.glass:after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.58)}
+.big{position:absolute;font-family:'Playfair Display';font-weight:800;color:#fff;font-size:30mm;line-height:.8;letter-spacing:-.3mm;text-shadow:0 .6mm 3mm rgba(120,60,70,.25)}
+.big.p{left:14mm;top:15mm}.big.l{right:14mm;bottom:11mm}
+.col{position:absolute;left:30mm;right:30mm;top:52mm}
+.logo{position:absolute;top:10mm;right:14mm;width:24mm}
+.sh{text-align:center;margin:5mm 0 .3mm;font-weight:700;font-size:3.6mm;letter-spacing:1.4mm;color:#111}
+.sh i{font-style:normal;font-family:'IBM Plex Sans Arabic';font-weight:500;font-size:3.2mm;letter-spacing:0;color:#C92041;margin-left:2mm}
+.row{padding:1.9mm 2mm 1.7mm;border-bottom:.3mm solid rgba(0,0,0,.28)}
 .top{display:flex;justify-content:space-between;align-items:baseline}
-.nm{font-weight:700;font-size:4.3mm;letter-spacing:.1mm}
-.pr{font-weight:700;font-size:4.6mm;white-space:nowrap}
-.pr span{font-weight:600;font-size:2.8mm;color:#F689A9;margin-left:.8mm}
-.pr em{font-style:normal;font-weight:600;font-size:2.4mm;letter-spacing:.5mm;color:#F689A9;margin-right:1.5mm}
-.ar{font-family:'IBM Plex Sans Arabic';font-weight:500;font-size:3.1mm;opacity:.95;margin-top:.5mm}
-.foot{position:absolute;left:0;right:0;bottom:9mm;text-align:center;font-size:2.8mm;letter-spacing:.3mm}
-.foot b{display:block;font-weight:700;font-size:3.2mm;letter-spacing:.9mm;margin-top:1.2mm;color:#F689A9}
+.nm{font-weight:700;font-size:4.1mm;color:#111}
+.pr{font-weight:700;font-size:4.4mm;white-space:nowrap;color:#C92041}
+.pr span{font-weight:600;font-size:2.6mm;color:#555;margin-left:.8mm}
+.pr em{font-style:normal;font-weight:600;font-size:2.3mm;letter-spacing:.5mm;color:#555;margin-right:1.5mm}
+.ar{font-family:'IBM Plex Sans Arabic';font-weight:500;font-size:3mm;color:#444;margin-top:.4mm}
+.foot{position:absolute;left:30mm;right:95mm;bottom:28mm;text-align:left;font-size:2.6mm;letter-spacing:.3mm;color:#333}
+.foot b{display:block;font-weight:700;font-size:3mm;letter-spacing:.9mm;margin-top:1mm;color:#C92041}
 </style></head><body><div class="pg">
-<img class="ph" src="model-v3.jpg"><div class="dark"></div><div class="panel"></div>
+<img class="ph" src="model-light.jpg"><div class="glass"><img src="model-light-blur.jpg"></div><div class="big p">PRICE</div><div class="big l">LIST</div><img class="logo" src="logo-black.png">
 <div class="col">
- <img class="logo" src="logo-white.png">
- <div class="ttl">PRICE LIST</div>
+
  
  <div class="sh">INJECTABLES<i>الحقن</i></div>
  <div class="row"><div class="top"><div class="nm">Fillers</div><div class="pr"><em>FROM</em>3,000<span>EGP</span></div></div><div class="ar">فيلر</div></div>
@@ -50,5 +48,5 @@
  <div class="sh">PRP<i>البلازما</i></div>
  <div class="row"><div class="top"><div class="nm">PRP · Hair & Skin</div><div class="pr">2,500<span>EGP</span></div></div><div class="ar">حقن بلازما للشعر والبشرة</div></div>
 </div>
-<div class="foot">Prices per session · Ask reception for a consultation<b>@ONEROSE.CLINIC</b></div>
+<div class="foot">Prices per session<br>Ask reception for a consultation<b>@ONEROSE.CLINIC</b></div>
 </div></body></html>
