@@ -19,22 +19,20 @@ body{background:#000}
 .f h1{margin-top:3.4mm;font:800 5.4mm/1 'Playfair Display';letter-spacing:.15mm;white-space:nowrap}
 .f .k{margin-top:2mm;font:600 1.9mm/1 'Montserrat';letter-spacing:.9mm;color:var(--pink)}
 
-/* back */
-.b .bg{background-image:url(assets/model-v3-blur.jpg);background-size:cover;background-position:center 35%}
-.b .dark{background:rgba(45,18,24,.6)}
-.b .in{position:absolute;left:9mm;right:9mm;top:7.6mm;bottom:5.4mm}
-.b h2{text-align:center;font:800 4.4mm/1 'Playfair Display';letter-spacing:.15mm}
-.b .sub{text-align:center;margin-top:1.6mm;font:500 2.05mm/1.4 'IBM Plex Sans Arabic';direction:rtl;opacity:.9}
-.grid{margin-top:3.2mm;display:grid;grid-template-columns:repeat(5,9.6mm);justify-content:space-between;row-gap:2.6mm}
-.c{width:9.6mm;height:9.6mm;border-radius:50%;background:rgba(255,255,255,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
-.c .n{position:absolute;top:-.2mm;left:-.4mm;font:700 1.55mm/1 'Montserrat';color:#fff;opacity:.75}
-.c b{font:700 2.2mm/1 'Montserrat';color:#2d1218}
-.c small{font:700 1.3mm/1 'Montserrat';letter-spacing:.2mm;color:#2d1218;margin-top:.5mm}
-.c.gift{background:var(--pink)}
-.c.off{background:var(--red)}.c.off b,.c.off small{color:#fff}
-.c.big{box-shadow:0 0 0 .35mm #fff}
-.foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:2.4mm;font:600 1.8mm/1 'Montserrat';letter-spacing:.5mm}
-.foot em{font-style:normal;color:var(--pink)}
+/* back — logo pink, roses as stamps */
+.b{background:radial-gradient(120% 140% at 18% 10%,#FBB8CB 0%,#F689A9 45%,#EE7097 100%);color:#fff}
+.b .wm{position:absolute;right:-16mm;bottom:-26mm;width:44mm;opacity:.11;transform:rotate(-18deg)}
+.b .wm2{position:absolute;left:-8mm;top:-12mm;width:30mm;opacity:.12;transform:rotate(150deg)}
+.b .in{position:absolute;left:8mm;right:8mm;top:6.4mm;bottom:4.6mm}
+.b h2{text-align:center;font:800 4.4mm/1 'Playfair Display';letter-spacing:.15mm;color:#fff}
+.b .sub{text-align:center;margin-top:1.5mm;font:600 2mm/1.4 'IBM Plex Sans Arabic';direction:rtl;color:#7a1430}
+.grid{margin-top:2.2mm;display:grid;grid-template-columns:repeat(5,1fr);row-gap:1.2mm}
+.c{display:flex;flex-direction:column;align-items:center}
+.c svg{width:9.6mm;height:11.5mm;display:block}
+.c .cap{margin-top:.6mm;height:2mm;font:700 1.6mm/2mm 'Montserrat';letter-spacing:.35mm;color:#fff;white-space:nowrap}
+.c.rw .cap{color:#7a1430}
+.foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:2.4mm;font:600 1.8mm/1 'Montserrat';letter-spacing:.5mm;color:#fff}
+.foot em{font-style:normal;color:#7a1430}
 </style></head><body>
 
 <!-- FRONT -->
@@ -49,22 +47,25 @@ body{background:#000}
 
 <!-- BACK -->
 <div class="side b">
-  <div class="bg"></div><div class="dark"></div>
+  <svg class="wm" viewBox="0 0 40 48" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"><use href="#rs"/></svg>
+  <svg class="wm2" viewBox="0 0 40 48" fill="none" stroke="#fff" stroke-width=".7" stroke-linecap="round"><use href="#rs"/></svg>
   <div class="in">
     <h2>EVERY VISIT COUNTS</h2>
-    <div class="sub">ختم مع كل زيارة · الزيارة 3 و8 هدية لحد بتحبيه · الخامسة خصم 10% · العاشرة خصم 20%</div>
+    <div class="sub">وردة مع كل زيارة · الزيارة 3 و8 هدية لحد بتحبيه · الخامسة خصم 10% · العاشرة خصم 20%</div>
     <div class="grid" id="g"></div>
     <div class="foot">01009904449<em>·</em>@ONEROSE.CLINIC</div>
   </div>
 </div>
+<svg width="0" height="0" style="position:absolute"><defs><g id="rs"><path d="M9 15C8 23 12 30 20 30.5 28 30 32 23 31 15 29 11.5 26 11 24.5 12.5 23 9 17 9 15.5 12.5 14 11 11 11.5 9 15z"/><path d="M15.5 12.5C14 18 17 21.5 21 21 25 20.5 26.5 16 24.5 12.5" fill="none"/><path d="M18.5 12C18 15 20 17 22 16.2" fill="none"/><path d="M9.5 17.5C12 24 17 26 24 24.5" fill="none"/><path d="M30.5 17.5C29.5 23 26 26.5 21 27" fill="none"/><path d="M20 30.5V46" fill="none"/><path d="M20 39C22.5 35 27 34.5 30 36 27.5 39.5 23.5 40.5 20 39z"/><path d="M20 42C17.5 39 13.5 38.5 11 40 13.5 43 17 43.5 20 42z"/></g></defs></svg>
 <script>
 const g=document.getElementById('g');
+const R='<svg viewBox="0 0 40 48" fill="FILL" stroke="STROKE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15C8 23 12 30 20 30.5 28 30 32 23 31 15 29 11.5 26 11 24.5 12.5 23 9 17 9 15.5 12.5 14 11 11 11.5 9 15z"/><path d="M15.5 12.5C14 18 17 21.5 21 21 25 20.5 26.5 16 24.5 12.5" fill="none"/><path d="M18.5 12C18 15 20 17 22 16.2" fill="none"/><path d="M9.5 17.5C12 24 17 26 24 24.5" fill="none"/><path d="M30.5 17.5C29.5 23 26 26.5 21 27" fill="none"/><path d="M20 30.5V46" fill="none"/><path d="M20 39C22.5 35 27 34.5 30 36 27.5 39.5 23.5 40.5 20 39z"/><path d="M20 42C17.5 39 13.5 38.5 11 40 13.5 43 17 43.5 20 42z"/></svg>';
 for(let i=1;i<=10;i++){
-  let cls='c',inner='';
-  if(i===3||i===8){cls+=' gift';inner='<svg viewBox="0 0 24 24" width="3.6mm" height="3.6mm" fill="none" stroke="#2d1218" stroke-width="1.8"><rect x="4" y="10" width="16" height="10"/><rect x="3" y="7" width="18" height="3"/><path d="M12 7v13M12 7c-1-3-5-3-4 0M12 7c1-3 5-3 4 0"/></svg><small>GIFT</small>';}
-  else if(i===5){cls+=' off';inner='<b>10%</b><small>OFF</small>';}
-  else if(i===10){cls+=' off big';inner='<b>20%</b><small>OFF</small>';}
-  g.insertAdjacentHTML('beforeend',`<div class="${cls}"><span class="n">${i}</span>${inner}</div>`);
+  let fill='rgba(255,255,255,.28)',stroke='#fff',cap=String(i).padStart(2,'0'),cls='c';
+  if(i===3||i===8){fill='#fff';stroke='#C92041';cap='GIFT';cls+=' rw';}
+  if(i===5){fill='#C92041';stroke='#fff';cap='10% OFF';cls+=' rw';}
+  if(i===10){fill='#C92041';stroke='#fff';cap='20% OFF';cls+=' rw';}
+  g.insertAdjacentHTML('beforeend',`<div class="${cls}">${R.replace('FILL',fill).replace('STROKE',stroke)}<div class="cap">${cap}</div></div>`);
 }
 </script>
 </body></html>
