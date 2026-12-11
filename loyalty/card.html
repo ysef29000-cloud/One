@@ -1,96 +1,70 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,800;1,500;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
 <style>
-/* One Rose — "The Bloom Card" loyalty card. 85 x 110 mm + 3mm bleed = 91 x 116 mm. Two sides. */
-:root{--red:#C92041;--pink:#F689A9;--ink:#151515;--cream:#ECE7E2;--grey:#7d7276}
-@page{size:91mm 116mm;margin:0}
+/* One Rose — loyalty card, same mood as the Opening menu. 90 x 50 mm + 3mm bleed = 96 x 56 mm. Front + back. */
+:root{--pink:#F689A9;--red:#C92041}
+@page{size:96mm 56mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff}
-.side{width:91mm;height:116mm;position:relative;overflow:hidden;background:var(--cream);page-break-after:always}
+body{background:#000}
+.side{width:96mm;height:56mm;position:relative;overflow:hidden;color:#fff;font-family:Montserrat;page-break-after:always;background:#3a2226}
 .side:last-child{page-break-after:auto}
-.trim{position:absolute;inset:3mm}
+.bg{position:absolute;inset:0;background-repeat:no-repeat}
+.dark{position:absolute;inset:0;background:rgba(45,18,24,.5)}
 
 /* front */
-.logo{position:absolute;top:6mm;left:0;right:0;margin:auto;width:17mm}
-.ttl{position:absolute;top:20mm;left:0;right:0;text-align:center;font:800 7.6mm/1 'Playfair Display';color:var(--ink);letter-spacing:.2mm}
-.ttl i{font:italic 500 7.6mm/1 'Playfair Display';color:var(--red)}
-.tag{position:absolute;top:29.6mm;left:0;right:0;text-align:center;font:500 2.55mm/1.5 'IBM Plex Sans Arabic';color:var(--grey);direction:rtl}
-svg.rose{position:absolute;left:0;right:0;margin:auto;top:36mm;width:66mm;height:66mm}
-.legend{position:absolute;bottom:4.6mm;left:4mm;right:4mm;display:flex;justify-content:center;gap:4mm;font:600 2.1mm/1 'Montserrat';letter-spacing:.25mm;color:var(--ink)}
-.legend span{display:inline-flex;align-items:center;gap:1.2mm}
-.legend b{display:inline-block;width:2.6mm;height:2.6mm;border-radius:50%}
+.f .bg{background-image:url(assets/model-v3.jpg);background-size:118mm auto;background-position:58% 27%}
+.f .dark{background:linear-gradient(270deg,rgba(45,18,24,.2),rgba(45,18,24,.72) 62%)}
+.f .blk{position:absolute;left:8mm;top:0;bottom:0;width:44mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.f .logo{width:20mm}
+.f h1{margin-top:3.4mm;font:800 5.4mm/1 'Playfair Display';letter-spacing:.15mm;white-space:nowrap}
+.f .k{margin-top:2mm;font:600 1.9mm/1 'Montserrat';letter-spacing:.9mm;color:var(--pink)}
 
 /* back */
-.b-in{position:absolute;inset:9mm 9mm 8mm}
-.b-ttl{font:800 5.2mm/1 'Playfair Display';color:var(--ink);text-align:center}
-.b-ttl i{font:italic 500 5.2mm/1 'Playfair Display';color:var(--red)}
-.b-sub{text-align:center;font:500 2.5mm/1.6 'IBM Plex Sans Arabic';color:var(--grey);direction:rtl;margin-top:1.8mm}
-.f{display:flex;align-items:flex-end;gap:2mm;margin-top:4.4mm;direction:rtl;font:600 2.6mm/1 'IBM Plex Sans Arabic';color:var(--ink);white-space:nowrap}
-.f i{flex:1;border-bottom:.25mm solid var(--ink);height:3.4mm;opacity:.5}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
-.rw{margin-top:4.6mm;direction:rtl}
-.r{display:grid;grid-template-columns:9mm 1fr;gap:3mm;align-items:center;padding:2.3mm 0;border-bottom:.2mm solid rgba(0,0,0,.14)}
-.r:last-child{border-bottom:none}
-.n{width:8mm;height:8mm;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--red)}
-.n span{font:700 3.2mm/1 'Montserrat';color:#fff}
-.n.g{background:var(--ink)}
-.r p{font:600 2.9mm/1.35 'IBM Plex Sans Arabic';color:var(--ink)}
-.r p small{display:block;font:500 2.35mm/1.4 'IBM Plex Sans Arabic';color:var(--grey)}
-.terms{position:absolute;left:0;right:0;bottom:11.5mm;text-align:center;direction:rtl;font:500 2.1mm/1.55 'IBM Plex Sans Arabic';color:var(--grey)}
-.foot{position:absolute;left:0;right:0;bottom:7mm;text-align:center;font:600 2.3mm/1 'Montserrat';letter-spacing:.45mm;color:var(--ink)}
-.foot em{font-style:normal;color:var(--red);margin:0 1.4mm}
+.b .bg{background-image:url(assets/model-v3-blur.jpg);background-size:cover;background-position:center 35%}
+.b .dark{background:rgba(45,18,24,.6)}
+.b .in{position:absolute;left:9mm;right:9mm;top:7.6mm;bottom:5.4mm}
+.b h2{text-align:center;font:800 4.4mm/1 'Playfair Display';letter-spacing:.15mm}
+.b .sub{text-align:center;margin-top:1.6mm;font:500 2.05mm/1.4 'IBM Plex Sans Arabic';direction:rtl;opacity:.9}
+.grid{margin-top:3.2mm;display:grid;grid-template-columns:repeat(5,9.6mm);justify-content:space-between;row-gap:2.6mm}
+.c{width:9.6mm;height:9.6mm;border-radius:50%;background:rgba(255,255,255,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.c .n{position:absolute;top:-.2mm;left:-.4mm;font:700 1.55mm/1 'Montserrat';color:#fff;opacity:.75}
+.c b{font:700 2.2mm/1 'Montserrat';color:#2d1218}
+.c small{font:700 1.3mm/1 'Montserrat';letter-spacing:.2mm;color:#2d1218;margin-top:.5mm}
+.c.gift{background:var(--pink)}
+.c.off{background:var(--red)}.c.off b,.c.off small{color:#fff}
+.c.big{box-shadow:0 0 0 .35mm #fff}
+.foot{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:2.4mm;font:600 1.8mm/1 'Montserrat';letter-spacing:.5mm}
+.foot em{font-style:normal;color:var(--pink)}
 </style></head><body>
 
 <!-- FRONT -->
-<div class="side">
-  <img class="logo" src="assets/logo.png" alt="">
-  <div class="ttl">The <i>Bloom</i> Card</div>
-  <div class="tag">مع كل زيارة بتفتح ورقة… وفي الزيارة العاشرة وردتك بتكمل</div>
-  <svg class="rose" viewBox="-34.5 -34.5 69 69" id="rose"></svg>
-  <div class="legend">
-    <span><b style="background:#151515"></b>GIFT FOR A FRIEND</span>
-    <span><b style="background:#C92041"></b>DISCOUNT</span>
+<div class="side f">
+  <div class="bg"></div><div class="dark"></div>
+  <div class="blk">
+    <img class="logo" src="assets/logo-white.png" alt="">
+    <h1>LOYALTY CARD</h1>
+    <div class="k">YOUR GLOW, REWARDED</div>
   </div>
 </div>
 
 <!-- BACK -->
-<div class="side">
-  <div class="b-in">
-    <div class="b-ttl">How it <i>blooms</i></div>
-    <div class="b-sub">احتفظي بالكارت ده، وكل زيارة هنختملك ورقة في الوردة</div>
-
-    <div class="f">الاسم <i></i></div>
-    <div class="two"><div class="f">كود العميل <i></i></div><div class="f">تاريخ البداية <i></i></div></div>
-
-    <div class="rw">
-      <div class="r"><div class="n g"><span>3</span></div><p>هدية لحد بتحبيه<small>جلسة هدية تديها لأي حد تختاريه</small></p></div>
-      <div class="r"><div class="n"><span>5</span></div><p>خصم 10%<small>على زيارتك الخامسة</small></p></div>
-      <div class="r"><div class="n g"><span>8</span></div><p>هدية تانية لحد بتحبيه<small>جلسة هدية تديها لأي حد تختاريه</small></p></div>
-      <div class="r"><div class="n"><span>10</span></div><p>خصم 20%<small>وردتك كملت… وزيارتك العاشرة عليها أكبر خصم</small></p></div>
-    </div>
+<div class="side b">
+  <div class="bg"></div><div class="dark"></div>
+  <div class="in">
+    <h2>EVERY VISIT COUNTS</h2>
+    <div class="sub">ختم مع كل زيارة · الزيارة 3 و8 هدية لحد بتحبيه · الخامسة خصم 10% · العاشرة خصم 20%</div>
+    <div class="grid" id="g"></div>
+    <div class="foot">01009904449<em>·</em>@ONEROSE.CLINIC</div>
   </div>
-  <div class="terms">الكارت شخصي ولازم يتقدّم في كل زيارة · ختم واحد لكل زيارة</div>
-  <div class="foot">01009904449<em>·</em>@ONEROSE.CLINIC</div>
 </div>
-
 <script>
-// Rose made of 10 stamp petals: outer ring 1–6, inner ring 7–9, heart = 10.
-const R={3:'gift',8:'gift',5:'10%',10:'20%'};
-const svg=document.getElementById('rose');let s='';
-function petal(ang,rin,L,w,n){
-  const rew=R[n],fill=rew?(rew==='gift'?'#151515':'#C92041'):'rgba(255,255,255,.6)',st=rew?'none':'#C92041',col=rew?'#fff':'#C92041';
-  const ty=-L*.6;
-  s+=`<g transform="rotate(${ang}) translate(0 ${-rin})"><path d="M0 0 C${w} ${-L*.22} ${w*.95} ${-L} 0 ${-L} C${-w*.95} ${-L} ${-w} ${-L*.22} 0 0Z" fill="${fill}" stroke="${st}" stroke-width=".3"/>`;
-  s+=`<g transform="translate(0 ${ty}) rotate(${-ang})">`;
-  if(!rew) s+=`<text y=".2" text-anchor="middle" dominant-baseline="middle" font-family="Montserrat" font-weight="700" font-size="${L>15?3.2:2.6}" fill="${col}">${n}</text>`;
-  else{ s+=`<text y="-1.6" text-anchor="middle" dominant-baseline="middle" font-family="Montserrat" font-weight="700" font-size="2.2" fill="#fff">${n}</text>`;
-        s+= rew==='gift'?gift(0,1.6,'#fff'):`<text y="1.7" text-anchor="middle" dominant-baseline="middle" font-family="Montserrat" font-weight="700" font-size="2.7" fill="#fff">${rew}</text>`;}
-  s+='</g></g>';
+const g=document.getElementById('g');
+for(let i=1;i<=10;i++){
+  let cls='c',inner='';
+  if(i===3||i===8){cls+=' gift';inner='<svg viewBox="0 0 24 24" width="3.6mm" height="3.6mm" fill="none" stroke="#2d1218" stroke-width="1.8"><rect x="4" y="10" width="16" height="10"/><rect x="3" y="7" width="18" height="3"/><path d="M12 7v13M12 7c-1-3-5-3-4 0M12 7c1-3 5-3 4 0"/></svg><small>GIFT</small>';}
+  else if(i===5){cls+=' off';inner='<b>10%</b><small>OFF</small>';}
+  else if(i===10){cls+=' off big';inner='<b>20%</b><small>OFF</small>';}
+  g.insertAdjacentHTML('beforeend',`<div class="${cls}"><span class="n">${i}</span>${inner}</div>`);
 }
-function gift(x,y,c){return `<g stroke="${c}" stroke-width=".3" fill="none"><rect x="${x-1.7}" y="${y-.6}" width="3.4" height="2.4"/><rect x="${x-2}" y="${y-1.3}" width="4" height=".8"/><path d="M${x} ${y-1.3}v3.1M${x} ${y-1.3}c-.4-1.3-1.9-1.2-1.3-.2M${x} ${y-1.3}c.4-1.3 1.9-1.2 1.3-.2"/></g>`}
-for(let i=0;i<6;i++)petal(i*60,12,21,8.6,i+1);
-for(let i=0;i<3;i++)petal(30+i*120,5.4,13,5.4,7+i);
-s+=`<circle r="5.4" fill="#C92041"/><text y="-1.4" text-anchor="middle" dominant-baseline="middle" font-family="Montserrat" font-weight="700" font-size="2.2" fill="#fff">10</text><text y="1.7" text-anchor="middle" dominant-baseline="middle" font-family="Montserrat" font-weight="700" font-size="2.6" fill="#fff">20%</text>`;
-svg.innerHTML=s;
 </script>
 </body></html>
