@@ -633,7 +633,7 @@ function stepInfo(){
     const b = {...d, category:st.cat.cat, service:st.item[0], price:priceTxt(st.item), date:fmtDate(st.date), time:fmtTime(st.time)};
     track("booking_submit",{service:b.service});
     if (window.fbq) fbq("track","Lead",{content_name:b.service, value:st.item[1], currency:"EGP"});
-    if (C.SHEET_URL) fetch(C.SHEET_URL,{method:"POST",mode:"no-cors",body:JSON.stringify({...b,created:new Date().toISOString(),source:document.referrer})});
+    if (C.SHEET_URL){ const data=JSON.stringify({...b,created:new Date().toISOString(),source:document.referrer||"مباشر"}); try{ fetch(C.SHEET_URL,{method:"POST",mode:"no-cors",keepalive:true,headers:{"Content-Type":"text/plain;charset=utf-8"},body:data}); }catch(_){ navigator.sendBeacon&&navigator.sendBeacon(C.SHEET_URL,data); } }
     const msg = `أهلاً وان روز 🌹 حابة أأكد حجز\nالخدمة: ${b.service} (${b.category})\nالسعر: ${b.price}\nالميعاد: ${b.date} الساعة ${b.time}\nالاسم: ${b.name}\nالموبايل: ${b.phone}` + (b.email?`\nالإيميل: ${b.email}`:"");
     const url = waLink(msg);
     body.innerHTML = `<h3>طلب الحجز جاهز</h3>
