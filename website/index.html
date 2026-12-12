@@ -227,6 +227,7 @@ footer a:hover{opacity:1;color:var(--pink-2)}
 .opt:hover,.opt:focus-visible{border-color:var(--pink);outline:none}
 .opt{color:var(--ink)}.opt small{display:block;color:var(--muted);font-size:13px}
 .opt .tag{display:inline-block;width:auto;margin:6px 0 0;white-space:nowrap}
+.confirm{background:var(--burg,#4A1422);color:#ECE7E2;border-radius:16px;padding:16px 18px;margin:14px 0;font-size:.92rem;line-height:1.8}.confirm b{display:block;color:#F689A9;font-size:1.05rem;margin-bottom:4px}
 .en-cat{font-family:"Inter Tight";font-size:12px;color:var(--muted);direction:ltr;unicode-bidi:isolate;margin-inline-start:6px}
 .subh{font-weight:700;color:var(--wine-2);font-size:14px;margin:10px 4px 0;letter-spacing:.02em}
 .cal button,.slots button{color:var(--ink)}
@@ -526,7 +527,7 @@ document.getElementById("whyCards").innerHTML = why.map(([i,h,p])=>
 /* ===== قائمة الخدمات والأسعار ===== */
 const MENU = [
   {cat:"ليزر إزالة الشعر", en:"Laser · Jet Lase", sub:"بأحدث جهاز أمريكي", items:[
-    ["بكيني + أندرآرم + لاين",300,0,"للسيدات فقط"],["نص إيد",300],["نص رجل",600],["إيد كاملة",600],
+    ["بكيني + أندرآرم + لاين",300],["نص إيد",300],["نص رجل",600],["إيد كاملة",600],
     ["رجل كاملة",800],["هاف بادي",1350],["فول بادي",1800],["#للرجالة"],["تحديد دقن ورقبة",500]]},
   {cat:"الحقن", en:"Injectables", sub:"بعد كشف مع الدكتور", items:[
     ["فيلر",3000,1],["بوتوكس",2500,1],["بوتوكس الوش كامل",5000,1],["سكين بوستر",3000,1]]},
@@ -634,7 +635,7 @@ function stepInfo(){
     const url = waLink(msg);
     body.innerHTML = `<h3>طلب الحجز جاهز</h3>
       <div class="summary"><b>${esc(b.service)}</b> · ${esc(b.price)}<br>${esc(b.date)} · الساعة ${esc(b.time)}<br>${esc(b.name)} · <span dir="ltr">${esc(b.phone)}</span></div>
-      <p class="note">ابعت الرسالة على الواتساب عشان نأكد الميعاد معاك.</p>
+      <div class="confirm"><b>هنأكد ميعادك</b>حد من فريقنا هيتواصل معاكي على الواتساب أو بمكالمة عشان يأكد الحجز. ولو عايزة تسرّعي التأكيد ابعتي الرسالة دلوقتي.</div>
       <a class="btn btn-wa go" href="${url}" target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 8.6c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.5 2.4.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.3.4 0 .5-.2 1.2-.7 1.5-.6.4-1.5.6-2.9 0-2-.9-3.6-2.6-4.4-4.3-.6-1.3-.3-2.3 0-2.8z"/></svg>إرسال على الواتساب</a>`;
     document.querySelectorAll("#steps i").forEach(i=> i.classList.add("on"));
     document.getElementById("back").style.visibility="hidden";
