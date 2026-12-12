@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=Playfair+Display:wght@800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* One Rose — price designs. ?cat=skin|inject|laser|body|ad-hydra|ad-laser|ad-botox|ad-derma  &fmt=post|story|square */
+:root{--pink:#F689A9;--red:#C92041;--cream:#ECE7E2;--wine:#4A1422}
+*{box-sizing:border-box;margin:0;padding:0}
+body{overflow:hidden;background:var(--wine)}
+.s{position:relative;overflow:hidden;color:#fff;
+ background:radial-gradient(120% 70% at 50% 0%,#6b2236 0%,#4A1422 55%,#2e0b16 100%)}
+.wm{position:absolute;fill:none;stroke:rgba(246,137,169,.13);stroke-width:.5}
+.logo{position:absolute;left:50%;transform:translateX(-50%)}
+.head{position:absolute;left:0;right:0;text-align:center}
+.kick{font:600 22px/1 Montserrat;letter-spacing:9px;color:var(--pink)}
+h1{font:800 104px/1 'Playfair Display';margin-top:18px}
+.sub{direction:rtl;font:500 36px/1.4 'IBM Plex Sans Arabic';color:#F7B6CB;margin-top:14px}
+.list{position:absolute;left:96px;right:96px}
+.row{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid rgba(246,137,169,.28)}
+.row:last-child{border-bottom:0}
+.nm b{display:block;font:600 34px/1.15 Montserrat;color:#fff}
+.nm i{display:block;font:500 27px/1.3 'IBM Plex Sans Arabic';font-style:normal;color:rgba(236,231,226,.72);direction:rtl;text-align:left;margin-top:4px}
+.pr{text-align:right;white-space:nowrap}
+.pr small{display:block;font:600 16px/1 Montserrat;letter-spacing:3px;color:rgba(236,231,226,.6);margin-bottom:6px}
+.pr b{font:700 46px/1 Montserrat;color:var(--pink)}
+.pr b em{font:600 20px Montserrat;font-style:normal;letter-spacing:2px;color:rgba(236,231,226,.75);margin-left:8px}
+.foot{position:absolute;left:0;right:0;text-align:center}
+.btn{display:inline-flex;align-items:center;gap:22px;direction:rtl;background:var(--pink);border-radius:60px;padding:10px 40px 10px 12px;font:600 34px/1 'IBM Plex Sans Arabic';color:#2a0f1c}
+.btn b{font-weight:600;padding-bottom:4px}
+.btn i{width:58px;height:58px;border-radius:50%;background:#5a1236;display:flex;align-items:center;justify-content:center}
+.contact{margin-top:26px;font:600 26px/1 Montserrat;letter-spacing:3px;color:rgba(236,231,226,.85)}
+.contact span{color:var(--pink);margin:0 16px}
+.note{direction:rtl;font:500 24px/1 'IBM Plex Sans Arabic';color:rgba(236,231,226,.6);margin-bottom:30px}
+/* ad hero */
+.badge{position:absolute;left:50%;transform:translateX(-50%)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%}
+.badge .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3a0f1e}
+.badge .from{direction:rtl;font:600 30px/1 'IBM Plex Sans Arabic';margin-bottom:6px}
+.badge .num{font:700 128px/1 Montserrat;letter-spacing:-2px}
+.badge .cur{font:700 28px/1 Montserrat;letter-spacing:8px;margin-top:8px}
+</style></head><body><div class="s" id="s"></div>
+<script>
+const Q=new URLSearchParams(location.search),CAT=Q.get('cat')||'skin',FMT=Q.get('fmt')||'post';
+const SZ={post:[1080,1350],story:[1080,1920],square:[1080,1080]}[FMT];
+const D={
+ skin:{kick:'SKIN CARE',t:'Skin Care',sub:'الـ Glow اللي تستاهليه… بسعر واضح',rows:[
+  ['HydraFacial','هيدرافيشيال','500'],['Deep HydraFacial','ديب هيدرافيشيال','1,500'],['Dermapen','ديرما بن','500'],
+  ['Dermapen Therapy','ديرما بن علاجي','1,000'],['OxyGeneo','أوكسيجينو','1,800'],['Skin Tags Removal','إزالة الزوائد الجلدية','300']]},
+ inject:{kick:'INJECTABLES',t:'Injectables',sub:'نتيجة Natural… بإيد دكاترة متخصصين',rows:[
+  ['Botox','بوتوكس','2,500',1],['Full Face Botox','بوتوكس الوش كامل','5,000',1],['Fillers','فيلر','3,000',1],
+  ['Skin Booster','سكين بوستر','3,000',1],['PRP · Hair & Skin','حقن بلازما للشعر والبشرة','2,500']]},
+ laser:{kick:'LASER HAIR REMOVAL',t:'Laser',sub:'Smooth Skin… من غير وجع دماغ',rows:[
+  ['Bikini + Underarm + Line','بكيني + أندر آرم + لاين','300'],['Half Arm','نص إيد','300'],['Full Arm','إيد كاملة','600'],
+  ['Half Leg','نص رجل','600'],['Full Leg','رجل كاملة','800'],['Half Body','هاف بادي','1,350'],
+  ['Full Body','فول بادي','1,800'],['Beard & Neck Shaping','تحديد دقن ورقبة','500']]},
+ body:{kick:'BODY TREATMENTS',t:'Body Care',sub:'بشرة ناعمة… من فوق لتحت',rows:[
+  ['Back Acne Treatment','جلسة علاجية لحبوب الضهر','600'],['Keratosis Pilaris · Legs','جلسة جلد الوزة للرجلين','700'],
+  ['Keratosis Pilaris · Arms','جلسة جلد الوزة لليدين','500']]},
+ 'ad-hydra':{hero:1,kick:'SKIN CARE',t:'HydraFacial',sub:'Glow فوري… ومن غير أي Downtime',num:'500'},
+ 'ad-laser':{hero:1,kick:'LASER HAIR REMOVAL',t:'Full Body Laser',sub:'Smooth Skin لجسمك كله… في Session واحدة',num:'1,800'},
+ 'ad-botox':{hero:1,kick:'INJECTABLES',t:'Botox',sub:'ملامح أهدى… بشكل Natural',num:'2,500',from:1},
+ 'ad-derma':{hero:1,kick:'SKIN RENEWAL',t:'Dermapen',sub:'Skin Renewal حقيقي… بيبدأ من جوه',num:'500'},
+};
+const d=D[CAT],[W,H]=SZ,s=document.getElementById('s');
+document.body.style.width=W+'px';document.body.style.height=H+'px';s.style.width=W+'px';s.style.height=H+'px';
+const FL=window.FLW||'';
+const arrow='<svg width="26" height="26" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const foot=(note)=>`${note?`<div class="note">${note}</div>`:''}<div class="btn"><i>${arrow}</i><b>احجزي الـ Session بتاعتك</b></div>
+ <div class="contact">01009904449<span>·</span>@ONEROSE.CLINIC</div>`;
+let h=`<svg class="wm" viewBox="0 0 100 100" style="width:${W*1.05}px;height:${W*1.05}px;right:${-W*.42}px;bottom:${-W*.32}px"><path d="${FL}"/></svg>
+<svg class="wm" viewBox="0 0 100 100" style="width:${W*.6}px;height:${W*.6}px;left:${-W*.26}px;top:${H*.18}px"><path d="${FL}"/></svg>`;
+const L={post:{logo:[64,150],head:250,list:[520,1110],foot:1160},story:{logo:[150,190],head:400,list:[760,1560],foot:1640},square:{logo:[48,130],head:180,list:[440,880],foot:900}}[FMT];
+h+=`<img class="logo" src="logo.svg" style="top:${L.logo[0]}px;width:${L.logo[1]}px">`;
+if(!d.hero){
+ h+=`<div class="head" style="top:${L.head}px"><div class="kick">PRICE LIST</div><h1>${d.t}</h1><div class="sub">${d.sub}</div></div>`;
+ const n=d.rows.length,rh=Math.min(130,(L.list[1]-L.list[0])/n),top=L.list[0]+((L.list[1]-L.list[0])-rh*n)/2;
+ h+=`<div class="list" style="top:${top}px">`+d.rows.map(r=>`<div class="row" style="height:${rh}px"><div class="nm"><b>${r[0]}</b><i>${r[1]}</i></div>
+  <div class="pr">${r[3]?'<small>FROM</small>':''}<b>${r[2]}<em>EGP</em></b></div></div>`).join('')+'</div>';
+ h+=`<div class="foot" style="top:${L.foot}px">${foot(FMT=='story'?'الأسعار للجلسة الواحدة':'')}</div>`;
+}else{
+ const A={post:{head:240,b:[640,560],foot:1170},story:{head:400,b:[880,680],foot:1640},square:{head:170,b:[480,400],foot:900}}[FMT];
+ h+=`<div class="head" style="top:${A.head}px"><div class="kick">${d.kick}</div><h1 style="font-size:${d.t.length>10?96:120}px">${d.t}</h1><div class="sub">${d.sub}</div></div>`;
+ h+=`<div class="badge" style="top:${A.b[0]}px;width:${A.b[1]}px;height:${A.b[1]}px"><svg viewBox="0 0 100 100"><path d="${FL}" fill="#F689A9"/></svg>
+  <div class="in" style="transform:scale(${A.b[1]/560})">${d.from?'<div class="from">يبدأ من</div>':''}<div class="num">${d.num}</div><div class="cur">EGP</div></div></div>`;
+ h+=`<div class="foot" style="top:${A.foot}px">${foot('')}</div>`;
+}
+s.innerHTML=h;
+</script></body></html>
