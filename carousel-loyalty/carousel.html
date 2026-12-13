@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>/* One Rose — Loyalty card carousel, 5 slides 1080x1350 on one 5400x1350 panorama (seamless swipe) */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:5400px;height:1350px;overflow:hidden;background:#ece7e2}
+.p{position:relative;width:5400px;height:1350px;overflow:hidden}
+.bg{position:absolute;top:0;width:1080px;height:1350px;background:url(bg-plastic.png) center/cover}
+.bg.m{transform:scaleX(-1)}
+.a{position:absolute}
+.logo{top:56px;width:150px}
+.pg{top:62px;padding:10px 22px;border-radius:40px;background:rgba(74,20,34,.82);color:#fff;font:600 20px/1 Montserrat;letter-spacing:1px}
+.en{font-family:'Playfair Display';color:#2a0c15;text-align:center}
+.en i{color:#C92041;font-style:italic}
+.ar{direction:rtl;font-family:'IBM Plex Sans Arabic';text-align:center}
+.kick{font:600 19px/1 Montserrat;letter-spacing:9px;color:#C92041;text-align:center}
+.step{width:96px;height:96px;border:2px solid #2a0c15;border-radius:50%;display:flex;align-items:center;justify-content:center;font:italic 700 46px/1 'Playfair Display';color:#2a0c15}
+.big{font:italic 800 560px/1 'Playfair Display';color:transparent;-webkit-text-stroke:2.5px rgba(201,32,65,.22);letter-spacing:-20px}
+.card{border-radius:24px}
+.cta{height:84px;border-radius:50px;background:#F689A9;display:flex;align-items:center;justify-content:center;direction:rtl;font:700 34px/1 'IBM Plex Sans Arabic';color:#2a0c15;box-shadow:0 14px 30px rgba(201,32,65,.18)}
+.grid{display:grid;grid-template-columns:repeat(5,150px);gap:34px 36px}
+.f{display:flex;flex-direction:column;align-items:center}
+.f svg{width:150px;height:150px;overflow:visible;display:block}
+.f b{margin-top:12px;font:700 20px/1 Montserrat;letter-spacing:4px;color:#7a1430}
+.row{display:flex;direction:rtl;align-items:center;gap:34px;height:176px;padding:0 44px;border-radius:30px;background:rgba(255,255,255,.55);border:1.5px solid rgba(201,32,65,.25);box-shadow:0 18px 40px rgba(42,12,21,.07)}
+.row svg{width:118px;height:118px;flex:none;overflow:visible}
+.row .t b{display:block;direction:ltr;text-align:right;font:600 19px/1 Montserrat;letter-spacing:6px;color:#C92041;margin-bottom:14px}
+.row .t span{font:700 50px/1.1 'IBM Plex Sans Arabic';color:#2a0c15}
+.row .n{margin-right:auto;font:italic 800 92px/1 'Playfair Display';color:#C92041;direction:ltr}
+.foot{font:600 22px/1 Montserrat;letter-spacing:7px;color:#4A1422;text-align:center}
+</style></head><body><div class="p" id="p">
+<div class="bg" style="left:0"></div><div class="bg m" style="left:1080px"></div><div class="bg" style="left:2160px"></div><div class="bg m" style="left:3240px"></div><div class="bg" style="left:4320px"></div>
+
+<!-- connecting hand-drawn line across slides 2→5 -->
+<svg class="a" style="left:0;top:0" width="5400" height="1350" viewBox="0 0 5400 1350" fill="none">
+ <path id="ln" d="M1120 1150 C1300 1120 1420 1180 1560 1150 C1700 1120 1760 1020 1690 990 C1610 960 1570 1080 1680 1120 C1850 1180 2050 1210 2300 1195 C2600 1178 2850 1240 3100 1225 C3250 1216 3350 1205 3480 1210" stroke="#2a0c15" stroke-width="3" stroke-linecap="round"/>
+ <path d="M3456 1192 L3482 1210 L3456 1230" stroke="#2a0c15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+<!-- ===== SLIDE 1 : cover ===== -->
+<img class="a logo" src="logo-black.svg" style="left:465px">
+<div class="a pg" style="left:938px">1/5</div>
+<div class="a kick" style="left:0;width:1080px;top:236px">ONE ROSE LOYALTY CARD</div>
+<div class="a en" style="left:0;width:1080px;top:288px;font-weight:800;font-size:112px;line-height:1.02">Every Visit<br><i>Counts.</i></div>
+<div class="a ar" style="left:0;width:1080px;top:540px;font-weight:600;font-size:36px;color:#4A1422">كل زيارة ليكي في One Rose بقت بتتحسب</div>
+<img class="a card" src="card-front.png" style="left:470px;top:820px;width:760px;transform:rotate(-7deg);box-shadow:0 46px 80px rgba(42,12,21,.32),0 10px 24px rgba(42,12,21,.22)">
+<img class="a card" src="card-back.png" style="left:70px;top:690px;width:640px;transform:rotate(8deg);box-shadow:0 40px 70px rgba(42,12,21,.26),0 8px 18px rgba(42,12,21,.18)">
+<div class="a ar" style="left:70px;top:1232px;font-weight:600;font-size:26px;color:#4A1422;display:flex;align-items:center;gap:14px">اسحبي وشوفي إزاي <svg width="54" height="20" viewBox="0 0 54 20" fill="none" stroke="#C92041" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M2 10H50M40 2l10 8-10 8"/></svg></div>
+
+<!-- ===== SLIDE 2 : get the card ===== -->
+<div class="a big" style="left:1500px;top:620px">01</div>
+<img class="a logo" src="logo-black.svg" style="left:1545px">
+<div class="a pg" style="left:2018px">2/5</div>
+<div class="a step" style="left:1572px;top:300px">1</div>
+<div class="a kick" style="left:1080px;width:1080px;top:440px">GET YOUR CARD</div>
+<div class="a ar" style="left:1080px;width:1080px;top:490px;font-weight:700;font-size:84px;line-height:1.25;color:#2a0c15">اطلبي الكارت<br><span style="color:#C92041">من الريسبشن</span></div>
+<div class="a ar" style="left:1080px;width:1080px;top:740px;font-weight:600;font-size:36px;line-height:1.55;color:#4A1422">في زيارتك الجاية هتلاقيه مستنيكي<br>ومن أول زيارة بيبدأ يتحسبلك</div>
+
+<!-- ===== SLIDE 3 : stamps ===== -->
+<img class="a logo" src="logo-black.svg" style="left:2625px">
+<div class="a pg" style="left:3098px">3/5</div>
+<div class="a step" style="left:2652px;top:240px">2</div>
+<div class="a kick" style="left:2160px;width:1080px;top:376px">EVERY VISIT, A ROSE</div>
+<div class="a ar" style="left:2160px;width:1080px;top:420px;font-weight:700;font-size:80px;line-height:1.25;color:#2a0c15">كل زيارة <span style="color:#C92041">بوردة</span></div>
+<div class="a ar" style="left:2160px;width:1080px;top:540px;font-weight:600;font-size:34px;color:#4A1422">بنختملك وردة على الكارت مع كل زيارة</div>
+<div class="a grid" id="grid" style="left:2265px;top:650px"></div>
+
+<!-- ===== SLIDE 4 : rewards ===== -->
+<img class="a logo" src="logo-black.svg" style="left:3705px">
+<div class="a pg" style="left:4178px">4/5</div>
+<div class="a step" style="left:3732px;top:240px">3</div>
+<div class="a kick" style="left:3240px;width:1080px;top:376px">YOUR REWARDS</div>
+<div class="a ar" style="left:3240px;width:1080px;top:420px;font-weight:700;font-size:80px;line-height:1.25;color:#2a0c15">والهدايا <span style="color:#C92041">بتستناكي</span></div>
+<div class="a" style="left:3330px;width:900px;top:570px;display:flex;flex-direction:column;gap:26px">
+ <div class="row"><svg viewBox="0 0 100 100" class="gift"></svg><div class="t"><b>VISIT 03 · 08</b><span>هدية لحد بتحبيه</span></div></div>
+ <div class="row"><svg viewBox="0 0 100 100" class="o10"></svg><div class="t"><b>VISIT 05</b><span>خصم على زيارتك</span></div><div class="n">10%</div></div>
+ <div class="row" style="background:rgba(255,255,255,.75);border-color:#C92041;border-width:2px"><svg viewBox="0 0 100 100" class="o20"></svg><div class="t"><b>VISIT 10</b><span>خصم على زيارتك</span></div><div class="n">20%</div></div>
+</div>
+
+<!-- ===== SLIDE 5 : CTA ===== -->
+<img class="a logo" src="logo-black.svg" style="left:4785px">
+<div class="a pg" style="left:5258px">5/5</div>
+<div class="a en" style="left:4320px;width:1080px;top:236px;font-weight:800;font-size:104px;line-height:1.04">Your Glow,<br><i>Rewarded.</i></div>
+<img class="a card" src="card-back.png" style="left:4440px;top:520px;width:840px;transform:rotate(-4deg);box-shadow:0 50px 90px rgba(42,12,21,.3),0 12px 26px rgba(42,12,21,.2)">
+<div class="a cta" style="left:4540px;width:640px;top:1066px">اطلبي الكارت بتاعك في زيارتك الجاية</div>
+<div class="a foot" style="left:4320px;width:1080px;top:1196px">01009904449 &nbsp;·&nbsp; @ONEROSE.CLINIC</div>
+<div class="a ar" style="left:4320px;width:1080px;top:1240px;font-weight:600;font-size:24px;color:#7a5560">مصر الجديدة · جنب محطة مترو النزهة</div>
+</div>
+<script>
+const F=window.FLW;
+const GIFT=(fill,ic)=>`<path d="${F}" fill="${fill}"/><g transform="translate(25 25) scale(.5)" fill="none" stroke="${ic}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><rect x="20" y="46" width="60" height="44" rx="3"/><rect x="13" y="32" width="74" height="15" rx="3"/><path d="M50 32V90"/><path d="M50 31C44 14 26 12 26 22c0 7 12 9 24 9zM50 31C56 14 74 12 74 22c0 7-12 9-24 9z"/></g>`;
+const OFF=(t,stroke,fill='#fff',ink='#2d1218')=>`<path d="${F}" fill="${fill}" stroke="${stroke}" stroke-width="4"/><text x="50" y="49" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="23" fill="${ink}">${t}</text><text x="50" y="71" text-anchor="middle" font-family="Montserrat" font-weight="700" font-size="19" letter-spacing="1" fill="${ink}">OFF</text>`;
+const STAMP=`<path d="${F}" fill="#C92041"/><path d="${F}" fill="none" stroke="#fff" stroke-width="2" transform="translate(50 50) scale(.62) translate(-50 -50)" opacity=".75"/><text x="50" y="57" text-anchor="middle" font-family="Playfair Display" font-style="italic" font-weight="700" font-size="22" fill="#fff">OR</text>`;
+const EMPTY=`<path d="${F}" fill="rgba(255,255,255,.5)" stroke="#C92041" stroke-width="2.4" stroke-linejoin="round"/>`;
+const g=document.getElementById('grid');
+const rot=[-8,6,0,-5,0,0,0,0,0,0];
+for(let i=1;i<=10;i++){let s;
+ if(i<=2||i===4)s=STAMP;
+ else if(i===3)s=GIFT('#C92041','#fff');
+ else if(i===8)s=GIFT('#fff','#C92041');
+ else if(i===5)s=OFF('10%','none');
+ else if(i===10)s=OFF('20%','#C92041');
+ else s=EMPTY;
+ g.insertAdjacentHTML('beforeend',`<div class="f"><svg viewBox="0 0 100 100" style="transform:rotate(${rot[i-1]}deg)">${s}</svg><b>${String(i).padStart(2,'0')}</b></div>`);}
+document.querySelector('.gift').innerHTML=GIFT('#C92041','#fff');
+document.querySelector('.o10').innerHTML=OFF('10%','none','#F689A9');
+document.querySelector('.o20').innerHTML=OFF('20%','none','#C92041','#fff');
+</script></body></html>
