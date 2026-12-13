@@ -42,9 +42,9 @@ body{width:5400px;height:1350px;overflow:hidden;background:#ece7e2}
 <div class="a kick" style="left:0;width:1080px;top:236px">ONE ROSE LOYALTY CARD</div>
 <div class="a en" style="left:0;width:1080px;top:288px;font-weight:800;font-size:112px;line-height:1.02">Every Visit<br><i>Counts.</i></div>
 <div class="a ar" style="left:0;width:1080px;top:540px;font-weight:600;font-size:36px;color:#4A1422">كل زيارة ليكي في One Rose بقت بتتحسب</div>
-<img class="a card" src="card-front.png" style="left:470px;top:820px;width:760px;transform:rotate(-7deg);box-shadow:0 46px 80px rgba(42,12,21,.32),0 10px 24px rgba(42,12,21,.22)">
-<img class="a card" src="card-back.png" style="left:70px;top:690px;width:640px;transform:rotate(8deg);box-shadow:0 40px 70px rgba(42,12,21,.26),0 8px 18px rgba(42,12,21,.18)">
-<div class="a ar" style="left:70px;top:1232px;font-weight:600;font-size:26px;color:#4A1422;display:flex;align-items:center;gap:14px">اسحبي وشوفي إزاي <svg width="54" height="20" viewBox="0 0 54 20" fill="none" stroke="#C92041" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M2 10H50M40 2l10 8-10 8"/></svg></div>
+<img id="cf" class="a card" src="card-front.png" style="left:470px;top:820px;width:760px;transform:rotate(-7deg);box-shadow:0 46px 80px rgba(42,12,21,.32),0 10px 24px rgba(42,12,21,.22)">
+<img id="cb" class="a card" src="card-back.png" style="left:70px;top:690px;width:640px;transform:rotate(8deg);box-shadow:0 40px 70px rgba(42,12,21,.26),0 8px 18px rgba(42,12,21,.18)">
+<div id="sw" class="a ar" style="left:70px;top:1232px;font-weight:600;font-size:26px;color:#4A1422;display:flex;align-items:center;gap:14px">اسحبي وشوفي إزاي <svg width="54" height="20" viewBox="0 0 54 20" fill="none" stroke="#C92041" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="transform:scaleX(-1)"><path d="M2 10H50M40 2l10 8-10 8"/></svg></div>
 
 <!-- ===== SLIDE 2 : get the card ===== -->
 <div class="a big" style="left:1500px;top:620px">01</div>
@@ -104,4 +104,13 @@ for(let i=1;i<=10;i++){let s;
 document.querySelector('.gift').innerHTML=GIFT('#C92041','#fff');
 document.querySelector('.o10').innerHTML=OFF('10%','none','#F689A9');
 document.querySelector('.o20').innerHTML=OFF('20%','none','#C92041','#fff');
+
+const V={
+ A:{cb:'left:140px;top:800px;width:800px;transform:rotate(-6deg);z-index:2',cf:'left:160px;top:660px;width:780px;transform:rotate(7deg);z-index:1'},
+ B:{cb:'left:120px;top:690px;width:840px;transform:perspective(2000px) rotateX(48deg) rotateZ(-24deg);z-index:1;box-shadow:0 70px 90px rgba(42,12,21,.3)',cf:'left:120px;top:640px;width:840px;transform:perspective(2000px) rotateX(48deg) rotateZ(-14deg);z-index:2;box-shadow:0 70px 90px rgba(42,12,21,.35)'},
+ C:{cb:'left:560px;top:610px;width:820px;transform:rotate(-14deg);z-index:1',cf:'left:-90px;top:880px;width:820px;transform:rotate(11deg);z-index:2',sw:'left:auto;right:4400px'},
+ D:{cb:'left:60px;top:660px;width:820px;transform:rotate(-8deg);z-index:1',cf:'left:110px;top:720px;width:860px;transform:rotate(0deg);z-index:2'},
+};
+const v=new URLSearchParams(location.search).get('v');
+if(V[v])for(const k in V[v]){const e=document.getElementById(k);e.style.cssText+=';'+V[v][k];}
 </script></body></html>
