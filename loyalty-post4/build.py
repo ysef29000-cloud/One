@@ -22,8 +22,8 @@ rec=skinref*np.clip(Lb/np.median(Lb[pad>0])*1.0,0.75,1.15)
 pa=cv2.GaussianBlur(pad,(0,0),2.5)[...,None]
 f=f*(1-pa)+rec*pa;B,G,R=f[...,0],f[...,1],f[...,2]
 # card face
-c0=Q.mean(0);Q=(Q-c0)*1.006+c0
-face=cv2.imread('card-back.png').astype(np.float32);h,w=face.shape[:2]
+c0=Q.mean(0);Q=(Q-c0)*1.014+c0
+face=cv2.imread('card-back.png');face=cv2.resize(face,(860,int(860*face.shape[0]/face.shape[1])),interpolation=cv2.INTER_AREA).astype(np.float32);h,w=face.shape[:2]
 M=cv2.getPerspectiveTransform(np.float32([(0,0),(w,0),(w,h),(0,h)]),Q)
 fw=cv2.warpPerspective(face,M,(W,H),flags=cv2.INTER_CUBIC)
 rr=np.zeros((h,w),np.float32);r=int(w*.035)
@@ -37,7 +37,9 @@ n,l,st,_=cv2.connectedComponentsWithStats(skin);k=1+np.argmax(st[1:,4]);skin=(l=
 inside=((rq>.5)&(skin<.5)).astype(np.float32)
 L0=cv2.GaussianBlur(f.mean(2)*inside,(0,0),30)/(cv2.GaussianBlur(inside,(0,0),30)+1e-4)
 shade=np.clip(L0/np.median(L0[inside>0]),0.9,1.08)[...,None]
-sk2=cv2.GaussianBlur(skin,(0,0),2.0);a=(cv2.GaussianBlur(rq,(5,5),1.2)*(1-sk2))[...,None]
+skin=cv2.erode(skin,np.ones((3,3),np.uint8));sk2=cv2.GaussianBlur(skin,(0,0),2.6);a=(cv2.GaussianBlur(rq,(5,5),1.2)*(1-sk2))[...,None]
+fw=cv2.GaussianBlur(fw,(0,0),0.55)
+rng=np.random.default_rng(3);fw=fw+rng.normal(0,2.2,fw.shape[:2])[...,None]
 out=f*(1-a)+fw*shade*a
 cv2.imwrite('base.png',np.clip(out,0,255).astype(np.uint8))
 o=np.clip(out,0,255).astype(np.uint8)
