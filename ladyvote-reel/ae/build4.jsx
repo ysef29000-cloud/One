@@ -111,6 +111,18 @@
         for (var bp = 0; bp < backPetals.length; bp++) floater(backPetals[bp], "float_back_" + (bp + 1));
 
         // ---------- poster + solo layers ----------
+        // typed text: name -> [rtl?, duration, lead after tIn, blink before?, blink after (s)]
+        var typed = {
+            "13_label": [false, 0.75, 0.30, true, 0.75],
+            "01_opening": [false, 0.70, 0.30, true, 0.75],
+            "03_date": [false, 0.50, 0.30, true, 0.75],
+            "18_prod1": [true, 0.65, 0.30, true, 0],
+            "19_prod2": [true, 0.85, 1.10, false, 0.75],
+            "15a_offer1": [true, 0.80, 0.30, true, 0],
+            "15b_offer2": [true, 0.65, 1.25, false, 0.75],
+            "17_address": [true, 0.90, 0.10, false, 0.75]
+        };
+        var ribbonAng = { "02_ribbon_back": 180, "07_ribbon_front": 90 };
         var Ly = {};
         for (var i = 0; i < order.length; i++) {
             var n = order[i], ly, rest, R, it;
@@ -135,16 +147,35 @@
             ly.property("Transform").property("Position").setValue(X0.restS);
             ly.property("Transform").property("Scale").setValue([X0.RS, X0.RS]);
             ly.motionBlur = true;
+            // every effect goes on now, before any property object is kept:
+            // After Effects invalidates a layer's property objects when an effect is added to it later
+            var fxs = ly.property("Effects");
+            var bfx = fxs.addProperty("ADBE Gaussian Blur 2");
+            try { bfx.property(3).setValue(0); } catch (eR) {}
+            if (ribbonAng[n] !== undefined) {
+                var rw = fxs.addProperty("ADBE Linear Wipe");
+                rw.property(2).setValue(ribbonAng[n]); rw.property(3).setValue(120);
+            }
+            if (typed[n]) {
+                var sl0 = fxs.addProperty("ADBE Slider Control");
+                sl0.name = "type";
+                var tw = fxs.addProperty("ADBE Linear Wipe");
+                tw.property(2).setValue(typed[n][0] ? 90 : 270); tw.property(3).setValue(0);
+            }
         }
 
-        var blurProp = {}, keys = {};
+        // property objects, taken once all effects exist
+        var blurProp = {}, keys = {}, wipeProp = {}, typeProp = {};
+        for (var nn in Ly) {
+            var lyr = Ly[nn].layer, trn = lyr.property("Transform"), fxn = lyr.property("Effects");
+            keys[nn] = { pos: trn.property("Position"), scl: trn.property("Scale"), rot: trn.property("Rotation"), op: trn.property("Opacity") };
+            blurProp[nn] = fxn.property("ADBE Gaussian Blur 2").property(1);
+            if (ribbonAng[nn] !== undefined || typed[nn]) wipeProp[nn] = fxn.property("ADBE Linear Wipe").property(1);
+            if (typed[nn]) typeProp[nn] = fxn.property("ADBE Slider Control").property(1);
+        }
+        var used = {};
         function P(n) {
-            if (!keys[n]) {
-                var tr = Ly[n].layer.property("Transform");
-                keys[n] = { pos: tr.property("Position"), scl: tr.property("Scale"), rot: tr.property("Rotation"), op: tr.property("Opacity") };
-                blurProp[n] = addBlur(Ly[n].layer);
-                K(blurProp[n], 0, 0);
-            }
+            if (!used[n]) { used[n] = true; K(blurProp[n], 0, 0); }
             return keys[n];
         }
 
@@ -180,17 +211,6 @@
             ["15b_offer2", 12.50, 15.50, 0.92, [0, 0], 0],
             ["16_cta", 15.50, 17.30, 1.25, [0, 0], 0]
         ];
-        // typed text: name -> [rtl?, duration, lead after tIn, blink before?, blink after (s)]
-        var typed = {
-            "13_label": [false, 0.75, 0.30, true, 0.75],
-            "01_opening": [false, 0.70, 0.30, true, 0.75],
-            "03_date": [false, 0.50, 0.30, true, 0.75],
-            "18_prod1": [true, 0.65, 0.30, true, 0],
-            "19_prod2": [true, 0.85, 1.10, false, 0.75],
-            "15a_offer1": [true, 0.80, 0.30, true, 0],
-            "15b_offer2": [true, 0.65, 1.25, false, 0.75],
-            "17_address": [true, 0.90, 0.10, false, 0.75]
-        };
         var typeStart = {};
         for (var s = 0; s < solo.length; s++) {
             var o = solo[s], n2 = o[0], X = Ly[n2], k = P(n2), S = X.R * o[3], t0 = o[1], t1 = o[2];
@@ -230,19 +250,16 @@
         }
 
         // ribbons: back in on the hook, wipe on again in the assembly
-        function ribbon(n, t0, dur, ang) {
-            var X4 = Ly[n], k4 = P(n), tv4 = tvOf[n];
-            var fx = X4.layer.property("Effects").addProperty("ADBE Linear Wipe");
-            fx.property(2).setValue(ang); fx.property(3).setValue(120);
-            var c = fx.property(1);
+        function ribbon(n, t0, dur) {
+            var X4 = Ly[n], k4 = P(n), tv4 = tvOf[n], c = wipeProp[n];
             K(c, 0, 0); K(c, tv4 + 0.16, 0); K(c, tv4 + 0.2, 100); K(c, t0, 100); K(c, t0 + dur, 0);
             K(k4.op, t0 - 0.02, 0); K(k4.op, t0, 100);
             K(k4.pos, t0 - 0.02, X4.restS);
             K(k4.scl, t0 - 0.02, sc(X4.RS)); K(k4.rot, t0 - 0.02, 0);
             K(blurProp[n], t0 - 0.02, 0);
         }
-        ribbon("02_ribbon_back", 19.10, 0.7, 180);
-        ribbon("07_ribbon_front", 19.50, 0.7, 90);
+        ribbon("02_ribbon_back", 19.10, 0.7);
+        ribbon("07_ribbon_front", 19.50, 0.7);
         // placed petals: pop back in
         var petals = ["08_petal1", "09_petal2", "10_petal3", "11_petal4"];
         for (var p = 0; p < petals.length; p++) {
@@ -254,7 +271,7 @@
             K(blurProp[petals[p]], tp - 0.02, 0);
             kp.pos.expression = "var t=Math.max(0,time-" + (tp + 0.6) + "); value+[Math.sin(t*0.9+" + p + ")*14*Math.min(1,t), Math.cos(t*0.7+" + p + ")*12*Math.min(1,t)]";
         }
-        for (var n4 in keys) { ease(keys[n4].pos); ease(keys[n4].scl); ease(keys[n4].rot); ease(blurProp[n4]); }
+        for (var n4 in used) { ease(keys[n4].pos); ease(keys[n4].scl); ease(keys[n4].rot); ease(blurProp[n4]); }
 
         // idle float for products after they land, CTA pulse at the end
         var idle = { "04_rollon": 19.00, "05_gel": 19.20, "06_sunscreen": 19.40 };
@@ -279,10 +296,8 @@
             "15b_offer2": { x0: 0.0077, x1: 0.9927, cuts: [0.6669, 0.6174, 0.4982, 0.3728, 0.3241, 0.2828, 0.2341, 0.1148, 0.0751, 0.0357] }
         };
         for (var tn in typed) {
-            var T = typed[tn], X6 = Ly[tn], ly6 = X6.layer, t6 = typeStart[tn], D = T[1];
-            var sl = ly6.property("Effects").addProperty("ADBE Slider Control");
-            sl.name = "type";
-            var sv = sl.property(1);
+            var T = typed[tn], X6 = Ly[tn], t6 = typeStart[tn], D = T[1];
+            var sv = typeProp[tn];
             if (tvOf[tn] !== undefined) {
                 // poster text is fully visible during the hook, then hidden until it is typed
                 K(sv, 0, 100); K(sv, tvOf[tn] + 0.16, 100); K(sv, tvOf[tn] + 0.2, 0);
@@ -293,10 +308,7 @@
             for (var kk = 1; kk <= sv.numKeys; kk++) { sv.setInterpolationTypeAtKey(kk, KeyframeInterpolationType.LINEAR); }
             var CU = CUTS[tn], cArr = "[" + CU.cuts.join(",") + "]";
             var stepJs = "var c=" + cArr + "; var N=c.length+1; var i=Math.ceil(s/100*N-1e-4);";
-            var wp = ly6.property("Effects").addProperty("ADBE Linear Wipe");
-            wp.property(2).setValue(T[0] ? 90 : 270);
-            wp.property(3).setValue(0);
-            wp.property(1).expression = "var s=effect('type')(1); " + stepJs +
+            wipeProp[tn].expression = "var s=effect('type')(1); " + stepJs +
                 (T[0] ? "i<=0?100:(i>=N?0:c[i-1]*100)" : "i<=0?100:(i>=N?0:(1-c[i-1])*100)");
 
             var ch = X6.h - 36, cw = Math.max(9, Math.round(ch * 0.07));
