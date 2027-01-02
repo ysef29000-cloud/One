@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+:root { --rose:#B3243F; --dark:#2A1218; --cream:#F7EFEA; --soft:#EBDCD4; --ink:#3A2A2E; --muted:#7A6468; }
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Cairo', sans-serif; color: var(--ink); background: var(--cream); font-size: 10.8pt; line-height: 1.65; }
+.page { width:210mm; height:297mm; padding:18mm 17mm 20mm; position:relative; page-break-after:always; overflow:hidden; background:var(--cream); }
+.page:last-child { page-break-after:auto; }
+.foot { position:absolute; bottom:9mm; left:17mm; right:17mm; display:flex; justify-content:space-between; font-size:8.5pt; color:var(--muted); border-top:1px solid var(--soft); padding-top:3mm; }
+/* cover */
+.cover { background:var(--dark); color:var(--cream); display:flex; flex-direction:column; justify-content:space-between; }
+.cover .brand { font-size:11pt; letter-spacing:4px; color:#D9A6B0; font-weight:700; direction:ltr; text-align:right; }
+.cover h1 { font-size:46pt; font-weight:900; line-height:1.25; }
+.cover h1 span { color:#E07A8F; }
+.cover .sub { font-size:14pt; color:#E8D6D9; margin-top:6mm; max-width:150mm; }
+.cover .meta { display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+.cover .meta div { border-top:2px solid var(--rose); padding-top:3mm; font-size:10pt; color:#E8D6D9; }
+.cover .meta b { display:block; font-size:14pt; color:var(--cream); }
+h2 { font-size:22pt; font-weight:900; color:var(--dark); line-height:1.35; }
+h3 { font-size:12.5pt; font-weight:800; color:var(--rose); margin:4mm 0 1.5mm; }
+p { margin-bottom:2mm; }
+ul { padding-right:5mm; margin-bottom:2mm; }
+li { margin-bottom:1.2mm; }
+.kicker { font-size:10pt; font-weight:700; color:var(--rose); letter-spacing:1px; margin-bottom:2mm; }
+.num { font-size:60pt; font-weight:900; color:var(--rose); line-height:1; float:left; opacity:.18; }
+.tagline { background:var(--dark); color:var(--cream); font-size:15pt; font-weight:800; padding:4mm 7mm; border-radius:3mm; margin:3mm 0; }
+.tagline small { display:block; font-size:9pt; color:#D9A6B0; font-weight:600; }
+.box { background:#fff; border:1px solid var(--soft); border-radius:3mm; padding:2.6mm 5mm; margin-bottom:2.4mm; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+.pro { border-right:3px solid #2E7D5B; }
+.con { border-right:3px solid var(--rose); }
+.pro h4, .con h4 { font-size:11pt; margin-bottom:1mm; }
+.pro h4 { color:#2E7D5B; } .con h4 { color:var(--rose); }
+table { width:100%; border-collapse:collapse; font-size:10.5pt; background:#fff; }
+th { background:var(--dark); color:var(--cream); padding:3mm; text-align:right; font-weight:700; }
+td { padding:2.6mm 3mm; border-bottom:1px solid var(--soft); }
+td.hi { color:var(--rose); font-weight:800; }
+.reels li { margin-bottom:1mm; }
+.note { font-size:9.5pt; color:var(--muted); }
+.src li { font-size:9pt; direction:ltr; text-align:left; list-style:none; margin-bottom:1mm; }
+.src a { color:var(--ink); text-decoration:none; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="page cover">
+  <div class="brand">ONE ROSE CLINIC</div>
+  <div>
+    <h1>كامبين يناير<br><span>3 أفكار</span> نختار منهم</h1>
+    <p class="sub">شهر واحد، 10 ريلز تصويرنا إحنا (غير الـ UGC)، وهدف واحد: البيدج تكبر، والحجوزات تزيد قبل رمضان.</p>
+  </div>
+  <div class="meta">
+    <div><b>3 خدمات</b>الليزر · الحقن · الهايدروفيشل</div>
+    <div><b>الديدلاين</b>رمضان حوالي 8 فبراير 2027</div>
+    <div><b>الإعلانات</b>3,000 جنيه</div>
+  </div>
+</section>
+
+<!-- BASE -->
+<section class="page">
+  <div class="kicker">الأساس المشترك</div>
+  <h2>التلات أفكار مبنيين على نفس الداتا</h2>
+  <h3>من شهر ديسمبر (داتا البيدج بتاعتنا)</h3>
+  <ul>
+    <li><b>الفيلر أعلى طلب:</b> 69 محادثة من 4 إعلانات بس.</li>
+    <li><b>المحادثة بـ 10.50 جنيه:</b> 316 محادثة، فبالـ 3,000 نتوقع حوالي 250 محادثة.</li>
+    <li><b>أعلى ريل كان لبنت حقيقية:</b> 11.8K مشاهدة، أكتر من 3 أضعاف الأربعة اللي بعده.</li>
+    <li><b>البيدج 108 متابع:</b> كل ريل لازم يوقّف حد غريب مايعرفناش.</li>
+  </ul>
+  <h3>من الريسيرش</h3>
+  <ul>
+    <li><b>التوقيت:</b> رمضان حوالي 8 فبراير والعيد في مارس. نتيجة الحقن بتستقر في أسبوع لأسبوعين، فيناير هو آخر وقت.</li>
+    <li><b>الشتا أحسن وقت لليزر:</b> الشمس أقل، يعني تصبغات أقل، ووقت تخلصي فيه جلسات قبل الصيف.</li>
+    <li><b>ترند 2027:</b> الناس زهقت من الوش المنفوخ. النتيجة الطبيعية ونضارة البشرة هي المطلوبة.</li>
+    <li><b>أكبر خوف:</b> الشكل يبان «معمول»، أو الوقوع في مكان يبوّظ الوش.</li>
+    <li><b>الثقة:</b> بتتبني على مؤهلات الدكتور وسمعته، أكتر من أي حاجة تانية.</li>
+    <li><b>المستهلكة المصرية:</b> بتحسبها كويس، وبقت بتدور على المصداقية الطبية.</li>
+  </ul>
+  <h3>الهدف (ثابت في التلات أفكار)</h3>
+  <table>
+    <tr><th>المؤشر</th><th>ديسمبر</th><th>هدف يناير</th></tr>
+    <tr><td>المتابعين</td><td>108</td><td class="hi">600</td></tr>
+    <tr><td>المشاهدات</td><td>22K</td><td class="hi">60K</td></tr>
+    <tr><td>المحادثات من الإعلانات</td><td>316</td><td class="hi">حوالي 250</td></tr>
+    <tr><td>تكلفة المحادثة</td><td>10.50</td><td class="hi">أقل من 12 جنيه</td></tr>
+    <tr><td>الحجوزات الفعلية</td><td>مش معروف</td><td class="hi">[__] (بعد ما نعرف نسبة التحويل)</td></tr>
+  </table>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>2</span></div>
+</section>
+
+<!-- IDEA 1 -->
+<section class="page">
+  <span class="num">1</span>
+  <div class="kicker">الفكرة الأولى · الزاوية: الإحساس والسر</div>
+  <h2>«محدش هياخد باله»</h2>
+  <div class="tagline">اشتغلي على نفسك في السكوت… وخلّي النتيجة تتكلم.<small>السطر الأساسي</small></div>
+  <h3>الريسيرش اللي مبنية عليه</h3>
+  <ul>
+    <li>العيادات برة بتسمي الشتا «quiet prep season»، يعني موسم البنت بتجهز فيه نفسها في السكوت.</li>
+    <li>أكبر خوف في الحقن إن الشكل يبان معمول، وأكبر ترند هو النتيجة الطبيعية.</li>
+    <li>في مصر الخصوصية و«محدش يعرف» دافع قوي جداً.</li>
+  </ul>
+  <h3>الكونسبت</h3>
+  <p>الشتا وقتك. لابسة تقيل، والشمس قليلة، ومحدش شايف. وفي عزومات رمضان وصور العيد، النتيجة هي اللي تتكلم: «إنتي متغيرة… عملتي إيه؟».</p>
+  <h3>الـ 10 ريلز</h3>
+  <ul class="reels">
+    <li><b>4 حقن:</b> النتيجة الطبيعية، وعلبة المنتج الأصلي، و«خمّني مين؟».</li>
+    <li><b>3 ليزر:</b> «ابدأي وإنتي لابسة شتوي».</li>
+    <li><b>2 هايدروفيشل:</b> «نضارة من غير ميكب».</li>
+    <li><b>1:</b> «3 حاجات محدش هياخد باله إنك عملتيها قبل رمضان».</li>
+  </ul>
+  <h3>السوشيال بروف</h3>
+  <div class="box"><b>«خمّني مين؟»</b>: 3 بنات، وواحدة فيهم عاملة فيلر. محدش بيعرف يخمّن، وده إثبات الكونسبت نفسه.</div>
+  <div class="box"><b>«اللي قالوه عليها»</b>: رسايل واتساب حقيقية من غير أسامي، زي «مامتي قالتلي شكلك مرتاح».</div>
+  <div class="two">
+    <div class="box pro"><h4>قوتها</h4>أقوى فكرة في الإحساس، وبتبيع الحقن أحسن حاجة.</div>
+    <div class="box con"><h4>ضعفها</h4>الليزر فيها أضعف شوية، وأغلب الريلز هادية، فالريتش ممكن يبقى أبطأ.</div>
+  </div>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>3</span></div>
+</section>
+
+<!-- IDEA 2 -->
+<section class="page">
+  <span class="num">2</span>
+  <div class="kicker">الفكرة التانية · الزاوية: سيريز ورحلة</div>
+  <h2>«38 يوم قبل رمضان»</h2>
+  <div class="tagline">هي بدأت… وإنتي؟<small>السطر الأساسي</small></div>
+  <h3>الريسيرش اللي مبنية عليه</h3>
+  <ul>
+    <li>السيريز الثابتة بتجيب فولو أكتر من الريلز المتفرقة، لأن الناس بتتابع عشان الحلقة الجاية.</li>
+    <li>الديدلاين الحقيقي هو أقوى دافع للحجز.</li>
+    <li>لما البنت تشوف حد بيعمل الخطوة قدامها، ده بيشيل الخوف أكتر من أي شرح.</li>
+  </ul>
+  <h3>الكونسبت</h3>
+  <p>موديل واحدة (تصويرنا إحنا، مش UGC) بتجهز نفسها لرمضان في 38 يوم. كل ريل حلقة ومعاها العداد، من «يوم 1» لحد «يوم 38».</p>
+  <ul>
+    <li><b>أول الشهر:</b> هايدروفيشل.</li>
+    <li><b>في النص:</b> جلسات الليزر.</li>
+    <li><b>قبل الآخر بأسبوعين:</b> فيلر أو بوتوكس، عشان النتيجة تستقر.</li>
+    <li><b>الحلقة الأخيرة:</b> الريفيل.</li>
+  </ul>
+  <h3>الـ 10 ريلز</h3>
+  <p>10 حلقات في رحلة واحدة. كل حلقة بتوري خدمة بالـ POV، وبتسيب سؤال للحلقة الجاية.</p>
+  <h3>السوشيال بروف</h3>
+  <div class="box"><b>الرحلة نفسها</b>: بنت حقيقية قدامك في كل خطوة، من الخوف لحد النتيجة.</div>
+  <div class="box"><b>«انضمي ليها»</b>: عداد كل أسبوع من الحجوزات الحقيقية: «[__] بنت بدأوا الرحلة معاها».</div>
+  <div class="box"><b>الكومنتات</b>: الناس بتسأل «وبعدين؟»، ونرد في الحلقة اللي بعدها.</div>
+  <div class="two">
+    <div class="box pro"><h4>قوتها</h4>أقوى فكرة في النمو والفولو. التلات خدمات متوزعين طبيعي، والعداد بيعمل ديدلاين لوحده.</div>
+    <div class="box con"><h4>ضعفها</h4>محتاجة موديل واحدة ملتزمة طول الشهر وتعمل التلات خدمات. لو وقفت، السيريز تقع.</div>
+  </div>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>4</span></div>
+</section>
+
+<!-- IDEA 3 -->
+<section class="page">
+  <span class="num">3</span>
+  <div class="kicker">الفكرة التالتة · الزاوية: الثقة والتوعية</div>
+  <h2>«قبل ما تحجزي في أي حتة»</h2>
+  <div class="tagline">اعرفي قبل ما تدفعي.<small>السطر الأساسي</small></div>
+  <h3>الريسيرش اللي مبنية عليه</h3>
+  <ul>
+    <li>المستهلكة المصرية بقت بتدور على المصداقية الطبية، وبتحسب كل جنيه.</li>
+    <li>الثقة في اللي بيحقن بتيجي من مؤهلاته وسمعته الأول.</li>
+    <li>في مصر حكايات حقيقية عن مراكز مش مرخصة بوّظت وشوش بنات.</li>
+    <li>البنات بقت بتفهم في المكونات، والمحتوى اللي بيوفر فلوس أو غلطة بيتعمله سيف وشير أكتر.</li>
+  </ul>
+  <h3>الكونسبت</h3>
+  <p>إحنا الكلينك اللي بيقولك الحقيقة، حتى لو ضد مصلحتنا. كل ريل بيكشف حاجة لازم تعرفيها قبل ما تدفعي في أي مكان. كل ده من غير توكينج هيد: كلام على الشاشة، وإيد الدكتور، وكلوز أب.</p>
+  <h3>الـ 10 ريلز</h3>
+  <ul class="reels">
+    <li><b>4 حقن:</b> «الفيلر الرخيص بيبقى إيه؟»، وفتح العلبة والسيريال، و«مش كل بنت تنفع».</li>
+    <li><b>3 ليزر:</b> «ليه الشتا؟»، و«بيوجع؟»، و«كام جلسة بجد؟».</li>
+    <li><b>2 هايدروفيشل:</b> «الفرق بينه وبين التنضيف العادي».</li>
+    <li><b>1:</b> «5 أسئلة اسأليها لأي كلينك قبل ما تحجزي».</li>
+  </ul>
+  <h3>السوشيال بروف</h3>
+  <div class="box"><b>Authority</b>: اسم الدكتور ومؤهلاته، والمنتج الأصلي قدام الكاميرا.</div>
+  <div class="box"><b>«رجعنا بنات»</b>: مش كل اللي جت عملت. ده بيثبت إننا أمناء.</div>
+  <div class="box"><b>«السؤال ده جالنا [__] مرة»</b>: أرقام حقيقية من الواتساب.</div>
+  <div class="two">
+    <div class="box pro"><h4>قوتها</h4>أعلى سيف وشير، وأقوى ثقة. بترفع التحويل، وبتحمي عرض الفيلر من «رخيص يبقى مغشوش».</div>
+    <div class="box con"><h4>ضعفها</h4>أقل إحساس وأقل إلحاح، ومحتاجة عرض واضح جنبها عشان البيع ميتأخرش.</div>
+  </div>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>5</span></div>
+</section>
+
+<!-- COMPARE -->
+<section class="page">
+  <div class="kicker">المقارنة والترشيح</div>
+  <h2>نختار أنهي؟</h2>
+  <table style="margin-top:5mm">
+    <tr><th></th><th>1. محدش هياخد باله</th><th>2. 38 يوم</th><th>3. اعرفي قبل ما تدفعي</th></tr>
+    <tr><td><b>نمو وفولو</b></td><td>متوسط</td><td class="hi">عالي جداً</td><td>عالي (سيف وشير)</td></tr>
+    <tr><td><b>بيع مباشر</b></td><td class="hi">عالي (حقن)</td><td>عالي</td><td>متوسط، وبيرفع التحويل</td></tr>
+    <tr><td><b>ثقة</b></td><td>متوسط</td><td>عالي</td><td class="hi">عالي جداً</td></tr>
+    <tr><td><b>صعوبة التصوير</b></td><td>سهل</td><td class="hi">صعب</td><td>سهل</td></tr>
+    <tr><td><b>الليزر</b></td><td>ضعيف</td><td class="hi">قوي</td><td>قوي</td></tr>
+  </table>
+  <h3>الترشيح</h3>
+  <div class="box"><b>الفكرة 2 لو عندنا موديل ملتزمة:</b> أقوى حاجة تخلي البيدج تكبر في شهر.</div>
+  <div class="box"><b>الفكرة 3 لو مفيش موديل:</b> أسهل في التصوير، وأقوى في الثقة.</div>
+  <div class="box"><b>من الفكرة 1:</b> ريل «خمّني مين؟» ينفع يدخل جوه أي واحدة فيهم.</div>
+  <h3>الإعلانات (3,000 جنيه، ثابتة في التلات أفكار)</h3>
+  <table>
+    <tr><th>البند</th><th>المبلغ</th><th>فين</th></tr>
+    <tr><td>الحقن</td><td>1,200</td><td>رسايل واتساب على ريل النتيجة + العرض</td></tr>
+    <tr><td>الليزر</td><td>900</td><td>رسايل واتساب على «ليه الشتا» + الباكدج</td></tr>
+    <tr><td>ريتارجت</td><td>600</td><td>اللي كلموا في ديسمبر ومحجزوش، واللي اتفاعلوا</td></tr>
+    <tr><td>بوست نمو</td><td>300</td><td>أحسن ريل عشان الفولو</td></tr>
+  </table>
+  <p class="note" style="margin-top:3mm">الهايدروفيشل من غير إعلانات: رسالة واتساب لعميلات الـ 100 بتوع الأوبنينج. الإعلانات لستات 18+، ومن غير قبل وبعد للحقن.</p>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>6</span></div>
+</section>
+
+<!-- SOURCES -->
+<section class="page">
+  <div class="kicker">المصادر</div>
+  <h2>الريسيرش</h2>
+  <p class="note" style="margin:3mm 0 5mm">أغلب مصادر الترندات بلوجات عيادات وشركات. الأساس الأقوى هو داتا البيدج بتاعتنا في ديسمبر.</p>
+  <ul class="src">
+    <li><a href="https://www.hellomagazine.com/healthandbeauty/886229/quiet-prep-season-important-time-of-year/">Hello! – Quiet prep season in beauty</a></li>
+    <li><a href="https://www.consultingroom.com/blog/why-winter-is-the-best-time-for-aesthetic-skin-treatments">Consulting Room – Why winter is best for aesthetic treatments</a></li>
+    <li><a href="https://graziadaily.co.uk/beauty-hair/skin/non-invasive-skin-treatments-winter">Grazia – Non-invasive skin treatments in winter</a></li>
+    <li><a href="https://www.saveface.co.uk/en/blog/post/aesthetics-trends-2027">Save Face – Aesthetics trends 2027</a></li>
+    <li><a href="https://uk.style.yahoo.com/tweakment-trends-set-define-2027-070000568.html">Yahoo Life UK – Tweakment trends 2027</a></li>
+    <li><a href="https://practicaldermatology.com/news/galderma-survey-debunks-filler-myths/2461668/">Practical Dermatology – Galderma filler myths survey</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9687811">PMC – Trust in cosmetic injectors (CIPEES)</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9225726">PMC – Patient survey on injectables</a></li>
+    <li><a href="https://nielseniq.com/global/en/insights/analysis/2026/one-region-many-beauty-consumers-whos-driving-growth-across-africa-and-the-middle-east/">NielsenIQ 2026 – Beauty consumers Africa &amp; Middle East</a></li>
+    <li><a href="https://akhbarelyom.com/news/newdetails/4744596/1/">Akhbar El Yom – Filler case in an unlicensed center</a></li>
+    <li><a href="https://www.annahar.com/economy/358916/">Annahar – Non-surgical aesthetics economy (ISAPS)</a></li>
+    <li><a href="https://www.selfnamed.com/en/blog/beauty/skincare-trends-2027">Selfnamed – Skincare trends 2027</a></li>
+    <li><a href="https://dermainstitute.ca/instagram-marketing-for-aesthetic-practitioners-what-works-in-2026/">Derma Institute – Instagram for aesthetic practitioners 2026</a></li>
+    <li><a href="https://transparency.meta.com/policies/ad-standards/content-specific-restrictions/cosmetic-procedures-and-wellness">Meta – Cosmetic procedures ad policy</a></li>
+    <li><a href="https://www.riotimesonline.com/egypt-ramadan-2027-expected-8-february/">Rio Times – Ramadan 2027 Egypt</a></li>
+  </ul>
+  <div class="foot"><span>One Rose Clinic · كامبين يناير 2027</span><span>7</span></div>
+</section>
+
+</body>
+</html>
